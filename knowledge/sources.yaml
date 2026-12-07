@@ -21,8 +21,8 @@ sources:
   retracted: 'no'
   access: open
   license: unknown
-  file: null
-  sha256: null
+  file: knowledge/files/oganessian-2004/paper.txt
+  sha256: 8238beb13d2c13f617d494b7cb2b40ecacf38ab2201622b04970ca6d2406872e
   cited_in:
   - dubna-element-115-analysis/analysis/lazar-dubna-connection.md:23
   - dubna-element-115-analysis/analysis/jinr-facts-and-history.md:93
@@ -40,20 +40,47 @@ sources:
     в Дубне, авторы из Дубны и Ливермора. Вердикт исследования: matches. Уровень источника в исследовании:
     L3.'
   appraisal:
-    basis: abstract
+    basis: full-text
     design: observational
     n: 4
-    control: unknown
+    control: 'no'
     blinding: n/a
     preregistered: n/a
     coi: unknown
     effect:
-      size: cross sections about 3 pb (3n channel) and 1 pb (4n channel)
+      size: cross sections about 3 pb (3n channel) and 1 pb (4n channel); sigma3n = 2.7 pb, sigma4n = 0.9
+        pb with wide asymmetric errors
     level: E2
-    citation_fidelity: not-checked
-    notes_en: 'Abstract read via OpenAlex: 48Ca + 243Am at the Dubna U400 cyclotron; three five-alpha chains at 248 MeV and one four-alpha chain at 253 MeV, all ending in spontaneous fission, assigned to 288-115 and 287-115. The abstract matches the finding''s statement about alpha chains ending in spontaneous fission and mentions no gravitational effect; the full text (paywalled) was not read, so the ''no entry on anti-gravity'' part is only consistent, not checked. Citation fidelity is therefore not-checked: only the alpha-chain part of the finding was compared with the abstract. Four atoms is a small sample, but later independent work repeated the chains.'
-    notes_ru: 'Прочитана аннотация (OpenAlex): 48Ca + 243Am на циклотроне У-400 в Дубне; три цепочки из пяти альфа-распадов при 248 МэВ и одна из четырёх при 253 МэВ, все завершаются спонтанным делением, отнесены к 288-115 и 287-115. Аннотация совпадает с утверждением вывода о цепочках, заканчивающихся спонтанным делением, и не упоминает гравитационных эффектов; полный текст (платный) не читался, поэтому часть «нет записи об антигравитации» лишь согласуется, но не проверена. Четыре атома — малая выборка, но позднее независимые работы повторили цепочки.'
-    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    citation_fidelity: matches
+    notes_en: 'Full text read, but the stored copy is the JINR preprint E7-2003-178 (same title and authors),
+      not the Physical Review C typeset version. Method: 48Ca beam on a 243Am target, Dubna gas-filled separator
+      DGFRS, beam switched off after a recoil plus alpha-like signal to cut background; 4.3e18 ions at each
+      of two energies (248 and 253 MeV). Three five-alpha chains at 248 MeV and one four-alpha chain at
+      253 MeV, all ending in spontaneous fission; the authors estimate about 1.5 % random-correlation probability
+      for alpha events seen only in side detectors. No blinding, no control run on another target, no preregistration
+      (not usual in this field). The result is four atoms, so statistics are small, and the assignment rests
+      on decay systematics and the energy dependence of yield, not on a direct Z or A measurement. Funding
+      is stated (Russian ministry, RFBR, US DOE for the LLNL authors); no conflict-of-interest statement.
+      Citation fidelity: the findings that quote the abstract (four chains, 20 s and 0.5 s, 288-115 and
+      287-115, 3 pb and 1 pb) match the preprint abstract; wording differs only in hyphens and nuclide notation.
+      The core finding on ''no anti-gravity observed'' is consistent: the whole text has no gravitational
+      or anomalous-gravity statement; this is an absence in a nuclear-structure paper, not a measured null.
+      Later independent work (GSI, Berkeley) repeated the chains.'
+    notes_ru: 'Полный текст прочитан, но сохранённая копия - препринт ОИЯИ E7-2003-178 (то же название и
+      авторы), а не версия Physical Review C. Метод: пучок 48Ca на мишени 243Am, газонаполненный сепаратор
+      DGFRS, пучок выключается после сигнала отдачи и альфа-подобного сигнала для снижения фона; 4,3e18
+      ионов при каждой из двух энергий (248 и 253 МэВ). Три цепочки из пяти альфа-распадов при 248 МэВ и
+      одна из четырёх при 253 МэВ, все заканчиваются спонтанным делением; авторы оценивают вероятность случайной
+      корреляции около 1,5 % для альфа-событий, увиденных только боковыми детекторами. Нет ослепления, контрольного
+      опыта на другой мишени и предрегистрации (в этой области не принято). Результат - четыре атома, статистика
+      мала, а отнесение опирается на систематику распадов и зависимость выхода от энергии, а не на прямое
+      измерение Z или A. Финансирование указано (министерство РФ, РФФИ, DOE США для авторов LLNL); заявления
+      о конфликте интересов нет. Точность цитирования: выводы, цитирующие аннотацию (четыре цепочки, 20
+      с и 0,5 с, 288-115 и 287-115, 3 пб и 1 пб), совпадают с аннотацией препринта; различия лишь в дефисах
+      и записи нуклидов. Ключевой вывод «антигравитация не наблюдалась» согласуется: во всём тексте нет
+      утверждений о гравитации или аномальной гравитации; это отсутствие в работе по ядерной структуре,
+      а не измеренный ноль. Позднее независимые работы (GSI, Беркли) повторили цепочки.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
     appraised_at: '2026-12-07'
   followup:
     status: replicated
@@ -286,8 +313,8 @@ sources:
   retracted: 'no'
   access: open
   license: other-oa
-  file: null
-  sha256: null
+  file: knowledge/files/rudolph-2013/paper.txt
+  sha256: 03a1b796190238e8ca18db71733186c98e7418578a323bbc4c7675593d7827e9
   cited_in:
   - dubna-element-115-analysis/analysis/lazar-dubna-connection.md:25
   - dubna-element-115-analysis/analysis/lazar-dubna-connection.md:138
@@ -304,6 +331,36 @@ sources:
   notes_ru: 'Независимый эксперимент в GSI под руководством Лунда: тридцать цепочек, «согласующихся с
     прежним отнесением» к 115-му элементу. Вердикт исследования: matches. Уровень источника в исследовании:
     L3.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 30
+    control: 'no'
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    effect:
+      size: 30 correlated alpha-decay chains after 48Ca + 243Am; consistent with assignment to Z = 115
+    level: E3
+    citation_fidelity: matches
+    notes_en: Full text read (open copy from the Paul Scherrer Institute repository). GSI, TASCA separator,
+      alpha, x-ray and gamma coincidence spectroscopy with Monte Carlo simulations of the detector response;
+      about 30 chains. Authors come from Lund, GSI, Mainz, Berkeley, Oak Ridge, Liverpool and others, not
+      from the Dubna discovery group; peer reviewed in Physical Review Letters. No control arm and no blinding,
+      as usual for such counting experiments. The paper describes an attempt at K x-ray identification of
+      Z ('x-ray fingerprinting attempt') and says the data are consistent with, not a proof of, Z = 115;
+      it also says that assignments of Z and A still rely on indirect methods. The findings citing it (30
+      chains, consistent with previous assignments) match the abstract.
+    notes_ru: Полный текст прочитан (открытая копия из репозитория Института Пауля Шеррера). GSI, сепаратор
+      TASCA, совпадательная альфа-, рентген- и гамма-спектроскопия с моделированием отклика детекторов методом
+      Монте-Карло; около 30 цепочек. Авторы из Лунда, GSI, Майнца, Беркли, Ок-Риджа, Ливерпуля и др., не
+      из группы открытия в Дубне; рецензируется в Physical Review Letters. Нет контрольной группы и ослепления,
+      как обычно для таких счётных опытов. В статье описана попытка определить Z по K-рентгену («x-ray fingerprinting
+      attempt»), данные согласуются с Z = 115, но не доказывают его; также сказано, что отнесения Z и A
+      всё ещё опираются на косвенные методы. Выводы, цитирующие работу (30 цепочек, согласуется с прежними
+      отнесениями), совпадают с аннотацией.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: gates-2015
   kind: article
   title: 'Decay spectroscopy of element 115 daughters: 280Rg -> 276Mt and 276Mt -> 272Bh'
@@ -323,8 +380,8 @@ sources:
   retracted: 'no'
   access: open
   license: unknown
-  file: null
-  sha256: null
+  file: knowledge/files/gates-2015/paper.txt
+  sha256: c72419851d4ebc532fb574b699a3aadfd5083f02166790655ad483bf0cc7bcce
   cited_in:
   - references/notes/gates2015.md:1
   - references/sources.json:1
@@ -338,6 +395,37 @@ sources:
   notes_ru: 'Вторая независимая лаборатория (Беркли): 46 цепочек; прямо сказано, что окончательно определить
     Z по рентгеновским линиям не удалось. Вердикт исследования: n/a (context source: no ASRP text cites
     it). Уровень источника в исследовании: L3.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 46
+    control: 'no'
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    effect:
+      size: 46 chains of 288-115 (plus 22 from a similar earlier experiment); K x-ray Z identification not
+        definitive
+    level: E3
+    citation_fidelity: matches
+    notes_en: 'Full text read (LLNL accepted-manuscript copy of the Physical Review C Rapid Communication).
+      Berkeley 88-inch cyclotron, 243Am(48Ca,3n)288-115; alpha-photon and alpha-x-ray coincidence spectroscopy
+      of the 280Rg and 276Mt generations. Authors come from Berkeley, GSI, Mainz, Lund, Oregon State and
+      Livermore, not from the Dubna discovery group; peer reviewed; 46 chains (68 with the earlier set).
+      No control arm, blinding or preregistration. Funding stated (US DOE, Helmholtz Institute); no explicit
+      conflict statement. Both cited findings match the abstract: 46 chains combined with 22; Compton scattering
+      and discrete transitions in the K x-ray region prevent a definitive Z identification. The paper supports
+      the decay-chain pattern but itself says Z was not fixed by x rays.'
+    notes_ru: 'Полный текст прочитан (копия принятой рукописи LLNL краткого сообщения в Physical Review
+      C). Циклотрон 88 дюймов в Беркли, 243Am(48Ca,3n)288-115; альфа-фотонная и альфа-рентгеновская спектроскопия
+      поколений 280Rg и 276Mt. Авторы из Беркли, GSI, Майнца, Лунда, Орегона и Ливермора, не из группы открытия
+      в Дубне; рецензируется; 46 цепочек (68 вместе с прежним набором). Нет контрольной группы, ослепления
+      и предрегистрации. Финансирование указано (DOE США, Helmholtz Institute); явного заявления о конфликте
+      нет. Оба цитируемых вывода совпадают с аннотацией: 46 цепочек вместе с 22; комптоновское рассеяние
+      и дискретные переходы в области K-рентгена не позволяют однозначно определить Z. Статья подтверждает
+      картину цепочек распада, но сама говорит, что Z рентгеном не зафиксирован.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: gates-2018
   kind: article
   title: First Direct Measurements of Superheavy-Element Mass Numbers
@@ -357,8 +445,8 @@ sources:
   retracted: 'no'
   access: open
   license: unknown
-  file: null
-  sha256: null
+  file: knowledge/files/gates-2018/paper.txt
+  sha256: 608b14ce018cce1acc749184d26e99cbf2dc1b381debb4452e7aa3a19cf4a3c3
   cited_in:
   - references/notes/gates2018.md:1
   - references/sources.json:1
@@ -372,6 +460,38 @@ sources:
   notes_ru: 'В Беркли напрямую измерили массовое число 288Mc (два события), подтвердив прежнее косвенное
     отнесение. В репозитории отсутствует. Вердикт исследования: n/a (context source: no ASRP text cites
     it). Уровень источника в исследовании: L3.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 2
+    control: 'no'
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    effect:
+      size: 'two events: A/q = 284 (284Nh) and A/q = 288 (288Mc)'
+    level: E2
+    citation_fidelity: matches
+    notes_en: Full text read (LLNL accepted-manuscript copy of Physical Review Letters 121, 222501). Berkeley
+      BGS separator with the FIONA mass analyser; 243Am(48Ca,xn). Only two alpha-decay chains were mass-separated,
+      so the sample is two events. The result is the first direct mass-number measurement for superheavy
+      nuclei and agrees with earlier indirect assignments; atomic number is still taken from the assignment,
+      not measured. Authors are from Berkeley, Argonne, Livermore and others, not the Dubna group; peer
+      reviewed; no preregistration or blinding; no explicit conflict statement. The finding that cites the
+      abstract (A/q = 284 assigned to 284Nh, A/q = 288 to 288Mc, first direct measurements) matches the
+      text. The stored copy has line numbers inside the text, so a multi-line verbatim quote cannot be machine-checked;
+      no evidence item was added.
+    notes_ru: Полный текст прочитан (копия принятой рукописи LLNL, Physical Review Letters 121, 222501).
+      Сепаратор BGS в Беркли с масс-анализатором FIONA; 243Am(48Ca,xn). Разделено по массе лишь две цепочки
+      альфа-распадов, выборка - два события. Результат - первое прямое измерение массовых чисел сверхтяжёлых
+      ядер, согласуется с прежними косвенными отнесениями; атомный номер по-прежнему берётся из отнесения,
+      а не измеряется. Авторы из Беркли, Аргонна, Ливермора и др., не из группы Дубны; рецензируется; нет
+      предрегистрации и ослепления; явного заявления о конфликте нет. Вывод, цитирующий аннотацию (A/q =
+      284 - 284Nh, A/q = 288 - 288Mc, первые прямые измерения), совпадает с текстом. В сохранённой копии
+      внутри текста стоят номера строк, поэтому многострочную дословную цитату нельзя проверить машинно;
+      доказательство не добавлено.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: forsberg-2016
   kind: article
   title: A new assessment of the alleged link between element 115 and element 117 decay chains
@@ -535,6 +655,33 @@ sources:
     L3 (L1 in-house, L2 contested or outside mainstream venues, L3 mainstream).'
   notes_ru: 'Рекомендация о названии: московий, символ Mc. Вердикт исследования: matches. Уровень источника
     в исследовании: L3.'
+  appraisal:
+    basis: full-text
+    design: expert-opinion
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    effect:
+      size: 'recommendation: name moscovium, symbol Mc, for Z = 115'
+    level: E3
+    citation_fidelity: matches
+    notes_en: 'Full text read (Pure and Applied Chemistry 88(12), 2016, IUPAC Recommendations; paper accepted
+      28 November 2016). A joint IUPAC/IUPAP Working Party confirmed the discovery claims for Z = 113, 115,
+      117 and 118; the discoverers proposed names, and the paper reports the naming recommendation after
+      a public review. It is an institutional recommendation, not an experiment: as an authority on naming
+      the source is strong, but it does not itself test any physics claim. No conflict statement was looked
+      for in the recommendation text. Citing findings quote the abstract and the recommendation; all quotes
+      in the stored file were found. Fidelity matches.'
+    notes_ru: 'Полный текст прочитан (Pure and Applied Chemistry 88(12), 2016, рекомендации IUPAC; статья
+      принята 28 ноября 2016). Совместная рабочая группа IUPAC/IUPAP подтвердила заявки на открытие Z =
+      113, 115, 117 и 118; первооткрыватели предложили названия, а статья сообщает рекомендацию по названиям
+      после публичного обсуждения. Это институциональная рекомендация, а не опыт: как авторитет по названиям
+      источник силён, но сам не проверяет физических утверждений. Заявление о конфликте в тексте рекомендации
+      не искалось. Цитирующие выводы приводят аннотацию и рекомендацию; все цитаты из сохранённого файла
+      найдены. Точность цитирования: совпадает.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: iupac-2016
   kind: report
   title: IUPAC Announces the Names of the Elements 113, 115, 117, and 118
@@ -594,6 +741,29 @@ sources:
   notes_ru: 'Источник систематических временных названий (унунпентий, Uup), применявшихся до 2016 г. Только
     заглавие и год. Вердикт исследования: not checked (no full text). Уровень источника в исследовании:
     L3.'
+  appraisal:
+    basis: metadata
+    design: expert-opinion
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Appraisal rests on the record only (title,
+      year, IUPAC authorship, Crossref: Pure and Applied Chemistry, 37 citations): an IUPAC nomenclature
+      recommendation that defines the systematic placeholder names (ununpentium, Uup) used before 2016.
+      The cited findings use it only for that naming fact; the text was not compared. Authority is high
+      for the naming system, but nothing here is testable physics.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Оценка опирается только на запись (название,
+      год, авторство IUPAC, Crossref: Pure and Applied Chemistry, 37 цитирований): рекомендация IUPAC по
+      номенклатуре, задающая систематические временные названия (унунпентий, Uup), применявшиеся до 2016
+      года. Выводы используют её только как факт о названии; текст не сверялся. Авторитет высок для системы
+      названий, но проверяемой физики здесь нет.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: nubase-2020
   kind: article
   title: The NUBASE2020 evaluation of nuclear physics properties
@@ -630,6 +800,38 @@ sources:
     mainstream venues, L3 mainstream).'
   notes_ru: 'Оценённая таблица измеренных периодов полураспада: 287Mc–290Mc и более долгоживущие соседи
     286Nh и 289Fl. Вердикт исследования: misreported. Уровень источника в исследовании: L3.'
+  appraisal:
+    basis: full-text
+    design: literature-review
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    effect:
+      size: 'evaluated half-lives: 287Mc 60 ms (30), 288Mc 177 ms (20), 289Mc 410 ms (150), 290Mc 840 ms
+        (360); 286Nh 12 s (5); 289Fl 2.1 s (0.6)'
+    level: E3
+    citation_fidelity: matches
+    notes_en: 'Full text read in the relevant table rows and remarks (Chinese Physics C 45, 030001, open
+      access; the stored text is the whole evaluation). An international evaluation of measured nuclear
+      properties; values come from the original papers (here mostly Oganessian 2017 and earlier), symmetrised
+      by the evaluators. It is a data compilation, not a new experiment, so blinding and control do not
+      apply. All citing findings quote table rows and remark lines from the stored file and every one was
+      found: 287Mc 60 ms 30; 288Mc 177 ms 20; 289Mc 410 ms 150 with remark 10Og01=220(+260-80); 290Mc 840
+      ms 360; 286Nh 12 s; 289Fl 2.1 s. The source record carries the study''s verdict ''misreported'' for
+      the study''s own earlier statement of these half-lives; the repository findings that correct it quote
+      the table correctly, so the fidelity of the findings is matches.'
+    notes_ru: 'Полный текст прочитан в нужных строках таблицы и примечаниях (Chinese Physics C 45, 030001,
+      открытый доступ; сохранённый текст - вся оценка). Международная оценка измеренных ядерных свойств;
+      значения берутся из первоисточников (здесь в основном Oganessian 2017 и более ранние) и симметризуются
+      оценщиками. Это сводка данных, а не новый опыт, поэтому ослепление и контроль неприменимы. Все цитирующие
+      выводы приводят строки таблицы и примечания из сохранённого файла, и все найдены: 287Mc 60 мс 30;
+      288Mc 177 мс 20; 289Mc 410 мс 150 с примечанием 10Og01=220(+260-80); 290Mc 840 мс 360; 286Nh 12 с;
+      289Fl 2,1 с. В записи источника стоит вердикт исследования «misreported» для более раннего утверждения
+      самого исследования об этих периодах полураспада; выводы репозитория, исправляющие его, цитируют таблицу
+      верно, поэтому точность выводов - matches.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: iaea-livechart
   kind: dataset
   title: 'Live Chart of Nuclides: ground-state data from ENSDF (API v1)'
@@ -1059,6 +1261,27 @@ sources:
     contested or outside mainstream venues, L3 mainstream).'
   notes_ru: 'Первый несекретный подсчёт США: 144 сообщения, одно объяснено; «ограниченный объём качественных
     сообщений». Вердикт исследования: matches. Уровень источника в исследовании: L3.'
+  appraisal:
+    basis: metadata
+    design: case-series
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Record only: the ODNI preliminary assessment
+      (June 2021): 144 reports, one identified, per the source record. The record carries the study''s ''matches''
+      verdict from its own full-text read; this run did not repeat it. A short government compilation of
+      reports.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Только запись: предварительная оценка ODNI
+      (июнь 2021): по записи источника, 144 отчёта, один опознан. В записи стоит вердикт исследования «matches»
+      после его собственного чтения полного текста; в этом запуске это не повторялось. Краткая государственная
+      сводка отчётов.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: odni-2022
   kind: report
   title: 2022 Annual Report on Unidentified Aerial Phenomena
@@ -1117,6 +1340,27 @@ sources:
   notes_ru: 'Формулировка NASA о недостатках данных (калибровка, метаданные, базовые измерения) и об отсутствии
     оснований считать источник внеземным. Вердикт исследования: matches. Уровень источника в исследовании:
     L3.'
+  appraisal:
+    basis: metadata
+    design: literature-review
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Record only: the NASA UAP Independent Study
+      Team final report (2023), an expert-panel review of the data situation. The source record carries
+      the study''s ''matches'' verdict from the study''s own full-text read; this run did not repeat it.
+      Review of existing data, no new measurement.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Только запись: итоговый отчёт независимой
+      группы NASA по НЛО (2023), экспертный обзор состояния данных. В записи источника стоит вердикт исследования
+      «matches» после его собственного чтения полного текста; в этом запуске это не повторялось. Обзор существующих
+      данных, новых измерений нет.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: aaro-2024
   kind: report
   title: Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena
@@ -1147,6 +1391,26 @@ sources:
     tier L3 (L1 in-house, L2 contested or outside mainstream venues, L3 mainstream).'
   notes_ru: 'Репозиторий приводит фразу из него в кавычках; сверить её с отчётом не удалось. Вердикт исследования:
     not checked (no full text). Уровень источника в исследовании: L3.'
+  appraisal:
+    basis: metadata
+    design: literature-review
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Record only: the official AARO historical-record
+      report (US Department of Defense). The repository prints one sentence from it in quotation marks;
+      the wording was not compared. A government review of its own archives; not an external scientific
+      review.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Только запись: официальный исторический
+      отчёт AARO (Министерство обороны США). Репозиторий приводит из него одну фразу в кавычках; формулировка
+      не сверялась. Государственный обзор собственных архивов; не внешняя научная экспертиза.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: pursue-2026
   kind: report
   title: 'PURSUE (Presidential Unsealing and Reporting System for UAP Encounters): releases 01 and 02'
@@ -1207,6 +1471,38 @@ sources:
   notes_ru: 'Оценки ускорений по рассказам очевидцев и радарным данным о встречах «Нимица» 2004 г.; собственная
     альтернатива статьи — наблюдения «сфабрикованы или серьёзно ошибочны». Вердикт исследования: matches.
     Уровень источника в исследовании: L2.'
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 3
+    control: 'no'
+    blinding: none
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: estimated lower-bound accelerations from about 100 g to 1000s of g; no sonic booms or heat observed
+    level: E1
+    citation_fidelity: matches
+    notes_en: Full text read (Entropy 21(10) 939, 2019, open access, MDPI). Three encounters (Bethune 1951,
+      Japan Air Lines 1628 in 1986, Nimitz 2004) are modelled with Gaussian uncertainties on witness and
+      sensor data to give lower bounds on acceleration. Data are witness accounts and one video; there is
+      no control, no blinding and no preregistration. The central assumption, stated by the authors, is
+      that professional witnesses did not fabricate or embellish; the abstract itself says the results mean
+      either 'fabricated or seriously in error' or technology far beyond known craft. All three authors
+      are listed with the Scientific Coalition for UAP Studies, hence coi yes; no external funding; the
+      paper states three anonymous reviewers. Citing findings quote the abstract and results; all quotes
+      found. Fidelity matches, but the paper is an estimation under assumptions, not a measurement.
+    notes_ru: 'Полный текст прочитан (Entropy 21(10) 939, 2019, открытый доступ, MDPI). Три инцидента (Bethune
+      1951, Japan Air Lines 1628 в 1986, Nimitz 2004) моделируются с гауссовыми неопределённостями по данным
+      свидетелей и датчиков, чтобы получить нижние границы ускорения. Данные - показания свидетелей и одно
+      видео; нет контроля, ослепления и предрегистрации. Главное допущение, названное самими авторами: профессиональные
+      свидетели ничего не выдумали и не приукрасили; в аннотации сказано, что результаты означают либо «подделку
+      или серьёзную ошибку», либо технологию далеко за пределами известной. Все три автора указаны с Scientific
+      Coalition for UAP Studies, поэтому coi yes; внешнего финансирования нет; упомянуты три анонимных рецензента.
+      Цитирующие выводы приводят аннотацию и результаты; все цитаты найдены. Точность цитирования: совпадает,
+      но статья - оценка при допущениях, а не измерение.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: watters-2023
   kind: article
   title: The Scientific Investigation of Unidentified Aerial Phenomena (UAP) Using Multimodal Ground-Based
@@ -1242,6 +1538,34 @@ sources:
     L2 contested or outside mainstream venues, L3 mainstream).'
   notes_ru: 'Статья о проекте приборов Galileo Project: что нужно измерять; результатов не заявлено. Вердикт
     исследования: matches. Уровень источника в исследовании: L3.'
+  appraisal:
+    basis: full-text
+    design: theoretical
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    effect:
+      size: 'design paper: six instrument modalities and a science traceability matrix; no observational
+        results'
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Full text read (Journal of Astronomical Instrumentation 12(1), 2023, open access, 43 pages).
+      A design and motivation paper for the Galileo Project observatories: multimodal instruments (wide-field
+      cameras, narrow-field cameras, passive multistatic radar, radio analysers, microphones, environmental
+      sensors) and a science traceability matrix (STM) linking physical parameters to observables. No UAP
+      data are presented, so n, control and blinding do not apply. Many authors are Galileo Project members,
+      hence coi yes. The citing findings (six modalities, STM, the stated goal of finding confidently classifiable
+      anomalies) match the abstract and text. The paper supports a methods claim only.'
+    notes_ru: 'Полный текст прочитан (Journal of Astronomical Instrumentation 12(1), 2023, открытый доступ,
+      43 страницы). Статья о замысле и обосновании обсерваторий проекта Galileo: мультимодальные приборы
+      (широкоугольные и узкоугольные камеры, пассивный мультистатический радар, радиоанализаторы, микрофоны,
+      датчики среды) и матрица прослеживаемости науки (STM), связывающая физические параметры с наблюдаемыми.
+      Данных о НЛО нет, поэтому n, контроль и ослепление неприменимы. Многие авторы - участники проекта
+      Galileo, поэтому coi yes. Цитирующие выводы (шесть модальностей, STM, цель найти уверенно классифицируемые
+      аномалии) совпадают с аннотацией и текстом. Статья подтверждает лишь методическое утверждение.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: cloete-2023
   kind: article
   title: Integrated Computing Platform for Detection and Tracking of Unidentified Aerial Phenomena (UAP)
@@ -1310,6 +1634,38 @@ sources:
     evidence tier L3 (L1 in-house, L2 contested or outside mainstream venues, L3 mainstream).'
   notes_ru: 'Пять месяцев работы массива из восьми ИК-камер: около 500 000 траекторий, 144 остались неоднозначными
     и «вероятно обыденны». Вердикт исследования: matches. Уровень источника в исследовании: L3.'
+  appraisal:
+    basis: full-text
+    design: observational
+    control: 'yes'
+    blinding: n/a
+    preregistered: 'no'
+    coi: unknown
+    effect:
+      size: acceptance 41 % and frame-by-frame detection efficiency 36 % for ADS-B aircraft; about 500,000
+        trajectories; 144 ambiguous outliers; upper limit 18,271 outliers (95 % CL)
+    level: E3
+    citation_fidelity: matches
+    notes_en: 'Full text read (Sensors 2025, open access, arXiv v2 copy). Galileo Project eight-camera all-sky
+      infrared array, five months of field operation. A real control exists: ADS-B aircraft positions give
+      ground truth for calibration and for the acceptance and efficiency numbers; a synthetic dataset and
+      a hand-labelled set supplement them. This is a commissioning and baseline paper, not a test of an
+      anomaly claim; the authors call the outlier search a ''toy'', and describe the 144 ambiguous trajectories
+      as likely mundane. No blinding statement and no preregistration. Funding: private donations to the
+      Galileo Project; one author is employed by Atlas Lens Co., the others declare no conflict, so coi
+      is recorded as unknown. Every quoted number in the citing findings (41 %, 36 %, 144 ambiguous, about
+      500,000) was found in the text.'
+    notes_ru: 'Полный текст прочитан (Sensors 2025, открытый доступ, копия arXiv v2). Проект Galileo, всенебная
+      инфракрасная матрица из восьми камер, пять месяцев работы в поле. Реальный контроль есть: положения
+      самолётов ADS-B дают эталон для калибровки и для чисел приёма и эффективности; их дополняют синтетический
+      набор и набор ручной разметки. Это статья о вводе в эксплуатацию и базовых характеристиках, а не проверка
+      заявления об аномалии; авторы называют поиск выбросов «игрушечным», а 144 неоднозначные траектории
+      описывают как, вероятно, обычные. Заявления об ослеплении и предрегистрации нет. Финансирование: частные
+      пожертвования проекту Galileo; один автор работает в Atlas Lens Co., остальные заявляют об отсутствии
+      конфликта, поэтому coi записан как unknown. Все цитируемые числа в выводах (41 %, 36 %, 144 неоднозначных,
+      около 500 000) найдены в тексте.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: szydagis-2025
   kind: article
   title: Initial results from the first field expedition of UAPx to study unidentified anomalous phenomena
@@ -1411,6 +1767,35 @@ sources:
     (L1 in-house, L2 contested or outside mainstream venues, L3 mainstream).'
   notes_ru: 'Большой обзор; раздел о материальных образцах резюмирует испытания магния из Убатубы и даёт
     использованные здесь ссылки. Вердикт исследования: matches. Уровень источника в исследовании: L2.'
+  appraisal:
+    basis: full-text
+    design: literature-review
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    effect:
+      size: review of the UAP literature, instruments and policy; no new measurement
+    level: E2
+    citation_fidelity: matches
+    notes_en: 'Full text read in the stored arXiv v2 preprint (marked ''submitted to Progress in Aerospace
+      Sciences, April 1, 2025''; the published Elsevier version was not read). Narrative review by 34 listed
+      authors (the study''s ''33 versus 34'' note is right for this preprint: 34 names), many from the Scientific
+      Coalition for UAP Studies, the Galileo Project and related groups, so coi yes. It collects history,
+      official reports, instruments and an agenda, with a section on UAP and nuclear weapons. It reports
+      claims of others rather than testing them, and uses gray literature openly. No primary data. Citing
+      findings (author count, nuclear-sites section, preprint-versus-peer-review status) match the stored
+      text; the point about peer review refers to the published version, which is outside the stored text.'
+    notes_ru: 'Полный текст прочитан в сохранённом препринте arXiv v2 (помечен «submitted to Progress in
+      Aerospace Sciences, April 1, 2025»; опубликованная версия Elsevier не читалась). Обзор 34 указанных
+      авторов (замечание исследования «33 против 34» верно для этого препринта: 34 имени), многие из Scientific
+      Coalition for UAP Studies, проекта Galileo и связанных групп, поэтому coi yes. Собраны история, официальные
+      отчёты, приборы и повестка, есть раздел о НЛО и ядерном оружии. Работа пересказывает утверждения других,
+      а не проверяет их, и открыто использует серую литературу. Первичных данных нет. Цитирующие выводы
+      (число авторов, раздел о ядерных объектах, статус препринта против рецензирования) совпадают с сохранённым
+      текстом; довод о рецензировании относится к опубликованной версии, которой в сохранённом тексте нет.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: medina-2023
   kind: article
   title: An environmental analysis of public UAP sightings and sky view potential
@@ -1648,6 +2033,40 @@ sources:
   notes_ru: 'DOI в карточке верен; два имени неверны; карточка называет Limina журналом SCU, а в Crossref
     издатель — Society for UAP Studies. Вердикт исследования: misreported. Уровень источника в исследовании:
     L2.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 874
+    control: 'no'
+    blinding: unknown
+    preregistered: 'no'
+    coi: unknown
+    effect:
+      size: 874 incidents (590 from the 2023 Pattern Recognition Study plus 284); 'Atomic Weapons Survey'
+        scored as the most likely of four scenarios
+    level: E1
+    citation_fidelity: matches
+    notes_en: Full text read (Limina - The Journal of UAP Studies 2(1), 2025, CC BY). Case-series of historical
+      US incident reports 1945-1975 near atomic facilities, scored against four hypothetical intentions
+      with a list of indicators. This paper has no control set of non-atomic sites (the base study compares
+      them), no described blinding of the scorers, no preregistration, and no formal treatment of reporting
+      bias (the text has no discussion of it; more cleared observers and security staff at atomic sites
+      could produce more reports). The scenario ranking depends on indicator choices made by the authors.
+      The journal is published by the Society for UAP Studies; the authors declare no competing interests
+      and no funding. The numbers in the citing findings (874 = 590 + 284; four scenarios; publisher) match
+      the text; the reporting-bias critique is the repository's own reading and is consistent with the paper's
+      silence on the point.
+    notes_ru: Полный текст прочитан (Limina - The Journal of UAP Studies 2(1), 2025, CC BY). Серия случаев
+      исторических отчётов США 1945-1975 вблизи атомных объектов, оценка по списку индикаторов против четырёх
+      гипотетических намерений. В этой статье нет контрольного набора неатомных площадок (его сравнивает
+      базовое исследование), не описано ослепление оценщиков, нет предрегистрации и формального учёта смещения
+      отчётности (в тексте его не обсуждают; больше допущенных наблюдателей и охраны на атомных объектах
+      могло дать больше отчётов). Ранжирование сценариев зависит от выбора индикаторов самими авторами.
+      Журнал издаёт Society for UAP Studies; авторы заявляют об отсутствии конфликтов и финансирования.
+      Числа в выводах (874 = 590 + 284; четыре сценария; издатель) совпадают с текстом; критика смещения
+      отчётности - собственное прочтение репозитория, согласуется с молчанием статьи об этом.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: wendt-2008
   kind: article
   title: Sovereignty and the UFO
@@ -1712,6 +2131,29 @@ sources:
   notes_ru: '«Методологический якорь» репозитория для изотопного анализа фрагмента; прочитать содержание
     здесь не удалось. Вердикт исследования: not checked (no full text). Уровень источника в исследовании:
     L2.'
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Crossref gave title, four authors (Nolan,
+      Vallee, Jiang, Lemke) and journal (Progress in Aerospace Sciences); Europe PMC does not index it;
+      no abstract was available. The repository cites it as a methods anchor for isotope analysis of unusual
+      materials; its content could not be compared, so fidelity is not-checked. Nolan and Vallee are active
+      in UAP research (possible conflict of interest).'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Crossref дал название, четырёх авторов (Nolan,
+      Vallee, Jiang, Lemke) и журнал (Progress in Aerospace Sciences); Europe PMC её не индексирует; аннотации
+      нет. Репозиторий ссылается на неё как на методический ориентир по изотопному анализу необычных материалов;
+      содержание сверить не удалось, поэтому точность не проверена. Nolan и Vallee активны в исследованиях
+      НЛО (возможный конфликт интересов).'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: powell-2022
   kind: article
   title: Isotope Ratios and Chemical Analysis of the 1957 Brazilian Ubatuba Fragment
@@ -1748,6 +2190,41 @@ sources:
   notes_ru: 'Ближайший опубликованный прецедент для «One Fragment, One Lab Report»: две лаборатории, изотопы
     магния земные, по следовым элементам вывода нет. В карточке значится как отчёт SCU/Zenodo. Вердикт
     исследования: misreported. Уровень источника в исследовании: L2.'
+  appraisal:
+    basis: full-text
+    design: case
+    n: 1
+    control: 'no'
+    blinding: unknown
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: magnesium isotope ratios within terrestrial limits; trace-element isotope ratios inconclusive
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Full text read (Journal of Scientific Exploration 36(1), 2022, platinum open access). One
+      fragment of the 1957 Ubatuba material analysed by HR-ICPMS in 2017-2018, after a review of earlier
+      tests (Oak Ridge, Dow and others). Sample n = 1; the authors say the samples are not conclusively
+      tied to a UFO event. Blinding is not described and there is no preregistration. Authors come from
+      the Scientific Coalition for UAP Studies and the Center for UFO Studies, hence coi yes. The result
+      is a null on non-terrestrial origin: Mg isotope ratios fall within terrestrial limits and trace-element
+      ratios are inconclusive; the ''odd strontium impurity'' in the highlights is an observation about
+      purity, not an origin claim. Quotes in the citing findings were found in the text, except the repository''s
+      own commentary lines (custody breaks, grey literature), which are not paper statements. Note: the
+      source record gives DOI 10.31275/20222415, but the paper text prints 10.31275/20222413; the record
+      DOI should be checked.'
+    notes_ru: 'Полный текст прочитан (Journal of Scientific Exploration 36(1), 2022, платный открытый доступ).
+      Один фрагмент материала Убатубы 1957 года анализирован HR-ICPMS в 2017-2018 гг. после обзора прежних
+      испытаний (Ок-Ридж, Dow и др.). Выборка n = 1; авторы пишут, что образцы не доказано связаны с событием
+      НЛО. Ослепление не описано, предрегистрации нет. Авторы из Scientific Coalition for UAP Studies и
+      Center for UFO Studies, поэтому coi yes. Результат - ноль по неземному происхождению: соотношения
+      изотопов Mg в земных пределах, по следовым элементам неубедительно; «странная примесь стронция» в
+      основных тезисах - наблюдение о чистоте, а не заявление о происхождении. Цитаты в выводах найдены
+      в тексте, кроме собственных комментариев репозитория (разрывы хранения, серая литература), которые
+      не высказывания статьи. Замечание: в записи источника DOI 10.31275/20222415, а в тексте статьи напечатан
+      10.31275/20222413; DOI в записи нужно проверить.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: vallee-1998
   kind: article
   title: Physical Analyses in Ten Cases of Unexplained Aerial Objects with Material Samples
@@ -1776,6 +2253,27 @@ sources:
     or outside mainstream venues, L3 mainstream).'
   notes_ru: 'Десять случаев с образцами; список случаев и методов из карточки сверить со статьёй не удалось.
     Вердикт исследования: not checked (no full text). Уровень источника в исследовании: L2.'
+  appraisal:
+    basis: metadata
+    design: case-series
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Crossref and Europe PMC title searches
+      did not return the paper. By its title it reports physical analyses of material samples from ten cases;
+      the list of cases and methods could not be compared with the paper. The author is a long-time UAP
+      researcher; the record marks the venue as peer reviewed.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Поиск по названию в Crossref и Europe PMC
+      статью не вернул. По названию это физические анализы образцов материала из десяти случаев; список
+      случаев и методы сверить не удалось. Автор - давний исследователь НЛО; в записи журнал отмечен как
+      рецензируемый.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: sturrock-2001
   kind: article
   title: Composition Analysis of the Brazil Magnesium
@@ -2265,6 +2763,27 @@ sources:
     type: Government archival record collection). Not independently resolved in this run.'
   notes_ru: 'Карточка происхождения в исследовании; библиографические данные по карточке (идентификатор:
     нет; тип: Government archival record collection). В этом прогоне независимо не проверялась.'
+  appraisal:
+    basis: metadata
+    design: case-series
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Record only: the USAF Project Blue Book
+      archive (reports of investigations), a provenance card without identifier. The cited findings give
+      the report count and the stated conclusions; they could not be compared with the archive here. The
+      archive is a set of witness reports; investigation depth is not known from the record.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Только запись: архив USAF Project Blue Book
+      (отчёты о расследованиях), карточка происхождения без идентификатора. Цитируемые выводы дают число
+      отчётов и заявленные заключения; сверить их с архивом здесь не удалось. Архив - набор свидетельских
+      отчётов; глубина расследований по записи неизвестна.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: cardillo-2026-langley-investigation
   kind: web
   title: Langley Investigation
@@ -2311,6 +2830,27 @@ sources:
     type: Government-commissioned scientific-study report). Not independently resolved in this run.'
   notes_ru: 'Карточка происхождения в исследовании; библиографические данные по карточке (идентификатор:
     нет; тип: Government-commissioned scientific-study report). В этом прогоне независимо не проверялась.'
+  appraisal:
+    basis: metadata
+    design: literature-review
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Record only: the Condon Report (1968),
+      a government-commissioned scientific study of UFO reports, provenance card without identifier. The
+      cited findings (null conclusion; the gap between the summary and the case studies; 59 cases with consultants)
+      were not compared with the report here.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Только запись: доклад Кондона (1968), заказное
+      государственное научное исследование сообщений о НЛО, карточка происхождения без идентификатора. Цитируемые
+      выводы (нулевое заключение; разрыв между резюме и разбором случаев; 59 случаев с консультантами) с
+      докладом здесь не сверялись.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: eghigian-history-ufology
   kind: book
   title: 'After the Flying Saucers Came: A Global History of the UFO Phenomenon'
@@ -2439,6 +2979,29 @@ sources:
   notes_ru: 'Карточка происхождения в исследовании; библиографические данные по карточке (идентификатор:
     нет; тип: Peer-reviewed physics papers + observation-program technical reports). В этом прогоне независимо
     не проверялась.'
+  appraisal:
+    basis: metadata
+    design: observational
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. The record is a collection card (peer-reviewed
+      papers and technical reports of the Hessdalen project); no single paper was identified, and Crossref
+      and Europe PMC searches gave nothing usable. The cited findings (project start 1981 versus 1984; measurable
+      magnetic and radar signatures) could not be compared. Treat it as a pointer to a body of literature,
+      not as one appraised study.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Запись - карточка собрания (рецензируемые
+      статьи и технические отчёты проекта Хессдален); отдельная статья не определена, поиск в Crossref и
+      Europe PMC ничего пригодного не дал. Цитируемые выводы (начало проекта 1981 против 1984; измеримые
+      магнитные и радарные признаки) сверить не удалось. Это указатель на корпус литературы, а не одно оценённое
+      исследование.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: kean-uap-history
   kind: book
   title: 'UFOs: Generals, Pilots, and Government Officials Go on the Record'
@@ -2621,6 +3184,25 @@ sources:
   notes_ru: 'Карточка происхождения в исследовании; библиографические данные по карточке (идентификатор:
     нет; тип: Author-personal-site web page articulating the 4D-physics frame). В этом прогоне независимо
     не проверялась.'
+  appraisal:
+    basis: metadata
+    design: theoretical
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Record only: a personal-site page of A.V.
+      Frolov on ''4D physics'', not read in this run. The record marks it as a web page, not a peer-reviewed
+      article. The author''s own framework; no data were seen.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Только запись: страница А.В. Фролова на
+      личном сайте о «4D-физике», в этом запуске не читалась. В записи отмечено, что это веб-страница, а
+      не рецензируемая статья. Собственная схема автора; данных не видно.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: frolov-vydajushijsja-fizik-pdf
   kind: web
   title: Alexander Vladimirovich Frolov — A Distinguished Physicist
@@ -3420,6 +4002,27 @@ sources:
     transcript. Testimony; recorded, not validated.
   notes_ru: Публичная лекция, интервью или фильм основателя «Космопоиска»; в исследовании хранится транскрипция
     Whisper. Свидетельство; фиксируется без валидации.
+  appraisal:
+    basis: metadata
+    design: expert-opinion
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Record only: a public lecture or interview
+      of the Kosmopoisk founder; the repository keeps a Whisper transcript, which was not read in this run.
+      Testimony of one interested party, recorded but not validated. The citing finding says the case verdicts
+      are the cataloguer''s reading, which the record does not contradict.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Только запись: публичная лекция или интервью
+      основателя Космопоиска; репозиторий хранит транскрипт Whisper, в этом запуске он не читался. Свидетельство
+      одной заинтересованной стороны, записано, но не проверено. Цитирующий вывод говорит, что вердикты
+      по случаям - чтение составителя каталога; запись этому не противоречит.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: chernobrov-07-mashinavremeni-hronoput-3h04
   kind: web
   title: 'Vadim Chernobrov lecture/interview: MashinaVremeni Hronoput 3h04'
@@ -5793,6 +6396,43 @@ sources:
     of each file is in manifest.json. Licence not checked (US government material).'
   notes_ru: 'Официальный релиз правительства США: 121 PDF, 28 видео, 14 изображений; исходные файлы не
     в git; sha256 каждого файла — в manifest.json. Лицензия не проверялась (материалы правительства США).'
+  appraisal:
+    basis: metadata
+    design: case-series
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Record only: the official US government
+      release of 2026-05-08 (121 PDFs, 28 videos, 14 images; sha256 of each file in the repository manifest).
+      The raw files are not in git and were not read here. An official release is authentic provenance for
+      the record contents but does not by itself validate any claim inside the records.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Только запись: официальный релиз правительства
+      США от 2026-05-08 (121 PDF, 28 видео, 14 изображений; sha256 каждого файла в манифесте репозитория).
+      Исходные файлы не в git и здесь не читались. Официальный релиз надёжно подтверждает происхождение
+      содержимого, но сам не подтверждает ни одного утверждения внутри записей.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
+  followup:
+    status: unknown
+    items: []
+    notes_en: Official 2026 US government release of records. OpenAlex answered HTTP 429 (quota exhausted),
+      so the cited-by list and a title search were not possible. A fallback Crossref search returned two
+      2026 preprints on the PURSUE releases (an SSRN analysis and a Research Square public-appraisal study);
+      only their titles were seen, no abstracts, so they are not recorded as items. A release of records
+      is not a claim that can be replicated; individual claims inside the records could be tested. Status
+      unknown.
+    notes_ru: Официальный релиз записей правительства США 2026 года. OpenAlex ответил HTTP 429 (квота исчерпана),
+      список цитирований и поиск по названию были невозможны. Запасной поиск в Crossref вернул две препринтные
+      работы 2026 года о релизах PURSUE (анализ на SSRN и работа об общественной оценке на Research Square);
+      видны были только названия без аннотаций, поэтому в items они не записаны. Релиз записей - не утверждение,
+      которое можно повторить; проверять можно отдельные утверждения внутри записей. Статус unknown.
+    checked_by: agent:sonnet:run-uap-reverse-engineering-1001
+    checked_at: '2026-12-07'
 - id: pursue-release-02
   kind: report
   title: PURSUE Release 02 (DoW/CIA/DOE/ODNI/NASA UAP records), released 2026-05-22
@@ -5816,6 +6456,27 @@ sources:
     with Release 01; per-record codes and sha256 in manifest_r02.json. Licence not checked.'
   notes_ru: 'Официальный релиз правительства США: 64 записи (6 PDF, 51 видео, 7 аудио); пересечений с
     Release 01 нет; коды записей и sha256 — в manifest_r02.json. Лицензия не проверялась.'
+  appraisal:
+    basis: metadata
+    design: case-series
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Record only: the official US government
+      release of 2026-05-22 (64 records: 6 PDFs, 51 videos, 7 audio files; no overlap with release 01; codes
+      and sha256 in the repository manifest). The raw files were not read here. Provenance is authentic,
+      but the contents are records to be read, not validated claims.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Только запись: официальный релиз правительства
+      США от 2026-05-22 (64 записи: 6 PDF, 51 видео, 7 аудио; без пересечения с релизом 01; коды и sha256
+      в манифесте репозитория). Исходные файлы здесь не читались. Происхождение надёжно, но содержимое -
+      записи для чтения, а не проверенные утверждения.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: asrpmedia-dubna-interview-ru-2025
   kind: own-publication
   title: Dubna against or together with Area S4 ... interview (Russian original, asrp.media, 9 December
@@ -5884,6 +6545,25 @@ sources:
     it comes from this recap (README.md, Reading note). Named individuals: see PR body for the owner.'
   notes_ru: Видеопересказ одного автора; исследование считает дату консолидации ФБР непроверенной, так
     как она взята из этого пересказа (README.md, Reading note).
+  appraisal:
+    basis: metadata
+    design: expert-opinion
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'No text of the source could be read in this run: it has no open full text, and the OpenAlex
+      quota was exhausted (HTTP 429); Crossref gave no abstract. Record only: a single-author YouTube recap
+      (2026-04-22) with a transcript; not read in this run. The repository already treats the FBI consolidation
+      date as unverified because it comes from this recap. No primary document behind it was seen here.'
+    notes_ru: 'Текст источника в этом запуске прочитать не удалось: открытого полного текста нет, квота
+      OpenAlex исчерпана (HTTP 429), Crossref не дал аннотации. Только запись: видеопересказ одного автора
+      на YouTube (2026-04-22) с транскриптом; в этом запуске не читался. Репозиторий уже считает дату консолидации
+      ФБР непроверенной, так как она взята из этого пересказа. Первичного документа за ним здесь не видно.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-1001
+    appraised_at: '2026-12-07'
 - id: ecp-protocol
   kind: internal-experiment
   title: 'Protocol: Extended Cognitive Perception (ECP) session on UAP-FRAG-001'
@@ -7254,6 +7934,21 @@ sources:
     notes_ru: 'Машиночитаемые выходы конвейера зрения для одного изображения: material_hypothesis.json содержит оценку семейства 0,98 и лучший промпт, control-test-results.json — оценку полного фото 0,8912 и контрольные изображения. Значения равны процитированным в выводах; это zero-shot оценки одной модели для одного объекта, они ничего не говорят о составе.'
     appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
     appraised_at: '2026-12-07'
+  followup:
+    status: unknown
+    items: []
+    notes_en: 'Own pipeline outputs of the study for one image (UAP-FRAG-001); no independent work citing
+      them is known. OpenAlex answered HTTP 429 (quota exhausted), so no cited-by list was fetched and the
+      request was not worked around. A Crossref keyword search found no replication, critique or retraction
+      of this dataset; titles without abstracts are not recorded as items. Status stays unknown: nobody
+      is known to have tried to replicate the scores.'
+    notes_ru: 'Собственные результаты конвейера исследования по одному изображению (UAP-FRAG-001); независимых
+      работ, цитирующих их, не известно. OpenAlex ответил HTTP 429 (квота исчерпана), список цитирований
+      не получен, обходных путей не применялось. Поиск по ключевым словам в Crossref не нашёл повторения,
+      критики или отзыва этого набора; названия без аннотаций не записаны как items. Статус остаётся unknown:
+      о попытках повторить оценки неизвестно.'
+    checked_by: agent:sonnet:run-uap-reverse-engineering-1001
+    checked_at: '2026-12-07'
 - id: ecp-percipient-sketches-and-control-images
   kind: dataset
   title: UAP-FRAG-001 percipient sketches and control images (data/raw)

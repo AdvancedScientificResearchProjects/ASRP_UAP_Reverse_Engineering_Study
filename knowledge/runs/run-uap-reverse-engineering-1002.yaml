@@ -1,0 +1,35 @@
+standard: asrp-knowledge/1.1
+run_id: run-uap-reverse-engineering-1002
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic-strict/1.1
+inputs:
+- path: knowledge/sources.yaml
+  sha256: 7c3cb95578209ca29d503593e1fbc10419cc13af011e016e3f8ff24ccdc77229
+- path: knowledge/findings.yaml
+  sha256: 2d0a8f3347c02c2a587be310ca0f8d8eb27be7eeaf0ce073468b9b1e959f6680
+outputs:
+- path: knowledge/findings.yaml
+  sha256: eb5a39ea359a26eb773da363cb53e9dd1f57a16e4307183e36a64ca364b3139e
+counts:
+  appraisals_checked: 26
+  appraisals_corrected: 0
+  followups_checked: 2
+  followups_corrected: 0
+  evidence_items_checked: 8
+  evidence_items_removed: 2
+  findings_set_proven: 3
+  checker_errors: 0
+  removed:
+  - id: f-dubna-element115-refs-gates-2015-xray-limit
+    reason: "quote ends before 'preventing a definitive Z identification'; the stored fragment does not state the claim. Item removed, basis reset."
+  - id: f-dubna-element115-refs-rudolph-2013-replication
+    reason: "quote is cut off at 'element Z' (control character in place of '=115'); it does not state Z = 115. Item removed, basis reset."
+  proven:
+  - f-dubna-element115-refs-oganessian-2004-chains
+  - f-dubna-element115-refs-oganessian-2004-assignment
+  - f-dubna-element115-refs-gates-2015-chains
+notes: 'Full-text appraisals were spot-checked against stored paper.txt (n, design, funding or conflict statements, key numbers for oganessian-2004, rudolph-2013, gates-2015, gates-2018, knuth-2019, knuth-2025, domine-2025, grosvenor-2025, powell-2022, nubase-2020, ohrstrom-2016, watters-2023); all held. Knuth-2019 coi yes rests on the authors affiliation, not on a statement in the paper (the paper declares none); kept, reasoning is in the appraisal note. Follow-ups for ecp-ai-processed-data and pursue-release-01 are status unknown with no items, as the notes say. Quotes of the three proven findings were read in the stored text (window line-1 to line+3). No E3/E4 finding was set proven. Network: none in this step.'

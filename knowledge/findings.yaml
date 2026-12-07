@@ -2,6 +2,7 @@ standard: asrp-knowledge/1.0
 corner: uap-reverse-engineering
 findings:
 - id: f-dubna-element115-refs-oganessian-2004-chains
+  basis: source-text
   claim_en: 'Oganessian et al. 2004 report four decay chains from the 48Ca + 243Am experiment at Dubna:
     three similar chains of five consecutive alpha decays (about 20 s, ending in spontaneous fission)
     and one different chain of four alpha decays (about 0.5 s). That is four atoms in total.'
@@ -13,7 +14,7 @@ findings:
   scope_en: Abstract only, as quoted in the study note; beam energies 248 and 253 MeV, dose 4.3x10^18
     at the first; four events.
   scope_ru: Только аннотация в цитате заметки исследования; энергии пучка 248 и 253 МэВ; четыре события.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -26,6 +27,14 @@ findings:
     locator: references/notes/oganessian2004.md:15
     quote: we registered a different decay chain of four consecutive α decays detected in a time interval
       of about 0.5 s
+    relation: supports
+  - source: oganessian-2004
+    locator: knowledge/files/oganessian-2004/paper.txt:621
+    quote: we observed three similar decay chains consisting of five consecutive α-decays, all detected in time intervals of about 20 s and terminated at a later time by a spontaneous fission
+    relation: supports
+  - source: oganessian-2004
+    locator: knowledge/files/oganessian-2004/paper.txt:624
+    quote: we registered a different decay chain of four consecutive α-decays detected in a time interval of about 0.5 s
     relation: supports
   independence:
     independent_sources: 1
@@ -49,7 +58,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
+    verified_by: agent:sonnet:run-uap-reverse-engineering-1002
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -58,6 +67,7 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0102
 - id: f-dubna-element115-refs-oganessian-2004-assignment
+  basis: source-text
   claim_en: Oganessian et al. 2004 assign the chains to the parent isotopes 288-115 and 287-115, produced
     in the 3n and 4n evaporation channels with cross sections of about 3 pb and 1 pb.
   claim_ru: Оганесян и др. (2004) относят цепочки к родительским изотопам 288-115 и 287-115, образующимся
@@ -66,7 +76,7 @@ findings:
   polarity: positive
   scope_en: Abstract only; cross sections rest on four events.
   scope_ru: Только аннотация; сечения опираются на четыре события.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -74,6 +84,10 @@ findings:
     locator: references/notes/oganessian2004.md:16
     quote: the parent isotopes of the new element 115, 288-115 and 287-115, produced in the 3n- and 4n-evaporation
       channels with cross sections of about 3 pb and 1 pb
+    relation: supports
+  - source: oganessian-2004
+    locator: knowledge/files/oganessian-2004/paper.txt:628
+    quote: 288115 and 287115, produced in the 3n- and 4n-evaporation channels with cross sections of about 3 pb and 1 pb, respectively
     relation: supports
   independence:
     independent_sources: 1
@@ -96,7 +110,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-1002
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -740,6 +754,7 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0102
 - id: f-dubna-element115-refs-gates-2015-chains
+  basis: source-text
   claim_en: Gates et al. 2015 (Berkeley 88-inch cyclotron) report forty-six decay chains assigned to 288-115,
     combined with 22 from a similar experiment.
   claim_ru: Гейтс и др. (2015; циклотрон 88 дюймов в Беркли) сообщают о сорока шести цепочках распада,
@@ -748,7 +763,7 @@ findings:
   polarity: positive
   scope_en: Abstract only; a second independent laboratory.
   scope_ru: Только аннотация; вторая независимая лаборатория.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -759,6 +774,14 @@ findings:
   - source: gates-2015
     locator: references/notes/gates2015.md:10
     quote: 'Sample: 46 decay chains, combined with 22 from a similar experiment.'
+    relation: supports
+  - source: gates-2015
+    locator: knowledge/files/gates-2015/paper.txt:47
+    quote: Forty-six decay chains, assigned to the decay of 288115, were produced using the 243Am(48Ca,3n) 288115
+    relation: supports
+  - source: gates-2015
+    locator: knowledge/files/gates-2015/paper.txt:51
+    quote: Upon combining these data with those from 22 288115 decay chains observed in a similar experiment,
     relation: supports
   independence:
     independent_sources: 1
@@ -781,7 +804,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
+    verified_by: agent:sonnet:run-uap-reverse-engineering-1002
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
