@@ -1,0 +1,38 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0001
+date: 2026-12-07
+corner: uap-reverse-engineering
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-sources/1.0
+inputs:
+- path: references/sources.json
+  sha256: a28b44fbd7bf80e1a240548a985f838bacdb447569148f96be17786eec835734
+- path: gershtein-archive/catalog/youtube_catalog.json
+  sha256: c98317edccad2ba2e6169826345eff49b06802cae9ccddbcf78ca479988642ae
+- path: gershtein-archive/articles/INDEX.md
+  sha256: 64b62899ce62b56a5b5edcc23b98e3d7d01b829f0dbab154ca4d9605ea183f0e
+- path: gershtein-archive/books/INDEX.md
+  sha256: 03f112a338d3af0ddff1f2442da6a7b3404ee23468f9c7f1b7ae27c5111c56c7
+- path: war-gov-pursue-archive/manifest.json
+  sha256: 14ba30068f93726320bee605a82c2505c24102029155cd0e19009ed2fa5053de
+- path: war-gov-pursue-archive/manifest_r02.json
+  sha256: 0640d166576b5679ff7b7abb414b2ff22203e2151861eb479f8148b1378cd889
+- path: uap-scientific-publications/sources
+  sha256: null
+- path: README.md
+  sha256: d7bd7977edd41fec21705e92e5ea466ccd8eade332f6d857d66bd214ef5f0993
+outputs:
+- path: knowledge/sources.yaml
+  sha256: e922dc6e012450af03f42335ef4908c738ebaabeb1d2a0f911804abb40b62648
+counts:
+  sources: 281
+  full_texts_stored: 12
+  findings: 0
+notes: 'Sources converted by script from references/sources.json (63), Track 9 and theoretical-foundations
+  provenance cards, transcript and catalog indexes, PURSUE manifests and the study''s own reports. Licence
+  and access from OpenAlex (batched DOI filter, 45 DOIs). 12 full texts stored under Git LFS (cc-by, cc-by-nc*,
+  public-domain); 4 more eligible texts not fetched (publisher 403 or no PDF link): oganessian-2012, forsberg-2016,
+  karol-2016, cloete-2023. Sources without DOI have access/license unknown. Conversion script kept outside
+  the repository.'
