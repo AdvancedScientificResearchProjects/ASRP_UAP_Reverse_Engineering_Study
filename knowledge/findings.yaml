@@ -49,7 +49,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -150,7 +150,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -676,7 +676,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -731,7 +731,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -781,7 +781,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -925,7 +925,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1322,7 +1322,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1626,7 +1626,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1776,7 +1776,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1835,7 +1835,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2233,7 +2233,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2469,7 +2469,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2845,7 +2845,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3332,7 +3332,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3645,7 +3645,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4072,7 +4072,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5412,7 +5412,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5472,7 +5472,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5522,7 +5522,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7886,7 +7886,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7905,7 +7905,7 @@ findings:
   polarity: 'null'
   scope_en: Bookkeeping check by script of the notes folder and sources.json (63 records, 59 verified).
   scope_ru: Проверка учёта скриптом по папке заметок и sources.json (63 записи, 59 проверенных).
-  record_status: stated
+  record_status: open
   evidence_level: E0
   design: n/a
   evidence:
@@ -7932,8 +7932,8 @@ findings:
   - В папке ровно те заметки, что посчитаны.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7991,8 +7991,8 @@ findings:
   - Запись vallee1998 находится в строке sources.json, указанной в локаторе.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8057,7 +8057,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8119,7 +8119,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8212,7 +8212,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9203,7 +9203,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10136,7 +10136,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10176,7 +10176,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10215,7 +10215,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10258,7 +10258,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10450,7 +10450,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10497,8 +10497,8 @@ findings:
   assumptions_ru: []
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10584,7 +10584,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10633,7 +10633,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10672,7 +10672,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10765,7 +10765,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10954,7 +10954,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11488,7 +11488,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11916,7 +11916,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12000,7 +12000,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12044,7 +12044,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12090,7 +12090,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12136,7 +12136,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12541,7 +12541,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12811,7 +12811,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12859,7 +12859,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13086,7 +13086,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13142,7 +13142,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13290,7 +13290,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13494,7 +13494,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13550,7 +13550,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13768,7 +13768,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13864,7 +13864,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14286,7 +14286,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14435,7 +14435,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14484,7 +14484,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14708,7 +14708,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14928,7 +14928,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14989,7 +14989,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15298,7 +15298,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15550,7 +15550,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15601,7 +15601,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15656,7 +15656,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15756,7 +15756,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15860,7 +15860,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15913,7 +15913,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15966,7 +15966,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -18425,7 +18425,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -18474,7 +18474,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -19502,7 +19502,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -19611,7 +19611,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -19792,7 +19792,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -19888,7 +19888,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -19933,7 +19933,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -20030,7 +20030,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -20087,7 +20087,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -20295,7 +20295,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -20547,7 +20547,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -20617,7 +20617,7 @@ findings:
   polarity: negative
   scope_en: Reference property "variable radioactivity", three percipients.
   scope_ru: Референсное свойство «переменная радиоактивность», три перципиента.
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: case-series
   evidence:
@@ -20647,8 +20647,8 @@ findings:
   assumptions_ru: []
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -20820,7 +20820,7 @@ findings:
   polarity: negative
   scope_en: Cross comparison, low-agreement table.
   scope_ru: Сравнение конвейеров, таблица низкого согласия.
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: case-series
   evidence:
@@ -20855,8 +20855,8 @@ findings:
   assumptions_ru: []
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21007,7 +21007,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21144,7 +21144,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21378,7 +21378,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21430,7 +21430,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21569,7 +21569,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21781,7 +21781,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21831,7 +21831,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21953,7 +21953,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22063,7 +22063,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22117,7 +22117,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22170,7 +22170,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22279,7 +22279,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22377,7 +22377,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22423,7 +22423,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22480,7 +22480,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22534,7 +22534,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22584,7 +22584,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22637,7 +22637,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22693,7 +22693,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22850,7 +22850,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22895,7 +22895,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23102,7 +23102,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23151,8 +23151,8 @@ findings:
   assumptions_ru: []
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23427,7 +23427,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23486,7 +23486,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23601,8 +23601,8 @@ findings:
   - Исследование считает гипотезы сверх трёх тестов, заявленных в статье.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23897,7 +23897,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -24370,7 +24370,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -24567,7 +24567,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -24616,7 +24616,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -24833,7 +24833,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -24989,7 +24989,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -25423,7 +25423,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -25474,8 +25474,8 @@ findings:
   - Society for UAP Studies и SCU - разные организации (список аффилиаций Knuth 2025 даёт обе).
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -25535,7 +25535,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -25639,7 +25639,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -25966,7 +25966,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -26162,7 +26162,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -26239,7 +26239,7 @@ findings:
   polarity: negative
   scope_en: Section 5.1.1 of the review; second-hand report of the Powell 2022 work and of earlier tests.
   scope_ru: Раздел 5.1.1 обзора; пересказ работы Пауэлла 2022 г. и более ранних тестов.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -26275,7 +26275,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -26331,7 +26331,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -26444,7 +26444,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -26499,7 +26499,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -26632,7 +26632,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -26876,7 +26876,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -26982,7 +26982,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -27326,7 +27326,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -27529,7 +27529,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -27578,7 +27578,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
