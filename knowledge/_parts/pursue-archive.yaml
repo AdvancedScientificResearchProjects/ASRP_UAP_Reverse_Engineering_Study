@@ -1,0 +1,3390 @@
+- id: f-pursue-archive-r01-composition
+  claim_en: 'Release 01 of PURSUE (published 2026-05-08) consists of 161 records: 121 PDFs, 28 videos and 14 images; the study counts 5 of the PDFs as byte-identical duplicates (116 unique by content).'
+  claim_ru: 'Релиз 01 PURSUE (опубликован 2026-05-08) состоит из 161 записи: 121 PDF, 28 видео и 14 изображений; исследование насчитывает 5 PDF-дубликатов с одинаковым содержимым (116 уникальных по содержанию).'
+  type: observation
+  polarity: positive
+  scope_en: Release 01 as downloaded by the study on 2026-05-08.
+  scope_ru: Релиз 01 в том виде, как исследование скачало его 2026-05-08.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/CHANGELOG.md:55
+    quote: '161 records from PURSUE Release 01 (war.gov, published 2026-05-08):'
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/CHANGELOG.md:56
+    quote: 121 PDFs, 28 videos, 14 images
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/catalog/irrelevant_sources.md:73
+    quote: 121 − 5 = 116 unique PDFs by content
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A war.gov index for Release 01 listing a record count other than 161, or a re-count of the downloaded files giving other totals, would refute the count.
+  falsifiable_by_ru: Индекс war.gov по Релизу 01 с другим числом записей или пересчёт скачанных файлов с другими итогами опроверг бы счёт.
+  alternatives_en:
+  - The portal index may have changed after the 2026-05-08 download (records added or withdrawn).
+  alternatives_ru:
+  - Индекс портала мог измениться после скачивания 2026-05-08 (записи добавлены или сняты).
+  assumptions_en:
+  - The study downloaded the complete portal index on 2026-05-08.
+  assumptions_ru:
+  - Исследование скачало полный индекс портала 2026-05-08.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-composition
+  claim_en: 'Release 02 of PURSUE (published 2026-05-22) consists of 64 records: 6 PDFs, 51 videos and 7 audio files, from the Department of War, CIA, DOE, ODNI and NASA.'
+  claim_ru: 'Релиз 02 PURSUE (опубликован 2026-05-22) состоит из 64 записей: 6 PDF, 51 видео и 7 аудиофайлов от Министерства войны, ЦРУ, DOE, ODNI и NASA.'
+  type: observation
+  polarity: positive
+  scope_en: Release 02 as recorded in manifest_r02.json (gathered 2026-05-23).
+  scope_ru: Релиз 02 по записи в manifest_r02.json (собран 2026-05-23).
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/manifest_r02.json:20
+    quote: '"total_records": 64'
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/CHANGELOG.md:7
+    quote: 6 PDFs from 4 agencies (CIA, DOE, DOW, ODNI — all but DOW are new to PURSUE)
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/CHANGELOG.md:8
+    quote: 7 NASA audio excerpts (Mercury–Apollo programmes, 1961–1972)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A different record count in the war.gov Release 02 index or in the downloaded bundles would refute the count.
+  falsifiable_by_ru: Другое число записей в индексе war.gov по Релизу 02 или в скачанных архивах опровергло бы счёт.
+  alternatives_en:
+  - Records may have been added to or removed from the portal after 2026-05-23.
+  alternatives_ru:
+  - Записи могли быть добавлены на портал или сняты после 2026-05-23.
+  assumptions_en:
+  - The manifest lists every record of the release.
+  assumptions_ru:
+  - Манифест перечисляет все записи релиза.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r01-r02-zero-overlap
+  claim_en: The study verified that Release 01 and Release 02 share no source codes (77 R01 codes against 64 R02 codes, empty intersection).
+  claim_ru: Исследование проверило, что Релиз 01 и Релиз 02 не имеют общих кодов источников (77 кодов R01 против 64 кодов R02, пересечение пусто).
+  type: observation
+  polarity: positive
+  scope_en: Overlap defined by the study's own source-code convention, not by file content.
+  scope_ru: Пересечение определено по собственной конвенции кодов исследования, а не по содержимому файлов.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/manifest_r02.json:36
+    quote: Verified zero overlap.
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/CHANGELOG.md:31
+    quote: R02 introduces zero overlapping codes with R01
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/CHANGELOG.md:31
+    quote: verified via 77 R01 codes vs 64 R02 codes ∩ = ∅
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A shared sha256 between an R01 and an R02 file, or a record in both bundles under different codes, would refute "no overlap" at the content level.
+  falsifiable_by_ru: Общий sha256 у файла R01 и файла R02 или запись в обоих архивах под разными кодами опровергли бы «нет пересечений» на уровне содержимого.
+  alternatives_en:
+  - Same document may appear in both releases under different study-assigned codes.
+  alternatives_ru:
+  - Один и тот же документ мог попасть в оба релиза под разными кодами исследования.
+  assumptions_en:
+  - Codes are assigned consistently by the study.
+  assumptions_ru:
+  - Коды присваиваются исследованием последовательно.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-new-agencies
+  claim_en: Release 02 adds the CIA, the Department of Energy and ODNI as contributors; the study counts one CIA record, three DOE records and one ODNI record, and states that this widens the agency set
+    from four to seven.
+  claim_ru: Релиз 02 добавляет ЦРУ, Министерство энергетики и ODNI как источники; исследование насчитывает одну запись ЦРУ, три записи DOE и одну запись ODNI и заявляет, что набор ведомств расширяется с
+    четырёх до семи.
+  type: observation
+  polarity: positive
+  scope_en: Agency labels as given by the portal metadata to the study.
+  scope_ru: Метки ведомств по метаданным портала, как их получило исследование.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9133
+    quote: R02 thus expands the PURSUE agency-set from 4 (DoW/FBI/NASA/State in R01) to
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9130
+    quote: YES — first CIA record
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9131
+    quote: YES — first ODNI record
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Portal metadata that attributes the CIA, DOE or ODNI records to another contributing agency would refute the count.
+  falsifiable_by_ru: Метаданные портала, относящие записи ЦРУ, DOE или ODNI к другому ведомству, опровергли бы счёт.
+  alternatives_en:
+  - The agency label on the portal may name the releasing office, not the originating agency.
+  alternatives_ru:
+  - Метка ведомства на портале может называть выпускающее ведомство, а не создавшее документ.
+  assumptions_en:
+  - Portal agency labels equal originating agencies.
+  assumptions_ru:
+  - Метки ведомств на портале равны создавшим ведомствам.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-agency-count-inconsistent
+  claim_en: 'The study states the Release 02 agency total in two different ways: the changelog says the root README count moved from 11 to 13 agencies, while the MASTER and the README say 7 contributing
+    agencies.'
+  claim_ru: 'Исследование по-разному указывает число ведомств после Релиза 02: журнал изменений говорит о переходе с 11 до 13 ведомств в корневом README, а MASTER и README говорят о 7 вносящих ведомствах.'
+  type: observation
+  polarity: negative
+  scope_en: Internal consistency of the study's own counts.
+  scope_ru: Внутренняя согласованность собственных чисел исследования.
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pursue-readme
+    locator: war-gov-pursue-archive/CHANGELOG.md:27
+    quote: 11 → 13 agencies via CIA, DOE, ODNI
+    relation: supports
+  - source: pursue-readme
+    locator: war-gov-pursue-archive/README.md:6
+    quote: 'Combined: 225 records, 7 contributing agencies, 0 source-code overlap between releases'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A single agency definition (contributing vs. originating) under which both numbers are correct would remove the inconsistency.
+  falsifiable_by_ru: Единое определение ведомства (вносящее или создавшее), при котором оба числа верны, сняло бы несогласованность.
+  alternatives_en:
+  - '"13" may count sub-units (for example DoW components and FBI offices) while "7" counts top-level agencies.'
+  alternatives_ru:
+  - «13» может считать подразделения (например, компоненты DoW и отделения FBI), а «7» — ведомства верхнего уровня.
+  assumptions_en:
+  - Both numbers refer to the same Track 11 corpus.
+  assumptions_ru:
+  - Оба числа относятся к одному корпусу Трека 11.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-odni-pairs-32-r01
+  claim_en: 'The official war.gov CSV field PdfPair links ODNI-UAP-D001 (Release 02) to 32 Release 01 records: FBI photos A001-A008, B001-B024 and the USPER statement; the study reads ODNI-UAP-D001 as the
+    witness narrative for the FBI Western US IR-photo set.'
+  claim_ru: 'Официальное поле PdfPair в CSV war.gov связывает ODNI-UAP-D001 (Релиз 02) с 32 записями Релиза 01: фото FBI A001-A008, B001-B024 и заявление USPER; исследование читает ODNI-UAP-D001 как свидетельское
+    повествование к набору ИК-фото FBI Западные США.'
+  type: observation
+  polarity: positive
+  scope_en: One official metadata field (PdfPair), one ODNI record and 32 FBI records.
+  scope_ru: Одно официальное поле метаданных (PdfPair), одна запись ODNI и 32 записи FBI.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/CHANGELOG.md:30
+    quote: ODNI-UAP-D001 pairs explicitly with 32 R01 records
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/manifest_r02.json:37
+    quote: ODNI-UAP-D001 (R02) explicitly pairs with FBI Photo A001-A008 + B001-B024 (R01) via official PdfPair field
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The war.gov CSV not containing a PdfPair value for ODNI-UAP-D001, or listing other record codes in it, would refute the statement.
+  falsifiable_by_ru: Отсутствие значения PdfPair для ODNI-UAP-D001 в CSV war.gov или другие коды записей в нём опровергли бы утверждение.
+  alternatives_en:
+  - PdfPair may link a bundle upload convenience, not a content relation.
+  alternatives_ru:
+  - PdfPair может отражать удобство загрузки пакета, а не связь по содержанию.
+  assumptions_en:
+  - The study read the PdfPair column of the CSV correctly.
+  assumptions_ru:
+  - Исследование верно прочитало столбец PdfPair в CSV.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-doe-first-contribution
+  claim_en: The study states that Release 02 is the first PURSUE release in which the Department of Energy contributes material (three records, all tied to the New Mexico nuclear-weapons complex), and reads
+    this as a change in institutional posture.
+  claim_ru: Исследование заявляет, что Релиз 02 — первый релиз PURSUE, в котором Министерство энергетики вносит материалы (три записи, все связаны с ядерно-оружейным комплексом Нью-Мексико), и трактует
+    это как смену институциональной позиции.
+  type: review-statement
+  polarity: positive
+  scope_en: Three DOE records of Release 02; the "categorical exclusion" background is the study's claim.
+  scope_ru: Три записи DOE Релиза 02; фон про «категорическое исключение» — утверждение исследования.
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9150
+    quote: R02 is the first PURSUE release in which DOE contributes material
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/topical/r02-nm-nuclear-complex-1948-1986.md:47
+    quote: DOE has contributed UAP records to PURSUE for the first time, breaking a multi-decade categorical-exclusion pattern
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A DOE UAP record in an earlier official release, or a DOE document stating that no categorical exclusion existed, would refute the posture-change reading.
+  falsifiable_by_ru: Запись DOE об НЛО в более раннем официальном релизе или документ DOE, говорящий об отсутствии категорического исключения, опроверг бы трактовку смены позиции.
+  alternatives_en:
+  - DOE may have contributed because the records were already cleared for other reasons (for example historic correspondence), not because of a policy change.
+  alternatives_ru:
+  - DOE могло внести записи потому, что они уже были рассекречены по иным причинам (например, историческая переписка), а не из-за смены политики.
+  assumptions_en:
+  - The study knows DOE's past release practice; no source for it is cited in the passages read.
+  assumptions_ru:
+  - Исследование знает прежнюю практику DOE; в прочитанных местах источник для этого не приведён.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-foo-1944-pdf-corrupted
+  claim_en: 'The earliest document of Release 01 (DOW-FOO-1944, foo-fighters / 415th Night Fighter Squadron, 1944-1945) cannot be opened: its PDF root has no /Kids array and qpdf, Ghostscript, pikepdf and
+    pdf2image all fail; the study states the corruption is in the war.gov file, because a re-download gave the same hash.'
+  claim_ru: 'Самый ранний документ Релиза 01 (DOW-FOO-1944, foo-fighters / 415-я эскадрилья ночных истребителей, 1944-1945) не открывается: в корне PDF нет массива /Kids, и qpdf, Ghostscript, pikepdf и
+    pdf2image все дают сбой; исследование заявляет, что повреждение в файле war.gov, так как повторная загрузка дала тот же хеш.'
+  type: observation
+  polarity: negative
+  scope_en: One PDF; four tools tested; one re-download.
+  scope_ru: Один PDF; проверены четыре инструмента; одна повторная загрузка.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/manifest.json:47
+    quote: '"recovery_status": "all failed; document irrecoverable from source artifact"'
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/catalog/irrelevant_sources.md:23
+    quote: Corruption is in the source artifact published by war.gov, not in the local copy (sha256 verified by re-download with identical hash).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A later war.gov copy of the same PDF that opens normally, or an archived earlier capture that opens, would refute "irrecoverable".
+  falsifiable_by_ru: Более поздняя копия того же PDF на war.gov, которая открывается, или архивный более ранний снимок, который открывается, опровергли бы «невосстановим».
+  alternatives_en:
+  - The scrape used browser download calls under rate-limiting (manifest scrape_notes); a truncated transfer repeated twice with the same bytes is less likely but possible.
+  - The portal may serve a damaged file deliberately or by error.
+  alternatives_ru:
+  - Сбор шёл через вызовы загрузки браузера при ограничении частоты (scrape_notes манифеста); усечённая передача с теми же байтами дважды маловероятна, но возможна.
+  - Портал мог отдавать повреждённый файл намеренно или по ошибке.
+  assumptions_en:
+  - The re-download used a path independent of the first download.
+  assumptions_ru:
+  - Повторная загрузка шла по пути, независимому от первой.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-centcom-sensor-monoculture
+  claim_en: The study states that about 28 D-series MISREPs and about 22 PR-series clips of Release 01 share one sensor stack (AN/DAS-4 EO/IR turret plus AIRHANDLER / GMESH SIGINT, no radar/RWR/MWS interrogation
+    of the UAP) and a small set of AFSOC squadrons, so the CENTCOM tranche is one command's view through one airframe family.
+  claim_ru: Исследование заявляет, что около 28 MISREP D-серии и около 22 клипов PR-серии Релиза 01 используют один сенсорный стек (турель AN/DAS-4 EO/IR плюс AIRHANDLER / GMESH SIGINT, без опроса НЛО радаром/RWR/MWS)
+    и небольшой набор эскадрилий AFSOC, так что транша CENTCOM — это взгляд одного командования через одно семейство платформ.
+  type: observation
+  polarity: positive
+  scope_en: About 50 records of Release 01, CENTCOM area, 2013-2026; counts are approximate ("~").
+  scope_ru: Около 50 записей Релиза 01, зона CENTCOM, 2013-2026; числа приблизительные («~»).
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:129
+    quote: share a single sensor stack — AN/DAS-4 EO/IR turret plus AIRHANDLER / GMESH SIGINT, no radar / RWR / MWS interrogation of UAP
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:133
+    quote: The CENTCOM tranche is one COCOM's view through one airframe family in one six-month declassification window.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A CENTCOM MISREP in the release that names a different sensor or platform family (radar, other unit) would weaken the monoculture reading; a full count by record would show whether
+    "~28" and "~22" hold.
+  falsifiable_by_ru: MISREP CENTCOM в релизе с другим сенсором или семейством платформ ослабил бы вывод о монокультуре; полный пересчёт по записям покажет, верны ли «~28» и «~22».
+  alternatives_en:
+  - The common stack may reflect which units were asked to submit, not which platforms saw the objects.
+  - Release selection by DoW may have favoured one unit family.
+  alternatives_ru:
+  - Общий стек может отражать то, каких подразделений просили сдать отчёты, а не то, какие платформы видели объекты.
+  - Отбор DoW мог отдать предпочтение одному семейству подразделений.
+  assumptions_en:
+  - The unit and sensor fields in the MISREPs were read correctly through redaction.
+  assumptions_ru:
+  - Поля подразделения и сенсора в MISREP прочитаны верно сквозь редактуру.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-centcom-harrison-declass
+  claim_en: The study reports that one officer, MG Richard A. Harrison (USCENTCOM Chief of Staff), signed the declassification of about 38 of about 40 CENTCOM records, in four MDR batches between October
+    2025 and March 2026.
+  claim_ru: Исследование сообщает, что один офицер, генерал-майор Richard A. Harrison (начальник штаба USCENTCOM), подписал рассекречивание около 38 из примерно 40 записей CENTCOM четырьмя пакетами MDR
+    с октября 2025 по март 2026.
+  type: observation
+  polarity: positive
+  scope_en: About 40 CENTCOM records; signature blocks of the MISREPs.
+  scope_ru: Около 40 записей CENTCOM; блоки подписей MISREP.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:137
+    quote: personally declassified ~38 of ~40 CENTCOM records.
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:139
+    quote: 'Six-month window, October 2025 – March 2026, grouped into four MDR batches:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A listing of the signature block of each CENTCOM record that shows other authorising officials for more than two records would refute the count.
+  falsifiable_by_ru: Перечень блоков подписей по каждой записи CENTCOM, показывающий других уполномоченных лиц более чем у двух записей, опроверг бы счёт.
+  alternatives_en:
+  - '"personally" is the study''s wording; a signature block does not show who reviewed the content.'
+  alternatives_ru:
+  - «лично» — формулировка исследования; блок подписи не показывает, кто проверял содержание.
+  assumptions_en:
+  - The signature line "Declassified on" names the person who made the decision.
+  assumptions_ru:
+  - Строка «Declassified on» называет лицо, принявшее решение.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-centcom-tegtmeier-exception
+  claim_en: 'D74 and D75 carry the signature of MG Brandon R. Tegtmeier with the wording "Recommended on: 2 June 2025", not "Declassified on"; the study calls this the only exception to the single-officer
+    pattern.'
+  claim_ru: 'D74 и D75 несут подпись генерал-майора Brandon R. Tegtmeier с формулировкой «Recommended on: 2 June 2025», а не «Declassified on»; исследование называет это единственным исключением из схемы
+    одного офицера.'
+  type: observation
+  polarity: positive
+  scope_en: Two MISREPs (D74, D75).
+  scope_ru: Два MISREP (D74, D75).
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:147
+    quote: 'Recommended on: 2 June 2025'
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:149
+    quote: The only exception to the authorising-official lock-in.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: D74 or D75 showing a different signature wording, or another CENTCOM record signed by a third officer, would refute the statement.
+  falsifiable_by_ru: D74 или D75 с иной формулировкой подписи либо другая запись CENTCOM, подписанная третьим офицером, опровергли бы утверждение.
+  alternatives_en:
+  - The study's reading that this is an inherited queue is an inference; the wording difference may be a template variant.
+  alternatives_ru:
+  - Прочтение исследования об унаследованной очереди — вывод; различие формулировки может быть вариантом шаблона.
+  assumptions_en:
+  - The transcripts of D74 and D75 preserve the signature wording.
+  assumptions_ru:
+  - Транскрипты D74 и D75 сохранили формулировку подписи.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-misrep-redaction-marker-by-year
+  claim_en: The study reports that the classification-marker form on DoW MISREPs changes by year (2016 bare 1.4a; 2020 1.4(a); 2022-2023 bare 1.4a plus FOIA footers; 2024 (b)(1)1.4a with a FOIA sub-paragraph;
+    2025 D8 reverts to 1.4(a)) and reads this as a template-version fingerprint.
+  claim_ru: Исследование сообщает, что форма маркера секретности на MISREP DoW меняется по годам (2016 голый 1.4a; 2020 1.4(a); 2022-2023 голый 1.4a плюс сноски FOIA; 2024 (b)(1)1.4a с подпунктом FOIA;
+    2025 D8 возвращается к 1.4(a)) и читает это как отпечаток версии шаблона.
+  type: observation
+  polarity: positive
+  scope_en: CENTCOM-area MISREPs, 2016-2025.
+  scope_ru: MISREP зоны CENTCOM, 2016-2025.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:155
+    quote: 2016 = bare `1.4a`; 2020 = `1.4(a)` parenthesized
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:155
+    quote: 2025's [`DOW-D8`](per-document/DOW-D8.md) reverts to `1.4(a)`
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A 2024 MISREP with the bare 1.4a marker, or a 2016 record with the parenthesised form, would break the year-to-form mapping.
+  falsifiable_by_ru: MISREP 2024 с голым маркером 1.4a или запись 2016 с формой в скобках нарушили бы соответствие «год — форма».
+  alternatives_en:
+  - The marker year may be the year of declassification marking, not the year of the template used at the event.
+  alternatives_ru:
+  - Год маркера может быть годом рассекречивания, а не годом шаблона на момент события.
+  assumptions_en:
+  - Marker text survived redaction and OCR unchanged.
+  assumptions_ru:
+  - Текст маркера пережил редактуру и OCR без изменений.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-aaro-pr28-pr29-mislabels
+  claim_en: 'The study reports two AARO pairing errors: PR28 is labelled as the video of MISREP D7 but its content matches D25 (diamond shape, 434 KTS, SWIR only), and PR29 is labelled D8 but matches D27
+    (vertical cylindrical pole/bar under the object).'
+  claim_ru: 'Исследование сообщает о двух ошибках парной привязки AARO: PR28 помечено как видео к MISREP D7, но по содержанию совпадает с D25 (форма ромба, 434 KTS, только SWIR), а PR29 помечено D8, но
+    совпадает с D27 (вертикальный цилиндрический шест/стержень под объектом).'
+  type: observation
+  polarity: negative
+  scope_en: Two video records and four MISREPs; judgement of content match is by the study.
+  scope_ru: Две видеозаписи и четыре MISREP; оценка совпадения содержимого — исследования.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:166
+    quote: PR28 metadata says D7 — content matches
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:167
+    quote: PR29 metadata says D8 — content matches
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A MISREP D7 text that describes a diamond at 434 KTS in SWIR, or an AARO note that confirms the D7 pairing, would refute the mislabel.
+  falsifiable_by_ru: Текст MISREP D7 с ромбом на 434 KTS в SWIR или пометка AARO, подтверждающая пару D7, опровергли бы ошибку метки.
+  alternatives_en:
+  - The AARO label may point to a related event on another sortie, not to the same sortie.
+  - The study's content match may rest on partial descriptions.
+  alternatives_ru:
+  - Метка AARO может указывать на связанное событие другого вылета, а не того же.
+  - Совпадение по содержанию у исследования может опираться на неполные описания.
+  assumptions_en:
+  - The study compared the full text of each MISREP with the video metadata.
+  assumptions_ru:
+  - Исследование сравнило полный текст каждого MISREP с метаданными видео.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-d44-d57-same-wording
+  claim_en: MISREPs D44 (4 Sept 2020) and D57 (15 Oct 2020), both from 1172 ATKS, use the same wording ("round, cold object in IR", "abrupt directional changes during the X minute contact") with the same
+    black-hot polarity; the study says they must be read as one observer with two events, not as independent confirmation.
+  claim_ru: MISREP D44 (4 сент 2020) и D57 (15 окт 2020), оба от 1172 ATKS, используют одинаковые формулировки («round, cold object in IR», «abrupt directional changes during the X minute contact») при
+    одной полярности black-hot; исследование считает, что их надо читать как одного наблюдателя с двумя событиями, а не как независимое подтверждение.
+  type: observation
+  polarity: negative
+  scope_en: Two Range Fouler MISREPs, 41 days apart.
+  scope_ru: Два MISREP типа Range Fouler с интервалом 41 день.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:179
+    quote: use identical "round, cold object in IR" + "abrupt directional changes during the X minute contact" lexical fingerprint
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:183
+    quote: should be treated as one observer with two events, not two independent observations
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Evidence that two different crews wrote D44 and D57 independently (different operators named in the unredacted forms) would refute the single-observer reading.
+  falsifiable_by_ru: Свидетельство, что D44 и D57 писали разные экипажи независимо (разные операторы в нередактированных формах), опровергло бы прочтение «один наблюдатель».
+  alternatives_en:
+  - A shared form template or a unit-wide standard phrase could produce identical wording without copying.
+  alternatives_ru:
+  - Общий шаблон формы или стандартная фраза подразделения могут дать одинаковые слова без копирования.
+  assumptions_en:
+  - The two forms came from the same unit; operator identity is redacted and so unknown.
+  assumptions_ru:
+  - Обе формы пришли из одного подразделения; личность оператора отредактирована и потому неизвестна.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-d33-d35-same-squadron
+  claim_en: MISREPs D33 and D35 are from the same unit (33 SOS, LGLR, AFSOC), two days apart (27 and 29 Oct 2023), describe sea-skim objects at 80 and 30 MPH, and have companion videos PR34 and PR35; the
+    study treats them as one operator team seeing similar phenomena twice, not as independent evidence.
+  claim_ru: MISREP D33 и D35 принадлежат одному подразделению (33 SOS, LGLR, AFSOC), с интервалом в два дня (27 и 29 окт 2023), описывают объекты в режиме sea-skim на 80 и 30 MPH и имеют видео PR34 и PR35;
+    исследование считает их одной операторской командой, дважды видевшей схожие явления, а не независимым свидетельством.
+  type: observation
+  polarity: positive
+  scope_en: Two MISREPs, two videos, one unit.
+  scope_ru: Два MISREP, два видео, одно подразделение.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:189
+    quote: Both 33 SOS / LGLR / AFSOC, two days apart (27 Oct 2023 / 29 Oct 2023)
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:193
+    quote: Phenomenologically real but evidentially one operator team observing similar phenomena over two sorties.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Different crews named for D33 and D35 in unredacted forms would refute the one-team reading.
+  falsifiable_by_ru: Разные экипажи для D33 и D35 в нередактированных формах опровергли бы прочтение «одна команда».
+  alternatives_en:
+  - Two different crews of the same squadron may have flown the two sorties.
+  - '"Phenomenologically real" is the study''s judgement; the records cannot exclude a common mundane cause.'
+  alternatives_ru:
+  - Два вылета могли выполнять разные экипажи одной эскадрильи.
+  - «Феноменологически реальное» — суждение исследования; записи не исключают общей обыденной причины.
+  assumptions_en:
+  - Both sorties were flown in the same area by the same squadron.
+  assumptions_ru:
+  - Оба вылета выполнены в одном районе одной эскадрильей.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-d32-plasma-physical-state
+  claim_en: In MISREP D32 (Syria, 20 Oct 2024) the operator selected "Plasma" in the structured "UAP Physical State" field; the study says it is the only CENTCOM record where this was done, and the report
+    describes a 45-minute light/glare sequence (1559-1644Z) with a lasing event explicitly excluded.
+  claim_ru: В MISREP D32 (Сирия, 20 окт 2024) оператор выбрал «Plasma» в структурированном поле «UAP Physical State»; исследование говорит, что это единственная запись CENTCOM с таким выбором, а отчёт описывает
+    45-минутную последовательность света/бликов (1559-1644Z) с явным исключением лазерного события.
+  type: observation
+  polarity: positive
+  scope_en: One MISREP; the "only" claim covers the CENTCOM records read by the study.
+  scope_ru: Один MISREP; «единственная» относится к записям CENTCOM, прочитанным исследованием.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:213
+    quote: is the only CENTCOM record where the operator selected `Plasma` from the structured
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:215
+    quote: aircrew explicitly excluded a lasing event
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Another CENTCOM MISREP with "Plasma" selected would refute "only"; a D32 form showing a different physical state would refute the claim itself.
+  falsifiable_by_ru: Другой MISREP CENTCOM с выбранным «Plasma» опроверг бы «единственная»; форма D32 с другим физическим состоянием опровергла бы само утверждение.
+  alternatives_en:
+  - The "Plasma" choice may be a dropdown mis-selection or an operator habit, not a physical assessment.
+  alternatives_ru:
+  - Выбор «Plasma» может быть ошибкой выбора в списке или привычкой оператора, а не физической оценкой.
+  assumptions_en:
+  - The transcript shows the dropdown value correctly.
+  assumptions_ru:
+  - Транскрипт верно показывает значение списка.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-d55-conventional-attribution
+  claim_en: MISREP D55 (Latakia, 18 Nov 2016, P-8A) records a sea-skim object at about 500 KTS outbound from a Russian Kalibr-capable task group and assesses it as "standard activity consistent with the
+    assessed activity of the KCTG"; the study calls it the only modern military encounter with a conventional-weapon attribution in the document.
+  claim_ru: MISREP D55 (Латакия, 18 нояб 2016, P-8A) фиксирует sea-skim объект около 500 KTS, удаляющийся от российской оперативной группы с Kalibr, и оценивает его как «standard activity consistent with
+    the assessed activity of the KCTG»; исследование называет это единственной современной военной встречей с отнесением к обычному оружию внутри документа.
+  type: observation
+  polarity: negative
+  scope_en: One MISREP; an explained case.
+  scope_ru: Один MISREP; объяснённый случай.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:225
+    quote: '"assessed to be standard activity consistent with the assessed activity of the KCTG."'
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:229
+    quote: Earliest record in the modern military tranche and the baseline / explained case
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Another MISREP in the release that gives a conventional attribution would refute "only".
+  falsifiable_by_ru: Другой MISREP в релизе с отнесением к обычному объекту опроверг бы «единственная».
+  alternatives_en:
+  - The KCTG attribution is the assessing unit's view, not independently checked.
+  alternatives_ru:
+  - Отнесение к KCTG — мнение оценивающего подразделения, независимо не проверено.
+  assumptions_en:
+  - No other record in the release was read as conventionally attributed.
+  assumptions_ru:
+  - Ни одна другая запись релиза не прочитана как отнесённая к обычному объекту.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-d28-uap-through-sensors-griffin
+  claim_en: MISREP D28 (Iraq, AYN AL ASAD, 20 Sept 2024, 16 SOS AC-130) states that a UAP flew through the aircraft sensors at high speed between the release and impact of an AGM-176 Griffin missile, creating
+    an IR lens flare on the MX-20 and MX-25 sensors, and that it is unknown whether an object detached from the primary UAP.
+  claim_ru: MISREP D28 (Ирак, AYN AL ASAD, 20 сент 2024, 16 SOS AC-130) сообщает, что НЛО пролетело через сенсоры самолёта на высокой скорости между пуском и попаданием ракеты AGM-176 Griffin, создав ИК-блик
+    на сенсорах MX-20 и MX-25, и что неизвестно, отделился ли объект от основного НЛО.
+  type: observation
+  polarity: positive
+  scope_en: One MISREP; the sensor data are not in the release.
+  scope_ru: Один MISREP; данные сенсоров в релиз не входят.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:235
+    quote: '''FLY'' THROUGH THE AIRCRAFT SENSORS AT A HIGH RATE OF SPEED'
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:239
+    quote: IT IS UNKNOWN AT THIS TIME WHETHER AN OBJECT DETACHED ITSELF FROM THE PRIMARY UAP IMMEDIATELY BEFORE LEAVING THE SENSOR FIELD OF VIEW.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The raw MX-20/MX-25 video showing a bird, insect, debris or missile-plume fragment crossing the field would explain it; the form text differing from the quotes would refute the claim.
+  falsifiable_by_ru: Исходное видео MX-20/MX-25, показывающее птицу, насекомое, обломок или фрагмент шлейфа ракеты, объяснило бы эпизод; иной текст формы опроверг бы утверждение.
+  alternatives_en:
+  - Debris or a plume fragment from the missile itself passing the sensor.
+  - A lens flare produced by the sensor optics during the missile's motor burn.
+  alternatives_ru:
+  - Обломок или фрагмент шлейфа самой ракеты вблизи сенсора.
+  - Блик оптики сенсора во время работы двигателя ракеты.
+  assumptions_en:
+  - The scare-quoted "FLY" in the form is an operator word choice, not a measured track.
+  assumptions_ru:
+  - Слово «FLY» в кавычках — выбор слова оператором, а не измеренный трек.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-centcom-share-of-corpus
+  claim_en: The study estimates that roughly 40-45% of the modern-military holdings of Release 01 are from the CENTCOM area, and that about 36 of the 51 Release 02 video records (PR050-PR099) are CENTCOM,
+    so both releases are weighted to one command.
+  claim_ru: Исследование оценивает, что примерно 40-45% современных военных материалов Релиза 01 относятся к зоне CENTCOM и что около 36 из 51 видеозаписи Релиза 02 (PR050-PR099) относятся к CENTCOM, так
+    что оба релиза смещены к одному командованию.
+  type: observation
+  polarity: positive
+  scope_en: Approximate shares ("Roughly", "~"); location labels are portal metadata, some wrong per the study.
+  scope_ru: Приблизительные доли («Roughly», «~»); метки мест — метаданные портала, часть неверна по данным исследования.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:8874
+    quote: Roughly 40-45% of all PURSUE modern-military holdings are CENTCOM AOR
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9189
+    quote: ~36 of 51 records are CENTCOM
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A record-by-record count of location fields giving shares clearly outside these ranges would refute the estimate.
+  falsifiable_by_ru: Пошаговый пересчёт полей места по записям, дающий доли явно вне этих диапазонов, опроверг бы оценку.
+  alternatives_en:
+  - Some location metadata is wrong (see the filename-vs-geography finding), so the shares could shift after correction.
+  alternatives_ru:
+  - Часть метаданных мест неверна (см. вывод об ошибках имени файла и географии), поэтому доли могут сместиться после исправления.
+  assumptions_en:
+  - Portal location labels are used as given.
+  assumptions_ru:
+  - Метки мест портала используются как есть.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-filename-vs-geography-errors
+  claim_en: 'The study reports that portal filenames of several Release 01 records contradict the record content: D42 "Japan, 2023" is central Iraq in Aug 2020, D8 "Djibouti, 2025" is the Eastern Mediterranean,
+    D28 "East China Sea, 2024" is Iraq (AYN AL ASAD), D20 "Southern United States, 2023" is a Syria sortie; three file-level date traps are also listed (composite-sketch production date, slide-deck release
+    date, 12/31/99 sensor stamp).'
+  claim_ru: 'Исследование сообщает, что имена файлов портала у нескольких записей Релиза 01 противоречат содержимому: D42 «Japan, 2023» — центральный Ирак, авг 2020; D8 «Djibouti, 2025» — Восточное Средиземноморье;
+    D28 «East China Sea, 2024» — Ирак (AYN AL ASAD); D20 «Southern United States, 2023» — вылет над Сирией; перечислены также три ловушки дат на уровне файлов (дата выпуска композита, дата релиза слайдов,
+    штамп сенсора 12/31/99).'
+  type: observation
+  polarity: negative
+  scope_en: Four geography mismatches and three date mismatches, named by the study.
+  scope_ru: Четыре несовпадения географии и три несовпадения дат, названные исследованием.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:703
+    quote: D28 filename "East China Sea, 2024" — actual MGRS in Iraq AYN AL ASAD
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:691
+    quote: '`2024-04-30-composite-sketch.pdf` (FBI Lab production date; sighting Sept 2023)'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: MGRS grid values in the MISREPs that fall in the area named by the filename would refute the mismatch for that record.
+  falsifiable_by_ru: Значения сетки MGRS в MISREP, попадающие в район из имени файла, опровергли бы несовпадение для этой записи.
+  alternatives_en:
+  - The filename may name the unit's home station or the reporting command, not the event location.
+  alternatives_ru:
+  - Имя файла может называть место базирования или отчитывающееся командование, а не место события.
+  assumptions_en:
+  - MGRS and sortie fields in the MISREP are correct; the filename is the faulty part.
+  assumptions_ru:
+  - Поля MGRS и вылета в MISREP верны; ошибочна именно часть с именем файла.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-western-us-2023-four-phenomena
+  claim_en: 'Record DOW-WESTERN-US-2023 describes four phenomena observed by 7 federal law-enforcement special agents in 3 teams over 2 consecutive days: orange orbs launching red orblets (at least 5 occurrences),
+    a stationary orange orb of 12-18 m, a "Dark Kite" moving laterally "with zero resistance", and a semi-transparent "Transparent Kite" confirmed with night-vision goggles.'
+  claim_ru: 'Запись DOW-WESTERN-US-2023 описывает четыре явления, наблюдавшиеся 7 спецагентами федеральных правоохранительных органов в 3 группах в течение 2 последовательных дней: оранжевые орбы, выпускающие
+    красные орбы-малыши (не менее 5 случаев), неподвижный оранжевый орб 12-18 м, «Dark Kite», движущийся боково «with zero resistance», и полупрозрачный «Transparent Kite», подтверждённый ПНВ.'
+  type: observation
+  polarity: positive
+  scope_en: Witness reports of 2023 events; the identities and the site are redacted.
+  scope_ru: Свидетельские отчёты о событиях 2023 года; личности и место отредактированы.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:249
+    quote: DOW-WESTERN-US-2023 four-phenomena observation by 7 federal LE special agents in 3 teams over 2 consecutive days.
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:252
+    quote: (a) "orbs launching orbs" — orange spawning red orblets, ≥5 occurrences across 6 agents × 3 teams × 2 days
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:254
+    quote: (c) Dark Kite — lateral motion "with zero resistance," stopped at ~100 m off-road
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Instrument data (video, radar) of the same nights showing drones, flares, aircraft or vehicle lights would explain the reports; unredacted witness statements that differ from the slide
+    deck would refute the summary.
+  falsifiable_by_ru: Данные приборов (видео, радар) тех же ночей, показывающие дроны, ракеты-ловушки, самолёты или огни машин, объяснили бы сообщения; нередактированные показания, расходящиеся со слайдами,
+    опровергли бы сводку.
+  alternatives_en:
+  - Unmanned aircraft with lights, or flares, observed at night and judged by eye.
+  - Shared suggestion between agents who talked during the event.
+  alternatives_ru:
+  - Беспилотники с огнями или ракеты-ловушки, наблюдавшиеся ночью и оценённые на глаз.
+  - Взаимное внушение между агентами, общавшимися во время события.
+  assumptions_en:
+  - The witnesses were separate enough to count as 6-7 observers; the record does not show their independence.
+  assumptions_ru:
+  - Свидетели были достаточно независимы, чтобы считаться 6-7 наблюдателями; запись не показывает их независимости.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-western-us-2023-aaro-compelling
+  claim_en: The release metadata classifies the Western US 2023 event as "among the most compelling within AARO's current holdings"; the study says this is the only such framing in the release and that
+    it departs from AARO's neutral public posture.
+  claim_ru: Метаданные релиза относят событие Запад США 2023 к «among the most compelling within AARO's current holdings»; исследование говорит, что это единственная такая формулировка в релизе и что она
+    отходит от нейтральной публичной позиции AARO.
+  type: observation
+  polarity: positive
+  scope_en: Wording of the release metadata for two 2023 cases (Western US and the bronze ellipsoid).
+  scope_ru: Формулировка метаданных релиза для двух случаев 2023 года (Запад США и бронзовый эллипсоид).
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:59
+    quote: '"among the most compelling within AARO''s current holdings"'
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:6757
+    quote: the appearance of "most compelling" and "opened a case" in official PURSUE Release 01 metadata is a departure from that neutrality
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The same phrase on other records of the portal CSV would refute "only such framing".
+  falsifiable_by_ru: Та же фраза у других записей в CSV портала опровергла бы «единственная такая формулировка».
+  alternatives_en:
+  - '"Compelling" may be the editor''s word for the slide deck topic, not an analytic verdict.'
+  alternatives_ru:
+  - «Compelling» может быть словом редактора о теме слайдов, а не аналитическим вердиктом.
+  assumptions_en:
+  - The metadata text was copied from the portal without change.
+  assumptions_ru:
+  - Текст метаданных скопирован с портала без изменений.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-ellipsoid-2023-size-and-phenomenology
+  claim_en: The FBI Lab estimate for the September 2023 bronze metallic ellipsoid is 130-195 ft long, anchored to a witness estimate of "two or three Blackhawk helicopters lined up nose to tail" (64.8 ft
+    x 2-3); witnesses describe it hovering, silent, with an intense white light at the east end, vanishing after 5-10 seconds.
+  claim_ru: Оценка FBI Lab для бронзового металлического эллипсоида сентября 2023 — длина 130-195 футов, привязанная к оценке свидетеля «two or three Blackhawk helicopters lined up nose to tail» (64,8 фута
+    x 2-3); свидетели описывают его зависшим, бесшумным, с интенсивным белым светом на восточном конце, исчезнувшим через 5-10 секунд.
+  type: observation
+  polarity: positive
+  scope_en: Three federal-employee witnesses at an undisclosed US test site; the size is a verbal estimate.
+  scope_ru: Три свидетеля-федеральных служащих на нераскрытом американском полигоне; размер — словесная оценка.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:267
+    quote: 'September 2023 bronze metallic ellipsoid: 130–195 ft length.'
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:269
+    quote: FBI Lab range anchored to lead witness's "two or three Blackhawk helicopters lined up nose to tail" verbal estimate (Blackhawk fuselage 64.8 ft × 2–3 = 129.6–194.4 ft).
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:275
+    quote: Intense diamond-white light on eastern end ("like looking into the sun")
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Radar, optical or range-control logs of the site for that evening would test the size and the vanishing; witness accounts differing from the Lab composite would refute the summary.
+  falsifiable_by_ru: Журналы радара, оптики или управления полигоном за тот вечер проверили бы размер и исчезновение; показания свидетелей, расходящиеся с композитом Lab, опровергли бы сводку.
+  alternatives_en:
+  - A bright aircraft or reflection seen head-on with misjudged distance (size from an unknown range is not fixed).
+  - A test article at the site.
+  alternatives_ru:
+  - Яркий самолёт или отражение, виденное в лоб с ошибкой в дальности (размер при неизвестной дальности не определён).
+  - Испытываемое изделие на полигоне.
+  assumptions_en:
+  - The Blackhawk comparison reflects the witness's real size impression and not a hint from the interviewer.
+  assumptions_ru:
+  - Сравнение с Blackhawk отражает реальное впечатление свидетеля о размере, а не подсказку интервьюера.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-ellipsoid-page1-withheld
+  claim_en: For the September 2023 ellipsoid case only serial Sr3 was released in full; Sr4 and Sr5 were released as page 2 of 2 only, and the study reads the page-1 absence in both as deliberate and not
+    covered by the stated redaction policy.
+  claim_ru: По делу об эллипсоиде сентября 2023 только серия Sr3 выпущена полностью; Sr4 и Sr5 выпущены только как страница 2 из 2, и исследование читает отсутствие страницы 1 в обеих как намеренное и не
+    охваченное заявленной политикой редактуры.
+  type: observation
+  polarity: negative
+  scope_en: Two FBI serials (Sr4, Sr5); the reason for absence is not stated in the release.
+  scope_ru: Две серии FBI (Sr4, Sr5); причина отсутствия в релизе не указана.
+  record_status: open
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:291
+    quote: FBI Lab released only Sr3 in full; Sr4 and Sr5 are page 2 of 2 only.
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:293
+    quote: The page-1 withholding asymmetry is consistent across both serials
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An official statement or a complete copy showing that page 1 was lost in scanning or never existed would refute "deliberate".
+  falsifiable_by_ru: Официальное заявление или полная копия, показывающие, что страница 1 потеряна при сканировании или не существовала, опровергли бы «намеренно».
+  alternatives_en:
+  - Scanning or bundling error at the release stage.
+  - Page 1 holds only identity data covered by the stated redaction policy and was dropped as a whole.
+  alternatives_ru:
+  - Ошибка сканирования или компоновки при выпуске.
+  - Страница 1 содержит только данные личности, подпадающие под заявленную политику, и снята целиком.
+  assumptions_en:
+  - The portal copies are the complete released set.
+  assumptions_ru:
+  - Копии с портала — полный выпущенный набор.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-aaro-event2-measurement-undisclosed
+  claim_en: AARO's post-event measurement of "Large, Fiery Orb" (Event 2) gives about 1050 m distance and 12-18 m diameter, against witness estimates of about 500-600 m ("small helicopter cockpit"); the
+    study notes that AARO does not disclose the instrument, the uncertainty, the survey baseline or any peer review.
+  claim_ru: Постсобытийное измерение AARO для «Large, Fiery Orb» (Событие 2) даёт около 1050 м и диаметр 12-18 м против свидетельских оценок около 500-600 м («small helicopter cockpit»); исследование отмечает,
+    что AARO не раскрывает прибор, неопределённость, базис измерения и рецензирование.
+  type: observation
+  polarity: negative
+  scope_en: One event, one measurement; method not in the release.
+  scope_ru: Одно событие, одно измерение; метод в релиз не входит.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:311
+    quote: A ~2× distance correction and an order-of-magnitude size correction over the witness verbal estimates
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:327
+    quote: The validity of AARO's "compelling" classification rests partly on this independent measurement; without instrument disclosure, the claim is unfalsifiable.
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A release of the instrument, baseline and uncertainty for the measurement would allow a test; an AARO note giving them would refute "not disclosed".
+  falsifiable_by_ru: Публикация прибора, базиса и неопределённости измерения позволила бы проверку; пометка AARO с ними опровергла бы «не раскрыто».
+  alternatives_en:
+  - The distance could come from simple terrain triangulation, whose error is large for a moving light.
+  alternatives_ru:
+  - Дальность могла быть получена простой триангуляцией по местности, чья ошибка велика для движущегося огня.
+  assumptions_en:
+  - No method note exists in the full release outside the records read by the study.
+  assumptions_ru:
+  - Описания метода нет в полном релизе за пределами записей, прочитанных исследованием.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-fbi-ir-b-series-two-bursts
+  claim_en: 'The 24 FBI-IR B-series frames all carry the placeholder date stamp 12/31/99 (sensor clock unset), but their time-of-day stamps resolve into two bursts: about 18:10:00-18:12:16 (10 frames, mostly
+    one object) and about 18:18:53-18:21:02 (12 frames, mostly two objects), separated by about 6 min 37 s.'
+  claim_ru: 'Все 24 кадра серии FBI-IR B несут фиктивную дату 12/31/99 (часы сенсора не установлены), но отметки времени суток складываются в два всплеска: около 18:10:00-18:12:16 (10 кадров, в основном
+    один объект) и около 18:18:53-18:21:02 (12 кадров, в основном два объекта) с промежутком около 6 мин 37 с.'
+  type: observation
+  polarity: positive
+  scope_en: Time stamps read by OCR from the on-screen display of the frames; 2 of 24 frames are not in either burst.
+  scope_ru: Отметки времени считаны OCR с экранной индикации кадров; 2 из 24 кадров не входят в оба всплеска.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:333
+    quote: All 24 frames carry the bogus `12/31/99` placeholder date stamp
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:339
+    quote: 'Inter-burst gap: ~6 minutes 37 seconds'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A re-read of the on-screen time stamps (the study itself notes OCR limits on the HUD) that gives other times would refute the burst structure.
+  falsifiable_by_ru: Повторное чтение экранных отметок времени (исследование само отмечает пределы OCR для HUD), дающее другое время, опровергло бы структуру всплесков.
+  alternatives_en:
+  - OCR misreads of the time digits.
+  - The sensor clock may drift, so absolute times are not valid even if the order is.
+  alternatives_ru:
+  - Ошибки OCR в цифрах времени.
+  - Часы сенсора могут дрейфовать, и абсолютные времена неверны, даже если порядок верен.
+  assumptions_en:
+  - The time-of-day part of the stamp is internally consistent and ordered (stated by the study).
+  assumptions_ru:
+  - Часть отметки со временем суток внутренне согласована и упорядочена (по утверждению исследования).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-fbi-ir-b07-helicopter-link
+  claim_en: The study proposes that frame FBI-IR-B07 (the only B-series frame whose AARO description names a helicopter) shows the aircraft of the late-2025 FBI-USPER-302 pursuit; it says neither AARO nor
+    the FBI publishes this link, and explains a roughly 3 h 52 min time offset as an unset-clock displacement.
+  claim_ru: Исследование предполагает, что кадр FBI-IR-B07 (единственный кадр серии B, где описание AARO называет вертолёт) показывает воздушное судно из погони конца 2025 года в FBI-USPER-302; оно говорит,
+    что ни AARO, ни FBI эту связь не публикуют, и объясняет разницу около 3 ч 52 мин смещением неустановленных часов.
+  type: observation
+  polarity: positive
+  scope_en: Study inference linking two records; not stated in either official document.
+  scope_ru: Вывод исследования, связывающий две записи; ни в одном официальном документе не заявлен.
+  record_status: open
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:351
+    quote: FBI-IR-B07 is the only B-series frame whose AARO description identifies a helicopter.
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:357
+    quote: Neither AARO nor FBI publishes this linkage.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A different call sign, aircraft type or date in the unredacted 302, or a sensor-clock check ruling out the offset, would refute the link.
+  falsifiable_by_ru: Другой позывной, тип воздушного судна или дата в нередактированном 302 либо проверка часов сенсора, исключающая смещение, опровергли бы связь.
+  alternatives_en:
+  - The helicopter in B07 is a different aircraft on another night.
+  - The time offset is a coincidence fitted afterwards (the Pacific-time explanation is a post-hoc fit).
+  alternatives_ru:
+  - Вертолёт в B07 — другое воздушное судно в другую ночь.
+  - Разница во времени — совпадение, подогнанное задним числом (объяснение тихоокеанским временем — подгонка).
+  assumptions_en:
+  - The sensor clock was off by a fixed, Pacific-time-sized offset.
+  assumptions_ru:
+  - Часы сенсора сбиты на постоянную величину, равную сдвигу тихоокеанского времени.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-usper-302-orb-flareups
+  claim_en: The late-2025 record FBI-USPER-302 (SECRET//NOFORN) documents 6 time-stamped horizontal-formation orb flare-ups in about 30 minutes; each formation lights in sequence over 10-15 seconds and
+    flares down in the opposite order.
+  claim_ru: Запись конца 2025 года FBI-USPER-302 (SECRET//NOFORN) документирует 6 вспышек орбов в горизонтальной формации с отметкой времени за около 30 минут; каждая формация загорается последовательно
+    за 10-15 секунд и гаснет в обратном порядке.
+  type: observation
+  polarity: positive
+  scope_en: One witness-based FBI form; heavily redacted.
+  scope_ru: Одна свидетельская форма FBI; сильно отредактирована.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:365
+    quote: documents 6 time-stamped horizontal-formation orb flare-ups in ~30 minutes, with reverse-order activation/deactivation.
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:367
+    quote: Each formation activates sequentially over 10–15 seconds
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Instrument data from the same night showing aircraft or drone light patterns with that sequence would explain the pattern.
+  falsifiable_by_ru: Данные приборов той же ночи, показывающие огни воздушных судов или дронов с такой последовательностью, объяснили бы схему.
+  alternatives_en:
+  - Drones or aircraft with sequenced lights.
+  - Lens or eye effects producing a sequential pattern.
+  alternatives_ru:
+  - Дроны или самолёты с последовательными огнями.
+  - Эффекты оптики или зрения, дающие последовательный рисунок.
+  assumptions_en:
+  - The agent's summary preserves the witness account without paraphrase.
+  assumptions_ru:
+  - Резюме агента сохраняет показания свидетеля без пересказа.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-usper-302-orbs-pursue-aircraft
+  claim_en: In FBI-USPER-302 Witness 1 closes with the inference that the orbs "appeared to break off from [CALL SIGN 1] and pursue the [MILITARY AIRCRAFT]"; the study calls this the most analytically loaded
+    sentence of the record and says the FBI agent preserved it verbatim.
+  claim_ru: В FBI-USPER-302 Свидетель 1 завершает вывод, что орбы «appeared to break off from [CALL SIGN 1] and pursue the [MILITARY AIRCRAFT]»; исследование называет это самым нагруженным предложением
+    записи и говорит, что агент FBI сохранил его дословно.
+  type: observation
+  polarity: positive
+  scope_en: One witness inference, reported by the agent.
+  scope_ru: Один вывод свидетеля, переданный агентом.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:371
+    quote: the orbs appeared to break off from `[CALL SIGN 1]` and pursue the `[MILITARY AIRCRAFT]`
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:371
+    quote: implies target-selection behavior and intentional pursuit
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A recorded track showing the orb lights fixed in the sky while the aircraft moved would refute the impression of pursuit.
+  falsifiable_by_ru: Записанный трек, где огни орбов неподвижны в небе, пока воздушное судно движется, опроверг бы впечатление преследования.
+  alternatives_en:
+  - 'Parallax: stationary lights appear to follow a moving observer.'
+  alternatives_ru:
+  - 'Параллакс: неподвижные огни кажутся следующими за движущимся наблюдателем.'
+  assumptions_en:
+  - '"Break off" and "pursue" describe what the witness saw, not what the study infers.'
+  assumptions_ru:
+  - «Break off» и «pursue» описывают увиденное свидетелем, а не вывод исследования.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-roswell-teletype-1947
+  claim_en: FBI master-case section S01 contains the 8 July 1947 Dallas-to-Cincinnati teletype, which says that Major Curtan of Eighth Air Force advised by telephone that an object purporting to be a flying
+    disc was recovered near Roswell, New Mexico, hexagonal and suspended from a balloon by cable.
+  claim_ru: Раздел S01 главного дела FBI содержит телетайп Даллас-Цинциннати от 8 июля 1947, где сказано, что майор Curtan из штаба Восьмой воздушной армии сообщил по телефону о том, что близ Розуэлла,
+    Нью-Мексико, найден объект, выдаваемый за летающий диск, шестиугольный и подвешенный на тросе к аэростату.
+  type: observation
+  polarity: positive
+  scope_en: One teletype of 8 July 1947 in the FBI file 62-HQ-83894.
+  scope_ru: Один телетайп от 8 июля 1947 в деле FBI 62-HQ-83894.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:381
+    quote: MAJOR CURTAN, HEADQUARTERS EIGHTH AIR FORCE TELEPHONICALLY ADVISED THIS OFFICE THAT AN OBJECT PURPORTING TO BE A FLYING DISC WAS RECOVERED NEAR ROSWELL, NEW MEXICO
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:379
+    quote: 'Dallas-to-Cincinnati 6:17 PM:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The teletype text in the FBI Vault copy reading differently would refute the study's transcription.
+  falsifiable_by_ru: Иной текст телетайпа в копии FBI Vault опроверг бы транскрипцию исследования.
+  alternatives_en:
+  - The study quotes with ellipses; wording around the ellipses is not shown.
+  alternatives_ru:
+  - Исследование цитирует с многоточиями; слова вокруг пропусков не показаны.
+  assumptions_en:
+  - OCR of a 1947 teletype preserved the capitals and words correctly.
+  assumptions_ru:
+  - OCR телетайпа 1947 верно сохранил заглавные буквы и слова.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-cabell-memo-1949-propulsion-taxonomy
+  claim_en: 'The 1949 Cabell Memorandum #4 (serial Sr164) sets a witness-reporting taxonomy whose Section 14 ("Support") and Section 15 ("Propulsion") list propeller/jet, rotor, aerodynamic vanes (Katzmayr
+    oscillating airfoil) and aerostatic lift / vertical jet / rotating cylinder; the study notes it has no slot for plasma, field propulsion, gravity manipulation, MHD or zero-point.'
+  claim_ru: 'Меморандум Cabell #4 1949 (серия Sr164) задаёт таксономию отчётов свидетелей, где Раздел 14 («Support») и Раздел 15 («Propulsion») перечисляют винт/реактивный, ротор, аэродинамические лопасти
+    (колеблющийся аэропрофиль Katzmayr) и аэростатическую подъёмную силу / вертикальную струю / вращающийся цилиндр; исследование отмечает, что в ней нет места для плазмы, полевой тяги, управления гравитацией,
+    МГД или нулевой точки.'
+  type: observation
+  polarity: positive
+  scope_en: One 1949 form; four copies exist in the release (duplicates).
+  scope_ru: Одна форма 1949; в релизе четыре копии (дубликаты).
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:391
+    quote: 'Section 14 ("Support") and Section 15 ("Propulsion") establish a witness-reporting taxonomy:'
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:403
+    quote: no slot for plasma, field propulsion, gravity manipulation, MHD, or zero-point
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The original Sr164 text with a section or category for other propulsion types would refute the study's reading of its categories.
+  falsifiable_by_ru: Исходный текст Sr164 с разделом или категорией для других типов тяги опроверг бы прочтение категорий исследованием.
+  alternatives_en:
+  - The form may have had free-text fields where other propulsion types could be written.
+  alternatives_ru:
+  - В форме могли быть поля свободного текста, где можно записать другие типы тяги.
+  assumptions_en:
+  - The OCR of the form lists all categories.
+  assumptions_ru:
+  - OCR формы перечисляет все категории.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-propulsion-taxonomy-unchanged-75-years
+  claim_en: 'The study claims that the U.S. government''s propulsion taxonomy has been functionally unchanged since 1949: the 1949 categories persist in modern AARO MISREP "UAP Propulsion Means" fields,
+    which are consistently "UNK", so in 75 years no category able to describe what witnesses report was developed.'
+  claim_ru: 'Исследование утверждает, что американская правительственная таксономия двигателей функционально не менялась с 1949 года: категории 1949 сохраняются в современных полях «UAP Propulsion Means»
+    MISREP AARO, которые стабильно имеют значение «UNK», поэтому за 75 лет не создано категории, способной описать то, о чём сообщают свидетели.'
+  type: review-statement
+  polarity: positive
+  scope_en: Cross-record claim about forms from 1949 and 2013-2026; based on the MISREPs in this release only.
+  scope_ru: Сквозное утверждение о формах 1949 и 2013-2026; основано только на MISREP этого релиза.
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:403
+    quote: persisted into modern AARO MISREP "UAP Propulsion Means" fields (consistently "UNK")
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:407
+    quote: 75 years of US government witness-collection forms have never developed a propulsion category capable of describing what witnesses actually report.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A documented revision of the propulsion field list between 1949 and 2024 that adds new categories, or MISREPs with non-"UNK" values in that field, would refute the claim.
+  falsifiable_by_ru: Документированный пересмотр списка полей по тяге между 1949 и 2024 с новыми категориями или MISREP со значениями поля, отличными от «UNK», опровергли бы утверждение.
+  alternatives_en:
+  - The "UNK" values may reflect that operators cannot judge propulsion from sensor video, not a defect of the form.
+  - Other forms in use between 1949 and 2024 (for example Blue Book forms) are not in this release.
+  alternatives_ru:
+  - Значения «UNK» могут отражать то, что операторы не могут судить о тяге по видео сенсоров, а не дефект формы.
+  - Другие формы 1949-2024 (например, формы Blue Book) в этом релизе отсутствуют.
+  assumptions_en:
+  - The 2024 MISREP template descends from the 1949 form; no document read shows this lineage.
+  assumptions_ru:
+  - Шаблон MISREP 2024 происходит от формы 1949; ни один прочитанный документ этого родства не показывает.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-socorro-1964-byrnes-report
+  claim_en: 'FBI serial Sr438 contains Special Agent D. Arthur Byrnes Jr.''s 8 May 1964 report on the Socorro, New Mexico landing of 24 April 1964: a whitish/aluminum ovoid craft with two leg supports,
+    two figures in white coveralls, vertical-flame liftoff, and ground marks (4 rectangular indentations 16"x6"x2", 3 burned grass patches, 3 circular marks).'
+  claim_ru: 'Серия FBI Sr438 содержит отчёт спецагента D. Arthur Byrnes Jr. от 8 мая 1964 о посадке в Сокорро, Нью-Мексико, 24 апреля 1964: белесый/алюминиевый яйцевидный аппарат на двух опорах, две фигуры
+    в белых комбинезонах, взлёт на вертикальном пламени и следы на земле (4 прямоугольных вдавления 16"x6"x2", 3 пятна выжженной травы, 3 круглые отметки).'
+  type: observation
+  polarity: positive
+  scope_en: One witness (the officer) plus agent's inspection of the site, 1964.
+  scope_ru: Один свидетель (полицейский) плюс осмотр места агентом, 1964.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:413
+    quote: 24 April 1964, ~5:45 PM MST. Whitish/aluminum ovoid landed craft with two leg supports
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:422
+    quote: 4 rectangular indentations 16"×6"×2"
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Independent site documentation (photos, soil analysis, other witnesses) showing a mundane cause such as a test vehicle or a hoax would explain the traces.
+  falsifiable_by_ru: Независимая документация места (фото, анализ почвы, другие свидетели), показывающая обыденную причину, например испытательный аппарат или розыгрыш, объяснила бы следы.
+  alternatives_en:
+  - A hoax, or a military or lunar-module-test vehicle, as alternatives raised in the literature outside this release.
+  alternatives_ru:
+  - Розыгрыш либо военный аппарат, либо испытательный аппарат лунного модуля — альтернативы, обсуждаемые в литературе вне этого релиза.
+  assumptions_en:
+  - The agent reports his own observation of the marks, not hearsay.
+  assumptions_ru:
+  - Агент сообщает о собственном наблюдении отметок, а не о слухах.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-s05-negative-gravity-1949
+  claim_en: FBI section S05 (September 1949 office memorandum) records speculation that a foreign planet "might have solved the theory of negative gravity"; the study calls it the earliest "negative gravity"
+    wording in a U.S. government file of the corpus.
+  claim_ru: Раздел S05 FBI (служебный меморандум сентября 1949) фиксирует предположение, что иностранная планета «might have solved the theory of negative gravity»; исследование называет это самой ранней
+    формулировкой про «negative gravity» в файле правительства США в корпусе.
+  type: observation
+  polarity: positive
+  scope_en: One memorandum; "earliest in corpus" is limited to the study's corpus.
+  scope_ru: Один меморандум; «самая ранняя» ограничено корпусом исследования.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:441
+    quote: might have solved the theory of negative gravity
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:441
+    quote: Predates Lazar by 40 years.
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An earlier government file with the same wording would refute "earliest"; a different text in the memo would refute the quote.
+  falsifiable_by_ru: Более ранний правительственный файл с той же формулировкой опроверг бы «самая ранняя»; иной текст в меморандуме опроверг бы цитату.
+  alternatives_en:
+  - Earlier files outside this release may contain similar speculation.
+  alternatives_ru:
+  - Более ранние файлы вне этого релиза могут содержать похожие предположения.
+  assumptions_en:
+  - The memo is a speculation by a writer, not an FBI finding.
+  assumptions_ru:
+  - Меморандум — предположение автора, а не вывод FBI.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-sr449-flying-saucers-international
+  claim_en: 'FBI serial Sr449 is a Los Angeles field office transmission (3 Oct 1966) of issue #24 of "Flying Saucers International"; the office flagged the article as "expounding the Communist Party (CP)
+    line" and closed with "No further action contemplated."'
+  claim_ru: Серия FBI Sr449 — передача отделения Лос-Анджелеса (3 окт 1966) выпуска №24 «Flying Saucers International»; отделение отметило статью как «expounding the Communist Party (CP) line» и закончило
+    фразой «No further action contemplated.»
+  type: observation
+  polarity: positive
+  scope_en: One serial of 1966.
+  scope_ru: Одна серия 1966 года.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:451
+    quote: SAC LA flagged the article as "expounding the Communist Party (CP) line."
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:455
+    quote: No further action contemplated.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A different text of Sr449 would refute the quotes.
+  falsifiable_by_ru: Иной текст Sr449 опроверг бы цитаты.
+  alternatives_en:
+  - None specific beyond transcription error.
+  alternatives_ru:
+  - Кроме ошибки транскрипции, специфических нет.
+  assumptions_en:
+  - The study's transcript is exact.
+  assumptions_ru:
+  - Транскрипт исследования точен.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-netherlands-intel-1948-eth-statement
+  claim_en: Document DOW-1948-NETHERLANDS-INTEL (November 1948) relays a Swedish intelligence working assessment that the objects "originate from some previously [unknown] or unidentified technology, possibly
+    outside the earth", and a USAFE author writes that the theory should not be discredited entirely and asks the addressee for reactions.
+  claim_ru: Документ DOW-1948-NETHERLANDS-INTEL (ноябрь 1948) передаёт рабочую оценку шведской разведки, что объекты «originate from some previously [unknown] or unidentified technology, possibly outside
+    the earth», а автор USAFE пишет, что теорию не следует полностью отвергать, и просит реакции адресата.
+  type: observation
+  polarity: positive
+  scope_en: One 1948 document; the Swedish view is relayed, not the USAF's own finding.
+  scope_ru: Один документ 1948; шведское мнение передано, а не является выводом USAF.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:467
+    quote: originate from some previously [unknown] or unidentified technology, possibly outside the earth
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:479
+    quote: we are inclined not to discredit entirely this somewhat spectacular theory
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A different text of the document would refute the quotes; the study's "General-Cabell level" routing claim needs the distribution list.
+  falsifiable_by_ru: Иной текст документа опроверг бы цитаты; утверждение об уровне генерала Cabell требует списка рассылки.
+  alternatives_en:
+  - The text is a relay of foreign opinion and was not endorsed by the US author.
+  alternatives_ru:
+  - Текст — пересказ иностранного мнения, не одобренный американским автором.
+  assumptions_en:
+  - The OCR bracketed [unknown] is the document's own bracket.
+  assumptions_ru:
+  - Квадратные скобки [unknown] в OCR — скобки самого документа.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-hunter-1963-first-contact-memo
+  claim_en: The memo DOS-1963-EOP-NASA (Maxwell W. Hunter II, 18 July 1963) sorts possible visitors into three types (primitive chemical-rocket Martians; sub-light interstellar visitors at half to three-quarters
+    of c; "scientifically abhorrent" faster-than-light visitors), recommends "a policy of the immediate burying of all Terrestrial hatchets" and says "no one of consequence is going to take this rubbish
+    seriously unless it happens."
+  claim_ru: 'Меморандум DOS-1963-EOP-NASA (Maxwell W. Hunter II, 18 июля 1963) делит возможных гостей на три типа (примитивные марсиане на химических ракетах; досветовые межзвёздные гости на половине-трёх
+    четвертях c; «scientifically abhorrent» сверхсветовые гости), рекомендует «a policy of the immediate burying of all Terrestrial hatchets» и говорит: «no one of consequence is going to take this rubbish
+    seriously unless it happens.»'
+  type: observation
+  polarity: positive
+  scope_en: One staff memo, marked Official Use Only (administrative caveat).
+  scope_ru: Один служебный меморандум с пометкой Official Use Only (административная).
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:503
+    quote: a policy of the immediate burying of all Terrestrial hatchets would likely be in order
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:509
+    quote: no one of consequence is going to take this rubbish seriously unless it happens. At that point, our policy will be determined in the traditional manner of grand panic.
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:494
+    quote: (c) "scientifically abhorrent" faster-than-light visitors implying physics beyond Einstein
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A different text of the memo would refute the quotes.
+  falsifiable_by_ru: Иной текст меморандума опроверг бы цитаты.
+  alternatives_en:
+  - The memo is a staff-level thought exercise, not a policy.
+  alternatives_ru:
+  - Меморандум — упражнение на уровне сотрудников, а не политика.
+  assumptions_en:
+  - The study's claim "earliest in the ASRP corpus" is limited to this corpus.
+  assumptions_ru:
+  - Утверждение «самый ранний в корпусе ASRP» ограничено этим корпусом.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-kazakhstan-1994-cable
+  claim_en: State Department cable DOS-KAZ-1994 (94 DUSHANBE 259) reports a 40-minute aircrew observation from a Tajik Air B747SP at FL410 over Kazakhstan, with "circles, corkscrews and ... 90-degree turns"
+    and a captain's assertion that the object was "extraterrestrial and under intelligent control"; the embassy adds "WE HAVE NO OPINION AND REPORT THE ABOVE FOR WHAT IT MAY BE WORTH."
+  claim_ru: 'Телеграмма Госдепартамента DOS-KAZ-1994 (94 DUSHANBE 259) сообщает о 40-минутном наблюдении экипажем Tajik Air B747SP на FL410 над Казахстаном: «circles, corkscrews and ... 90-degree turns»
+    и утверждение капитана, что объект «extraterrestrial and under intelligent control»; посольство добавляет «WE HAVE NO OPINION AND REPORT THE ABOVE FOR WHAT IT MAY BE WORTH.»'
+  type: observation
+  polarity: positive
+  scope_en: One cable; three American pilots; the cable passes on their account.
+  scope_ru: Одна телеграмма; три американских пилота; телеграмма передаёт их рассказ.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:521
+    quote: circles, corkscrews and ... 90-degree turns at rapid rates of speed and under very high G's
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:531
+    quote: WE HAVE NO OPINION AND REPORT THE ABOVE FOR WHAT IT MAY BE WORTH.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Rocket-launch, re-entry or atmospheric-optics events at that place and time (Baikonur is in the region) would explain the report; a different cable text would refute the quotes.
+  falsifiable_by_ru: Пуск ракеты, вход в атмосферу или атмосферно-оптические явления в том месте и в то время (в регионе находится Байконур) объяснили бы сообщение; иной текст телеграммы опроверг бы цитаты.
+  alternatives_en:
+  - A rocket launch or re-entry event seen from a high-flying airliner.
+  alternatives_ru:
+  - Пуск ракеты или вход в атмосферу, наблюдаемые с высотного авиалайнера.
+  assumptions_en:
+  - The cable reproduces the captain's words without embassy editing.
+  assumptions_ru:
+  - Телеграмма воспроизводит слова капитана без правки посольства.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-dos-four-of-seven-missing
+  claim_en: For four of the seven State Department records of Release 01 the study could not recover the text (DOS-1952-MEMO has an OCR/PDF mismatch with 1963 Hunter content; DOS-TBI-2001, DOS-MEX-2003
+    and DOS-TKM-2004 have no PDF in the download), a 57% loss that it calls the most degraded part of the release.
+  claim_ru: Для четырёх из семи записей Госдепартамента Релиза 01 исследование не смогло восстановить текст (у DOS-1952-MEMO несовпадение OCR и PDF с содержимым Hunter 1963; у DOS-TBI-2001, DOS-MEX-2003
+    и DOS-TKM-2004 в загрузке нет PDF), потеря 57%, которую оно называет самой повреждённой частью релиза.
+  type: observation
+  polarity: negative
+  scope_en: Four records of seven; cause (portal, download or study pipeline) is not established.
+  scope_ru: Четыре записи из семи; причина (портал, загрузка или конвейер исследования) не установлена.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:539
+    quote: 4 of 7 DoS records have non-recoverable text.
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:552
+    quote: 57% missing rate makes the DoS slice the most systematically degraded part of the entire release.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The missing PDFs present on the portal under another file name, or recoverable from the downloaded bundle, would refute "not recoverable".
+  falsifiable_by_ru: Недостающие PDF на портале под другим именем или восстановимые из скачанного пакета опровергли бы «не восстанавливается».
+  alternatives_en:
+  - The PDFs were lost in the study's own download (rate-limited browser downloads), not missing at the portal.
+  - Records may have been withheld at release time.
+  alternatives_ru:
+  - PDF потеряны при собственной загрузке исследования (браузерные загрузки при ограничении частоты), а не отсутствуют на портале.
+  - Записи могли быть удержаны при выпуске.
+  assumptions_en:
+  - The portal listed all seven DoS records as available.
+  assumptions_ru:
+  - Портал показывал все семь записей Госдепартамента как доступные.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-nasa-vm6-apollo17-case-opened
+  claim_en: The release metadata for NASA-VM6 (Apollo 17, three "dots" in a triangular formation in the lower right of the lunar sky) says DoW "opened a case to investigate" and "obtained the original film";
+    only a thumbnail is published, with no frame, magazine, mission-time, camera or lens identifier.
+  claim_ru: Метаданные релиза для NASA-VM6 (Аполлон-17, три «точки» треугольником в нижней правой части лунного неба) сообщают, что DoW «opened a case to investigate» и «obtained the original film»; опубликована
+    только миниатюра, без идентификаторов кадра, кассеты, времени миссии, камеры или объектива.
+  type: observation
+  polarity: positive
+  scope_en: One image record; status statements are in the portal metadata.
+  scope_ru: Одна запись-изображение; заявления о статусе — в метаданных портала.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:564
+    quote: DoW states it has "obtained the original film from the Apollo 17 mission."
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:564
+    quote: Only thumbnail published; no frame ID, magazine, MET, camera, or lens disclosed.
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:6775
+    quote: results of the full NASA and DOW analysis will be released when completed
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Release of the frame with its identifiers and a NASA/DoW analysis would settle the nature of the feature (lens artefact, debris or object).
+  falsifiable_by_ru: Публикация кадра с идентификаторами и анализа NASA/DoW установила бы природу детали (артефакт оптики, обломок или объект).
+  alternatives_en:
+  - Lens flare, film defect or a reseau-plate reflection.
+  - A spacecraft part or debris in the field of view.
+  alternatives_ru:
+  - Блик оптики, дефект плёнки или отражение растровой пластины.
+  - Деталь корабля или обломок в поле зрения.
+  assumptions_en:
+  - The portal metadata wording was copied exactly by the study.
+  assumptions_ru:
+  - Формулировки метаданных портала скопированы исследованием точно.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-nasa-vm6-no-verbal-record
+  claim_en: The study reports that none of the released Apollo 17 voice and debrief records (NASA-D2 in-flight voice, NASA-D5 science debrief, NASA-D6 technical debrief) mentions a triangular formation;
+    D5 is cut off mid-sentence at line 196 and D6 is a single page.
+  claim_ru: Исследование сообщает, что ни одна из выпущенных записей голоса и опросов Аполлона-17 (NASA-D2 внутриполётный голос, NASA-D5 научный опрос, NASA-D6 технический опрос) не упоминает треугольную
+    формацию; D5 обрывается на середине предложения на строке 196, а D6 — одна страница.
+  type: null-result
+  polarity: negative
+  scope_en: Three released excerpts only; not the full Apollo 17 transcripts.
+  scope_ru: Только три выпущенных фрагмента; не полные транскрипты Аполлона-17.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:568
+    quote: 'zero contemporaneous Apollo 17 verbal-record references to a triangular formation in:'
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:570
+    quote: '`NASA-D5` (science debrief, truncated mid-sentence at line 196)'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A mention of three objects or a triangle in the full Apollo 17 air-to-ground transcripts or in D5 beyond the cut would refute the null result.
+  falsifiable_by_ru: Упоминание трёх объектов или треугольника в полных транскриптах связи Аполлона-17 или в D5 за обрывом опровергло бы нулевой результат.
+  alternatives_en:
+  - The mention is on tape outside the released excerpt, or in the cut part of D5.
+  alternatives_ru:
+  - Упоминание есть на ленте вне выпущенного фрагмента или в обрезанной части D5.
+  assumptions_en:
+  - A keyword search of the three excerpts was complete.
+  assumptions_ru:
+  - Поиск по ключевым словам в трёх фрагментах был полным.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-skylab3-co-orbital-object
+  claim_en: Record NASA-D7 reports a reddish rotating object, co-orbital at about 30-50 nautical miles in a similar 50-degree-inclination orbit near 435 km, tracked by three Skylab 3 astronauts for 10 minutes
+    with a 10-second rotation period; Garriott closes that "no one ever explained to us" what satellite it was.
+  claim_ru: Запись NASA-D7 сообщает о красноватом вращающемся объекте, соорбитальном на расстоянии около 30-50 морских миль на похожей орбите с наклонением 50 градусов около 435 км, который три астронавта
+    Skylab 3 отслеживали 10 минут с периодом вращения 10 секунд; Garriott заключает, что «no one ever explained to us», что это за спутник.
+  type: observation
+  polarity: positive
+  scope_en: One crew observation, 1973; rotation period inferred from brightness changes.
+  scope_ru: Одно наблюдение экипажа, 1973; период вращения выведен по изменению яркости.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:590
+    quote: What satellite it was and how it happened to end up in such a similar orbit no one ever explained to us.
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:584
+    quote: Co-orbital ~30–50 nautical miles in a similar 50°-inclination ~435 km LEO orbit
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A catalogue match to a known object (for example the Skylab rocket stage or a jettisoned part) near that time would identify it.
+  falsifiable_by_ru: Совпадение с каталогом известного объекта (например, ступень ракеты Skylab или сброшенная деталь) в то время идентифицировало бы его.
+  alternatives_en:
+  - A jettisoned part or a spent stage of the Skylab launch, in a similar orbit by construction.
+  alternatives_ru:
+  - Сброшенная деталь или отработанная ступень запуска Skylab на похожей орбите по построению.
+  assumptions_en:
+  - The crew quote "obviously a satellite in a very similar orbit" is the crew's own view.
+  assumptions_ru:
+  - Фраза экипажа «obviously a satellite in a very similar orbit» — собственное мнение экипажа.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-apollo11-panel-remark
+  claim_en: In the Apollo 11 debrief (NASA-D4, p. 6-37) Aldrin says of the "sizeable dimension" object "We thought it could have been a panel, but it didn't appear to have that shape at all", and Collins
+    (p. 6-36) says he suspected its origin was the spacecraft; the study reads this as against the popular spacecraft-adaptor-panel attribution but consistent with spacecraft debris.
+  claim_ru: 'В разборе Аполлона-11 (NASA-D4, с. 6-37) Aldrin говорит об объекте «sizeable dimension»: «We thought it could have been a panel, but it didn''t appear to have that shape at all», а Collins
+    (с. 6-36) говорит, что подозревал происхождение от корабля; исследование читает это как довод против популярной версии про панель переходника, но согласующийся с обломком корабля.'
+  type: observation
+  polarity: positive
+  scope_en: Two crew remarks in one debrief, 1969.
+  scope_ru: Две реплики экипажа в одном разборе, 1969.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:602
+    quote: We thought it could have been a panel, but it didn't appear to have that shape at all.
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:608
+    quote: In the back of my mind, I have some reason to suspect that its origin was from the spacecraft.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Trajectory analysis or photographs showing the object to be an adaptor panel would refute the study's reading.
+  falsifiable_by_ru: Анализ траектории или фотографии, показывающие, что объект — панель переходника, опровергли бы прочтение исследования.
+  alternatives_en:
+  - Aldrin's remark covers only the shape; a panel seen at an angle may look different.
+  alternatives_ru:
+  - Реплика Aldrin касается только формы; панель, видимая под углом, может выглядеть иначе.
+  assumptions_en:
+  - The cited page numbers refer to the original transcript pagination.
+  assumptions_ru:
+  - Указанные номера страниц относятся к пагинации оригинального транскрипта.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-gemini7-ufo-annotation
+  claim_en: The Gemini 7 record (NASA-GEMINI-AUDIO) has a handwritten "UFO Sighting by Borman" annotation on the official transcript pages, and the public-affairs commentary separates Borman's "bogey at
+    ten o'clock high" from the spent Titan II stage and from a particle field, calling it "the third and unidentified object".
+  claim_ru: Запись Gemini 7 (NASA-GEMINI-AUDIO) содержит рукописную пометку «UFO Sighting by Borman» на официальных страницах транскрипта, а комментарий службы по связям с общественностью отделяет «bogey
+    at ten o'clock high» Borman от отработанной ступени Titan II и от поля частиц, называя его «the third and unidentified object».
+  type: observation
+  polarity: positive
+  scope_en: One 1965 record; the annotation is an archival mark of unknown date and author.
+  scope_ru: Одна запись 1965; пометка — архивная отметка неизвестной даты и автора.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:616
+    quote: '"UFO Sighting by Borman" is handwritten on the official transcript pages.'
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:626
+    quote: PAO labels the bogey
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Tracking data for the Titan II stage and other debris showing the bogey was one of them would resolve the "unidentified" label.
+  falsifiable_by_ru: Данные слежения за ступенью Titan II и другими обломками, показывающие, что «bogey» был одним из них, сняли бы метку «неопознанный».
+  alternatives_en:
+  - The bogey was the booster's second stage or another trailing piece seen at a different angle.
+  alternatives_ru:
+  - «Bogey» — вторая ступень ракеты или другой сопутствующий обломок, виденный под другим углом.
+  assumptions_en:
+  - The annotation was made by NASA staff in 1965 and not added later.
+  assumptions_ru:
+  - Пометка сделана сотрудником NASA в 1965 и не добавлена позже.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-comet-1999-mhd-propulsion
+  claim_en: COMETA-1999, filed under the NASA banner, is the only document of Release 01 that endorses a specific propulsion theory (magnetohydrodynamic propulsion); the study calls it the only civilian
+    or foreign-origin document of the release.
+  claim_ru: COMETA-1999, поданный под флагом NASA, — единственный документ Релиза 01, одобряющий конкретную теорию тяги (магнитогидродинамическую); исследование называет его единственным гражданским или
+    иностранным по происхождению документом релиза.
+  type: observation
+  polarity: positive
+  scope_en: One document; its propulsion statement is the French study's own view, not a US government finding.
+  scope_ru: Один документ; его утверждение о тяге — мнение французского исследования, а не вывод правительства США.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:656
+    quote: 'Only document in PURSUE Release 01 endorsing a specific propulsion theory:'
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:652
+    quote: Filed under the NASA agency banner.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Another Release 01 document that endorses a propulsion theory, or another civilian foreign document, would refute "only".
+  falsifiable_by_ru: Другой документ Релиза 01, одобряющий теорию тяги, или другой иностранный гражданский документ опроверг бы «единственный».
+  alternatives_en:
+  - The MHD claim is speculative and a statement in a study, not a test result.
+  alternatives_ru:
+  - Утверждение о МГД умозрительно и является высказыванием исследования, а не результатом испытаний.
+  assumptions_en:
+  - No other release record was read as endorsing a theory.
+  assumptions_ru:
+  - Ни одна другая запись релиза не прочитана как одобряющая теорию.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r01-canonical-cases-absent
+  claim_en: The study reports that Release 01 contains no Roswell follow-up beyond the S01 teletype, no Project Mogul, Robertson Panel or Condon Report, no Blue Book master files, no AATIP/AAWSAP/Grusch/MJ-12/Lazar/S-4
+    material, no standalone CIA/DIA/NRO/NSA/AFOSI records, no 2017-era Tic-Tac videos (Nimitz, GIMBAL, GOFAST, FLIR1) and no recovered-material or non-human-biologics records.
+  claim_ru: Исследование сообщает, что в Релизе 01 нет продолжения по Розуэллу за пределами телетайпа S01, нет Project Mogul, Robertson Panel и отчёта Condon, нет главных файлов Blue Book, нет материалов
+    AATIP/AAWSAP/Grusch/MJ-12/Lazar/S-4, нет самостоятельных записей CIA/DIA/NRO/NSA/AFOSI, нет видео Tic-Tac эпохи 2017 (Nimitz, GIMBAL, GOFAST, FLIR1) и нет записей о восстановленном материале или нечеловеческой
+    биологии.
+  type: null-result
+  polarity: negative
+  scope_en: Release 01 only (161 records); Release 02 has CIA and other records.
+  scope_ru: Только Релиз 01 (161 запись); в Релизе 02 есть записи ЦРУ и других.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:668
+    quote: No Project Mogul, Robertson Panel, or Condon Report
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:672
+    quote: No 2017-era declassified Tic-Tac videos (Nimitz, Roosevelt, GIMBAL, GOFAST, FLIR1)
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/README.md:252
+    quote: Roswell, Mogul, Lazar S-4, Grusch testimony, Project Blue Book, Robertson Panel, Condon Report, Tic Tac, GoFast, Gimbal, recovered material / non-human biologics — completely absent from this
+      tranche.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Any Release 01 record on one of these topics (found by full-text search of the 161 records) would refute the matching absence.
+  falsifiable_by_ru: Любая запись Релиза 01 по одной из этих тем (найденная полнотекстовым поиском по 161 записи) опровергла бы соответствующее отсутствие.
+  alternatives_en:
+  - A topic may be present under a different name or inside a large bundle that the study did not search in depth (the 62-HQ file has about 17 PDFs).
+  alternatives_ru:
+  - Тема может присутствовать под другим названием или в большом пакете, который исследование не прочесало глубоко (в деле 62-HQ около 17 PDF).
+  assumptions_en:
+  - The study's search covered the transcripts of all readable records.
+  assumptions_ru:
+  - Поиск исследования охватил транскрипты всех читаемых записей.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r01-no-sensor-data-no-hardware
+  claim_en: The study states that Release 01 gives no sensor data or imagery for the MISREPs (marked "not provided") and no recovered hardware, engineering schematics, R&D files, propulsion-test records
+    or technical-paper-grade analysis of any sighted object; every "propulsion" claim is witness description, an operator form field or the 1949 reporting taxonomy.
+  claim_ru: Исследование заявляет, что Релиз 01 не даёт данных сенсоров и изображений для MISREP (помечено «not provided») и не содержит восстановленного оборудования, инженерных схем, файлов НИОКР, записей
+    испытаний двигателей или анализа уровня научной статьи по какому-либо объекту; каждое утверждение о «тяге» — это описание свидетеля, поле формы оператора или таксономия отчётов 1949 года.
+  type: null-result
+  polarity: negative
+  scope_en: Release 01 only.
+  scope_ru: Только Релиз 01.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:8965
+    quote: sensor data and imagery are systematically marked "not provided."
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/topical/propulsion-tech-claims.md:5
+    quote: there is no recovered propulsion hardware in the release, no engineering schematics, no R&D file, no propulsion-test program record, and no technical-paper-grade analysis of any sighted object
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A Release 01 record that contains sensor data, hardware or an engineering analysis would refute the corresponding part.
+  falsifiable_by_ru: Запись Релиза 01 с данными сенсоров, оборудованием или инженерным анализом опровергла бы соответствующую часть.
+  alternatives_en:
+  - The video and image records in the release do carry imagery; the statement applies to the MISREP forms.
+  alternatives_ru:
+  - Видео и изображения в релизе содержат образы; утверждение относится к формам MISREP.
+  assumptions_en:
+  - '"Not provided" lines are about the MISREP form fields only.'
+  assumptions_ru:
+  - Строки «not provided» относятся только к полям форм MISREP.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-study-verdict-distribution
+  claim_en: 'The study assigned verdict markers to 1522 per-document claims of Release 01: 74.6% CORROBORATED, 10.6% PARTIAL, 7.1% UNRESOLVED, 4.6% REDACTED, 1.6% ANALYTICAL FLAG and 1.5% EXPLAINED; "CORROBORATED"
+    means a verbatim primary-source quote or at least two sources, not that the event was verified.'
+  claim_ru: 'Исследование присвоило метки вердиктов 1522 заявлениям по документам Релиза 01: 74,6% CORROBORATED, 10,6% PARTIAL, 7,1% UNRESOLVED, 4,6% REDACTED, 1,6% ANALYTICAL FLAG и 1,5% EXPLAINED; «CORROBORATED»
+    означает дословную цитату первичного источника или не менее двух источников, а не проверку самого события.'
+  type: observation
+  polarity: positive
+  scope_en: The study's own labelling of what its documents say; not a verification of events.
+  scope_ru: Собственная разметка исследования того, что говорят его документы; не проверка событий.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: pursue-readme
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:8846
+    quote: 74.6% CORROBORATED / 10.6% PARTIAL / 7.1% UNRESOLVED / 4.6% REDACTED / 1.6% ANALYTICAL FLAG / 1.5% EXPLAINED
+    relation: supports
+  - source: pursue-readme
+    locator: war-gov-pursue-archive/README.md:167
+    quote: Verbatim primary source or ≥2-source corroboration
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A recount of the per-document claims with the stated marker definitions giving other shares would refute the table.
+  falsifiable_by_ru: Пересчёт заявлений по документам с указанными определениями меток, дающий другие доли, опроверг бы таблицу.
+  alternatives_en:
+  - Markers were assigned by the study's own agents; another rater might assign them differently.
+  alternatives_ru:
+  - Метки присвоены агентами самого исследования; другой оценщик мог бы присвоить иначе.
+  assumptions_en:
+  - The per-document cards (not read in this pass) hold exactly 1522 claims.
+  assumptions_ru:
+  - Карточки по документам (не читались в этом проходе) содержат ровно 1522 заявления.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-study-qa-95-percent-verbatim
+  claim_en: The study reports that a sample quality check of 38 cited passages against the transcripts gave a 95% verbatim pass rate, and that 67 of 68 image-only PDFs were successfully OCR'd (one corrupted
+    at source).
+  claim_ru: Исследование сообщает, что выборочная проверка 38 цитат по транскриптам дала 95% дословных совпадений и что 67 из 68 PDF без текстового слоя успешно распознаны OCR (один повреждён в источнике).
+  type: method
+  polarity: positive
+  scope_en: The study's own quality control; sample size 38.
+  scope_ru: Собственный контроль качества исследования; объём выборки 38.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: pursue-readme
+    locator: war-gov-pursue-archive/README.md:183
+    quote: Sample QA against transcripts gave 95% verbatim-PASS rate over 38 sampled citations.
+    relation: supports
+  - source: pursue-readme
+    locator: war-gov-pursue-archive/README.md:182
+    quote: 67/68 image-only PDFs successfully OCR'd
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A fresh check of citations that finds a pass rate clearly under 95% would refute the figure.
+  falsifiable_by_ru: Новая проверка цитат с долей совпадений заметно ниже 95% опровергла бы цифру.
+  alternatives_en:
+  - A sample of 38 is small; the interval around 95% is wide (about 82-99% for 36 of 38).
+  alternatives_ru:
+  - Выборка в 38 мала; интервал вокруг 95% широк (около 82-99% при 36 из 38).
+  assumptions_en:
+  - The sample was drawn at random, not chosen.
+  assumptions_ru:
+  - Выборка взята случайно, а не отобрана.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-pr071-lake-huron-shootdown
+  claim_en: Release 02 record DOW-UAP-PR071 is titled as an Air National Guard F-16C shooting down a UAP over Lake Huron; the study links it to the publicly acknowledged shootdown of 12 February 2023, calls
+    it the only kinetic-engagement record of the whole corpus, and cites public statements (White House, NORTHCOM/NORAD) as corroboration.
+  claim_ru: Запись Релиза 02 DOW-UAP-PR071 названа как сбитие НЛО над озером Гурон истребителем F-16C Национальной гвардии ВВС; исследование связывает её с публично признанным сбитием 12 февраля 2023, называет
+    единственной записью кинетического применения во всём корпусе и ссылается на публичные заявления (Белый дом, NORTHCOM/NORAD) как подтверждение.
+  type: observation
+  polarity: positive
+  scope_en: One video record; the identity of the shot-down object is not given in the release.
+  scope_ru: Одна видеозапись; сущность сбитого объекта в релизе не указана.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9173
+    quote: '"USAF ANG F-16C (callsign [CALLSIGN]) Shoots Down UAP over Lake Huron with [CALLSIGN]"'
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9173
+    quote: The only kinetic engagement record in the entire PURSUE corpus
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Public records showing the 12 Feb 2023 object was a different event, or a Release 01 record with another kinetic engagement, would refute the link or "only".
+  falsifiable_by_ru: Публичные данные, что объект 12 февраля 2023 — иное событие, или запись Релиза 01 с другим кинетическим применением, опровергли бы связь или «единственная».
+  alternatives_en:
+  - The title may refer to another intercept; the study ties it by date to a public event.
+  - D28 of Release 01 also involves a missile engagement (a missile strike on another target), so "kinetic" must be read as shootdown of a UAP.
+  alternatives_ru:
+  - Заголовок может относиться к другому перехвату; исследование связывает его по дате с публичным событием.
+  - D28 Релиза 01 также связан с применением ракеты (удар по другой цели), поэтому «кинетическое» следует читать как сбитие НЛО.
+  assumptions_en:
+  - The date in the record matches the public event.
+  assumptions_ru:
+  - Дата в записи совпадает с публичным событием.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-pr065-pr066-coast-guard
+  claim_en: Records PR065 and PR066 of Release 02 come from a U.S. Coast Guard HC-144A Ocean Sentry at Tyndall AFB (24 April 2024, "TIC TAC" IR hot) and are, per the study, the first Coast Guard records
+    in PURSUE; the uploader invokes the Nimitz "Tic Tac" shape and AARO declines, retreating to "area of contrast".
+  claim_ru: Записи PR065 и PR066 Релиза 02 происходят от HC-144A Ocean Sentry Береговой охраны США на Tyndall AFB (24 апр 2024, «TIC TAC» IR hot) и, по данным исследования, — первые записи Береговой охраны
+    в PURSUE; загрузчик ссылается на форму «Tic Tac» из Nimitz, а AARO отказывается и отступает к «area of contrast».
+  type: observation
+  polarity: positive
+  scope_en: Two video records of one event.
+  scope_ru: Две видеозаписи одного события.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9175
+    quote: USCG HC-144A Ocean Sentry, Tyndall AFB UAP "TIC TAC" IR hot, 24 April 2024
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9175
+    quote: first U.S. Coast Guard-attributed records in the PURSUE corpus
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An earlier PURSUE record from the Coast Guard would refute "first".
+  falsifiable_by_ru: Более ранняя запись Береговой охраны в PURSUE опровергла бы «первые».
+  alternatives_en:
+  - The "Tic Tac" label is the uploader's and AARO's reading ("area of contrast") suggests an image artefact.
+  alternatives_ru:
+  - Метка «Tic Tac» — от загрузчика, а чтение AARO («area of contrast») говорит об артефакте изображения.
+  assumptions_en:
+  - The AARO descriptions were quoted accurately.
+  assumptions_ru:
+  - Описания AARO процитированы точно.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-pr072-digitally-altered
+  claim_en: 'Record PR072 ("ADMINISTRATIVE REVISION: IIR 1777 J0032 22 Kazakhstan") is the only Release 02 record with an explicit "digitally altered before upload" disclosure and the only Soviet-bloc location
+    (Karaganda area, about 600 km north of Sary Shagan).'
+  claim_ru: 'Запись PR072 («ADMINISTRATIVE REVISION: IIR 1777 J0032 22 Kazakhstan») — единственная в Релизе 02 с явным указанием «digitally altered before upload» и единственная локация советского блока
+    (район Караганды, около 600 км севернее Сары-Шагана).'
+  type: observation
+  polarity: positive
+  scope_en: One video record.
+  scope_ru: Одна видеозапись.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9176
+    quote: only record with explicit "digitally altered before upload" disclosure
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9176
+    quote: Karaganda area ~600 km north of Sary Shagan
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Another R02 record with the same disclosure would refute "only".
+  falsifiable_by_ru: Другая запись R02 с таким же указанием опровергла бы «единственная».
+  alternatives_en:
+  - The alteration may be only a redaction overlay on a document-derived video.
+  alternatives_ru:
+  - Правка может быть лишь наложением редактуры на видео, полученное из документа.
+  assumptions_en:
+  - The AARO description text was read in full.
+  assumptions_ru:
+  - Текст описания AARO прочитан полностью.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-pr057-shared-asset
+  claim_en: Records PR057a and PR057b of Release 02 share one DVIDS asset (1007720, byte-identical file of 32,239,151 bytes) catalogued as two records because two uploaders titled the file differently;
+    AARO's own description keeps a conflict between the Yellow Sea (prose) and the East China Sea (title).
+  claim_ru: Записи PR057a и PR057b Релиза 02 используют один актив DVIDS (1007720, побайтово одинаковый файл в 32 239 151 байт), каталогизированный как две записи, потому что два загрузчика назвали файл
+    по-разному; в описании AARO сохранено расхождение между Жёлтым морем (текст) и Восточно-Китайским морем (заголовок).
+  type: observation
+  polarity: negative
+  scope_en: One media file, two records.
+  scope_ru: Один медиафайл, две записи.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9177
+    quote: Shared DVIDS asset 1007720 (byte-identical
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9177
+    quote: prose says Yellow Sea, PR057b title says East China Sea
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Different sha256 values for the PR057a and PR057b files in manifest_r02.json would refute "byte-identical".
+  falsifiable_by_ru: Разные sha256 у файлов PR057a и PR057b в manifest_r02.json опровергли бы «побайтово одинаковый».
+  alternatives_en:
+  - Two uploads of related but different edits of the same clip.
+  alternatives_ru:
+  - Две загрузки связанных, но разных монтажей одного клипа.
+  assumptions_en:
+  - The manifest hashes are of the delivered files.
+  assumptions_ru:
+  - Хеши манифеста — хеши доставленных файлов.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-pr099-date-inconsistency
+  claim_en: 'Record PR099 of Release 02 has an internal inconsistency in AARO metadata: the title field says 25SEP19 while the description paragraph quotes 23SEP19.'
+  claim_ru: 'Запись PR099 Релиза 02 содержит внутреннее несоответствие в метаданных AARO: поле заголовка говорит 25SEP19, а абзац описания приводит 23SEP19.'
+  type: observation
+  polarity: negative
+  scope_en: One record; which date is correct is not known.
+  scope_ru: Одна запись; какая дата верна — неизвестно.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9182
+    quote: title field says 25SEP19, description paragraph quotes 23SEP19
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The portal CSV showing the same date in both fields would refute the inconsistency.
+  falsifiable_by_ru: CSV портала с одной и той же датой в обоих полях опроверг бы несоответствие.
+  alternatives_en:
+  - The two dates may name the sortie and the clip time.
+  alternatives_ru:
+  - Две даты могут называть вылет и время клипа.
+  assumptions_en:
+  - The study quoted both fields correctly.
+  assumptions_ru:
+  - Исследование верно привело оба поля.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-pr077-pr078-not-duplicates
+  claim_en: Records PR077 and PR078 of Release 02 (2 Nov 2020, same dual call sign) are two different DVIDS assets (1007809 and 1007812) of equal 298 s length with prose-identical AARO timelines, and AARO
+    states they are "not duplicates"; the study reads them as a dual-platform IR confirmation pair.
+  claim_ru: Записи PR077 и PR078 Релиза 02 (2 нояб 2020, один двойной позывной) — два разных актива DVIDS (1007809 и 1007812) одинаковой длины 298 с с идентичными по тексту хронологиями AARO, и AARO заявляет,
+    что они «not duplicates»; исследование читает их как пару двухплатформенного ИК-подтверждения.
+  type: observation
+  polarity: positive
+  scope_en: Two video records.
+  scope_ru: Две видеозаписи.
+  record_status: open
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9179
+    quote: AARO's explicit "not duplicates" comment
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9179
+    quote: 'Most parsimonious read: dual-platform IR confirmation pair.'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A frame comparison showing the two clips come from one sensor would refute the dual-platform reading.
+  falsifiable_by_ru: Сравнение кадров, показывающее, что клипы сняты одним сенсором, опровергло бы прочтение с двумя платформами.
+  alternatives_en:
+  - Same sensor recorded twice at two stages of processing.
+  alternatives_ru:
+  - Один сенсор записан дважды на двух этапах обработки.
+  assumptions_en:
+  - The two DVIDS assets are independent recordings.
+  assumptions_ru:
+  - Два актива DVIDS — независимые записи.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-pr090-d56-candidate-pair
+  claim_en: The study proposes that Release 02 video PR090 (24 Aug 2020) pairs uniquely with Release 01 MISREP DOW-D56 (HSM-73 MH-60R, 3 small air contacts, North Arabian Sea), and that PR088 and PR089
+    (31 Aug 2020, joint ~10-minute multi-target IR encounter) are a candidate pair with D42; these pairings are not stated by AARO.
+  claim_ru: Исследование предлагает, что видео PR090 Релиза 02 (24 авг 2020) однозначно соответствует MISREP DOW-D56 Релиза 01 (HSM-73 MH-60R, 3 малых воздушных контакта, северная часть Аравийского моря),
+    а PR088 и PR089 (31 авг 2020, совместная ИК-встреча с несколькими целями около 10 минут) — кандидатная пара к D42; эти пары AARO не заявляет.
+  type: observation
+  polarity: positive
+  scope_en: Date and platform matching by the study; the pairs are not official.
+  scope_ru: Сопоставление по дате и платформе исследованием; пары не официальные.
+  record_status: open
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9181
+    quote: strongest exact-date PR-to-MISREP candidate in R02
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9180
+    quote: Strong candidate MISREP pair with R01 `DOW-D42`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A different platform or contact count in the PR090 AARO description, or another MISREP matching the same date, would refute the pairing.
+  falsifiable_by_ru: Иная платформа или число контактов в описании PR090 AARO либо другой MISREP с той же датой опровергли бы пару.
+  alternatives_en:
+  - The date match may be a coincidence in a period with many sorties (13 records in 15 weeks).
+  alternatives_ru:
+  - Совпадение даты может быть случайным в период с множеством вылетов (13 записей за 15 недель).
+  assumptions_en:
+  - Each MISREP has one matching video.
+  assumptions_ru:
+  - У каждого MISREP есть одно подходящее видео.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r01-r02-decomposed-cuts-hypothesis
+  claim_en: The study suggests that Release 01 and Release 02 are two cuts (MISREP side and video side) of one operational dataset, because about 13 Release 02 CENTCOM video records over 21 Aug - 2 Nov
+    2020 overlap in time with the Release 01 MISREP cohort of the same window.
+  claim_ru: Исследование предполагает, что Релиз 01 и Релиз 02 — два среза (сторона MISREP и сторона видео) одного операционного набора, потому что около 13 видеозаписей CENTCOM Релиза 02 за 21 авг - 2
+    нояб 2020 по времени пересекаются с когортой MISREP Релиза 01 того же окна.
+  type: review-statement
+  polarity: positive
+  scope_en: Hypothesis from time overlap of about 13 records.
+  scope_ru: Гипотеза по временному пересечению около 13 записей.
+  record_status: open
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9193
+    quote: suggesting R01 and R02 are decomposed cuts (MISREP-side / video-side) of a single underlying operational dataset
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9193
+    quote: ~13 records over ~15 weeks (21 Aug → 2 Nov 2020)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A match test of MISREP and video metadata (platform, date, location) that finds most records unpaired would weaken the hypothesis.
+  falsifiable_by_ru: Проверка соответствия метаданных MISREP и видео (платформа, дата, место), показывающая, что большинство записей без пары, ослабила бы гипотезу.
+  alternatives_en:
+  - Both releases draw on one operational period, so overlap in time follows from the same theatre and not from a shared dataset.
+  alternatives_ru:
+  - Оба релиза берут один оперативный период, так что пересечение во времени следует из одного театра, а не из общего набора.
+  assumptions_en:
+  - MISREP and PR records of the period are drawn from one AARO collection.
+  assumptions_ru:
+  - MISREP и PR-записи периода взяты из одной коллекции AARO.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-aaro-lexical-preemption
+  claim_en: The study reports that in Release 02 records PR051 and PR054 AARO classifies the case as "Unresolved" while its descriptive wording already offers an explanation (for example "sensor stops tracking,
+    causing rapid exit"; "alterations significantly influence apparent performance characteristics"), which the study calls an editorial signal.
+  claim_ru: Исследование сообщает, что в записях PR051 и PR054 Релиза 02 AARO классифицирует случай как «Unresolved», а описательная лексика уже предлагает объяснение (например, «sensor stops tracking,
+    causing rapid exit»; «alterations significantly influence apparent performance characteristics»), что исследование называет редакторским сигналом.
+  type: observation
+  polarity: positive
+  scope_en: Two records; interpretation of wording by the study.
+  scope_ru: Две записи; толкование формулировок исследованием.
+  record_status: open
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9197
+    quote: AARO procedurally classifies records as "Unresolved" while its descriptive lexicon already pre-empts the uploader's anomalous framing
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The AARO descriptions of PR051 and PR054 read in full without such wording, or the same wording in records AARO classes as resolved, would weaken the signal.
+  falsifiable_by_ru: Описания AARO для PR051 и PR054 в полном виде без такой лексики либо те же формулировки в записях, закрытых AARO как решённые, ослабили бы сигнал.
+  alternatives_en:
+  - The wording is routine descriptive language of AARO analysts, not a signal of a pre-formed verdict.
+  alternatives_ru:
+  - Формулировки — обычный описательный язык аналитиков AARO, а не сигнал заранее сложившегося вердикта.
+  assumptions_en:
+  - Two records are enough to speak of a pattern (the study calls it "emerging").
+  assumptions_ru:
+  - Двух записей достаточно, чтобы говорить о закономерности (исследование называет её «emerging»).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-ir-videos-silent
+  claim_en: 'The study reports that the 51 Release 02 DOW IR-sensor video records have essentially no audio: their Whisper transcripts contain only the known "you" artefact at about 30 s intervals; the
+    7 NASA audio records do contain analysable astronaut speech.'
+  claim_ru: 'Исследование сообщает, что 51 видеозапись ИК-сенсоров DOW Релиза 02 по сути не имеет звука: их транскрипты Whisper содержат лишь известный артефакт «you» с интервалом около 30 с; 7 аудиозаписей
+    NASA содержат пригодную для анализа речь астронавтов.'
+  type: observation
+  polarity: negative
+  scope_en: 51 video records and 7 audio records; transcripts were not read in this pass.
+  scope_ru: 51 видеозапись и 7 аудиозаписей; транскрипты в этом проходе не читались.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9240
+    quote: Transcripts contain only Whisper's well-known "you" artifact at ~30s intervals.
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9232
+    quote: All 57 unique R02 audio/video files transcribed via Groq Whisper-large-v3
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A sound track with speech in any of the 51 videos (checked by listening) would refute "silent".
+  falsifiable_by_ru: Звуковая дорожка с речью у любого из 51 видео (проверка на слух) опровергла бы «беззвучно».
+  alternatives_en:
+  - Whisper may drop low-level audio; the files may hold quiet speech not decoded.
+  alternatives_ru:
+  - Whisper может отбрасывать тихий звук; в файлах может быть тихая речь, не распознанная.
+  assumptions_en:
+  - The transcripts reflect the files, not a processing failure.
+  assumptions_ru:
+  - Транскрипты отражают файлы, а не сбой обработки.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-nasa-audio-d009-self-resolved
+  claim_en: In Release 02 audio NASA-UAP-D009 (Apollo 17, 7 Dec 1972, S-IVB particle field) the crew resolved the particles themselves as paint or ice from the S-IVB; NASA-UAP-D008 (Apollo 12 medical debriefing)
+    is described as crew speech about radiation-induced light flashes (phosphenes) and the study uses D014 (about 26 s of Liberty Bell 7 dye-pack recovery) as a negative-control baseline.
+  claim_ru: В аудио Релиза 02 NASA-UAP-D009 (Аполлон-17, 7 дек 1972, поле частиц S-IVB) экипаж сам объяснил частицы как краску или лёд с S-IVB; NASA-UAP-D008 (медицинский разбор Аполлона-12) описан как
+    речь экипажа о вспышках света от радиации (фосфенах), а D014 (около 26 с извлечения контейнера с красителем Liberty Bell 7) исследование использует как негативный контроль.
+  type: observation
+  polarity: negative
+  scope_en: Three of seven NASA audio records.
+  scope_ru: Три из семи аудиозаписей NASA.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9224
+    quote: Crew self-resolved as paint/ice from S-IVB
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9223
+    quote: crew describes cosmic-ray-induced phosphenes
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9219
+    quote: Negative-control baseline for AARO curation rubric.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Audio of D009 in which the crew does not accept the paint/ice explanation would refute the self-resolution.
+  falsifiable_by_ru: Аудио D009, где экипаж не принимает объяснение краской/льдом, опровергло бы самообъяснение.
+  alternatives_en:
+  - The crew's on-the-spot guess may be wrong; self-resolution is not a verified identification.
+  alternatives_ru:
+  - Догадка экипажа на месте может быть неверной; самообъяснение — не проверенная идентификация.
+  assumptions_en:
+  - The Whisper transcripts of the audio match what the crew said.
+  assumptions_ru:
+  - Транскрипты Whisper верно передают сказанное экипажем.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-mercury-fireflies-lineage
+  claim_en: 'The study reports that the Mercury "fireflies" lineage is closed across both releases: Glenn (MA-6, Release 01), then Carpenter (MA-7, "snowflakes"), Schirra (MA-8, "lathe shavings") and Cooper
+    (MA-9, "fireflies") in Release 02, with an explicit reference to "John''s fireflies" in D010.'
+  claim_ru: 'Исследование сообщает, что линия «светлячков» Mercury замкнута в двух релизах: Glenn (MA-6, Релиз 01), затем Carpenter (MA-7, «snowflakes»), Schirra (MA-8, «lathe shavings») и Cooper (MA-9,
+    «fireflies») в Релизе 02, с явной ссылкой «John''s fireflies» в D010.'
+  type: observation
+  polarity: positive
+  scope_en: Four missions of 1962-1963; descriptions of small bright particles seen from orbit.
+  scope_ru: Четыре миссии 1962-1963; описания мелких ярких частиц, увиденных с орбиты.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9226
+    quote: is fully closed across both releases
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9222
+    quote: D010 contains explicit Glenn-reference moment ("John's fireflies")
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Debriefs of these flights attributing the particles to a known source (frost, capsule debris) are mainstream explanations that would be consistent, not refuting; the claim is about
+    the record content.
+  falsifiable_by_ru: Разборы этих полётов, относящие частицы к известному источнику (иней, обломки капсулы), — обычные объяснения, они согласуются, а не опровергают; утверждение касается содержания записи.
+  alternatives_en:
+  - Glenn's particles were later attributed to frost from the capsule; the later reports may describe the same effect.
+  alternatives_ru:
+  - Частицы Glenn позже объяснили инеем с капсулы; поздние сообщения могут описывать тот же эффект.
+  assumptions_en:
+  - '"Fully closed" means the four missions are present, not that all Mercury audio is present.'
+  assumptions_ru:
+  - «Замкнута» означает, что четыре миссии присутствуют, а не что вся аудиозапись Mercury присутствует.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-cia-sary-shagan-1973
+  claim_en: The Release 02 CIA record (CIA-UAP-D001) is a human-source debriefing (Nov 1972 - Nov 1973) of a former Soviet citizen about the Sary Shagan weapons test range that contains "one unidentified
+    aerial phenomenon" within an otherwise conventional report on missile-defence, air-defence and laser research; the object details are redacted.
+  claim_ru: Запись ЦРУ Релиза 02 (CIA-UAP-D001) — опрос источника-человека (ноя 1972 - ноя 1973) бывшего гражданина СССР о полигоне Сары-Шаган, содержащий «one unidentified aerial phenomenon» внутри в остальном
+    обычного отчёта о ПРО, ПВО и лазерных исследованиях; детали объекта отредактированы.
+  type: observation
+  polarity: positive
+  scope_en: One CIA document; one unidentified phenomenon, single human source.
+  scope_ru: Один документ ЦРУ; одно неопознанное явление, один источник.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9141
+    quote: embedded "one unidentified aerial phenomenon" in an otherwise conventional ABM/SAM/laser-research intelligence report
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9141
+    quote: structurally CORROBORATED; ⬛ REDACTED on the UAP body detail
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An unredacted copy showing the phenomenon to be a test event (missile, laser shot) would explain it.
+  falsifiable_by_ru: Нередактированная копия, показывающая, что явление — испытательное событие (ракета, лазерный выстрел), объяснила бы его.
+  alternatives_en:
+  - A weapons test at the range seen by the source (the range tested missiles and lasers).
+  alternatives_ru:
+  - Испытание оружия на полигоне, увиденное источником (на полигоне испытывали ракеты и лазеры).
+  assumptions_en:
+  - The study's summary reflects the redacted text correctly.
+  assumptions_ru:
+  - Резюме исследования верно отражает отредактированный текст.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-doe-pantex-radar
+  claim_en: Release 02 record DOE-UAP-D001 reports that a ground surveillance radar tower at the Pantex nuclear-weapons assembly facility (Texas) captured an unidentified object and that Sandia performed
+    image enhancement; the description of the object is redacted as UCNI.
+  claim_ru: Запись Релиза 02 DOE-UAP-D001 сообщает, что башня наземного радара наблюдения на объекте сборки ядерных боеприпасов Pantex (Техас) зафиксировала неопознанный объект и что Sandia выполнила усиление
+    изображения; описание объекта отредактировано как UCNI.
+  type: observation
+  polarity: positive
+  scope_en: One record, undated in the release; the object description is not available.
+  scope_ru: Одна запись, в релизе без даты; описание объекта недоступно.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9142
+    quote: Pantex (nuclear-weapons assembly facility, TX) Ground Surveillance Radar Tower captures unidentified object; Sandia performs image enhancement
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9142
+    quote: REDACTED on object description (UCNI); ✅ on process chain
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An unredacted description naming a bird, aircraft or vehicle would explain the event.
+  falsifiable_by_ru: Нередактированное описание с птицей, самолётом или транспортом объяснило бы событие.
+  alternatives_en:
+  - A mundane object (animal, vehicle, aircraft) was the target of the incident report.
+  alternatives_ru:
+  - Целью отчёта об инциденте был обыденный объект (животное, транспорт, самолёт).
+  assumptions_en:
+  - '"Unidentified object" is the facility''s wording, not a UAP finding.'
+  assumptions_ru:
+  - «Неопознанный объект» — слова объекта, а не вывод об НЛО.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-doe-tuck-correspondence
+  claim_en: Release 02 record DOE-UAP-D002 is correspondence in which James L. Tuck (a Manhattan Project veteran and senior Los Alamos physicist) asks for a simulated-atomic-bomb recipe to study large atmospheric
+    vortices reported in the Condon Report; the attached note links them to ball lightning and unified-field-theory work.
+  claim_ru: Запись Релиза 02 DOE-UAP-D002 — переписка, где James L. Tuck (ветеран Манхэттенского проекта и старший физик Лос-Аламоса) просит рецепт имитации атомного взрыва для изучения больших атмосферных
+    вихрей, описанных в отчёте Condon; в приложенной заметке они связаны с шаровой молнией и работами по единой теории поля.
+  type: observation
+  polarity: positive
+  scope_en: One correspondence file, 1970s.
+  scope_ru: Один файл переписки, 1970-е.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9143
+    quote: James L. Tuck (Manhattan Project veteran, senior LANL physicist) requests simulated-atomic-bomb recipe to study large atmospheric vortices reported in Condon Report
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A different text of the letter would refute the summary.
+  falsifiable_by_ru: Иной текст письма опроверг бы резюме.
+  alternatives_en:
+  - The interest is in atmospheric physics, not in unidentified craft.
+  alternatives_ru:
+  - Интерес относится к физике атмосферы, а не к неопознанным аппаратам.
+  assumptions_en:
+  - The summary is an accurate reading of the letter.
+  assumptions_ru:
+  - Резюме — точное прочтение письма.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-doe-pajarito-1986
+  claim_en: Release 02 record DOE-UAP-D003 is a notice that the Pajarito Astronomers, a Los Alamos amateur astronomy club, hosted Dr John Warren (LANL AT-6) for the talk "Why Should a Scientist be Concerned
+    about UFO's?" on 29 May 1986 at Fuller Lodge.
+  claim_ru: Запись Релиза 02 DOE-UAP-D003 — извещение о том, что Pajarito Astronomers, любительский астрономический клуб Лос-Аламоса, принял д-ра John Warren (LANL AT-6) с докладом «Why Should a Scientist
+    be Concerned about UFO's?» 29 мая 1986 в Fuller Lodge.
+  type: observation
+  polarity: positive
+  scope_en: One club notice, 1986.
+  scope_ru: Одно извещение клуба, 1986.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9144
+    quote: hosts Dr John Warren (LANL AT-6) for talk "Why Should a Scientist be Concerned about UFO's?" on 29 May 1986 at Fuller Lodge
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A different title, date or speaker in the notice would refute the summary.
+  falsifiable_by_ru: Иное название, дата или докладчик в извещении опровергли бы резюме.
+  alternatives_en:
+  - A public club talk shows personal interest of one employee, not a laboratory position.
+  alternatives_ru:
+  - Публичный доклад клуба показывает личный интерес сотрудника, а не позицию лаборатории.
+  assumptions_en:
+  - The notice is genuine and from 1986.
+  assumptions_ru:
+  - Извещение подлинное и относится к 1986.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-sandia-d017-1948-1950
+  claim_en: Release 02 record DOW-UAP-D017 is a Sandia Base / Kirtland AFB / 17th OSI District compilation (1948-1950, 66 MB) of UAP sightings classified in three categories (green-fireball, disc, miscellaneous),
+    including consultation with Dr Lincoln LaPaz and an impactment-sampling programme at Socorro from 24 July 1949.
+  claim_ru: Запись Релиза 02 DOW-UAP-D017 — сборник Sandia Base / Kirtland AFB / 17-го округа OSI (1948-1950, 66 МБ) о наблюдениях НЛО по трём категориям (зелёные шары, диск, разное), включая консультации
+    д-ра Lincoln LaPaz и программу отбора проб impactment у Socorro с 24 июля 1949.
+  type: observation
+  polarity: positive
+  scope_en: One compilation; the study read its summary, not all pages (not read in this pass).
+  scope_ru: Один сборник; исследование читало резюме, а не все страницы (в этом проходе не читалось).
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9145
+    quote: Sandia Base / Kirtland AFB / 17th OSI District 1948–1950 compilation of UAP sightings, classified in 3 District categories (green-fireball / disc / misc)
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/CHANGELOG.md:15
+    quote: 1948–1950 Sandia/Kirtland/LANL Green-Fireball corpus (66 MB compendium, the headline R02 document)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A page-level read of the compendium showing other categories or dates would refute the summary.
+  falsifiable_by_ru: Постраничное чтение сборника, показывающее другие категории или даты, опровергло бы резюме.
+  alternatives_en:
+  - The categories may be an administrative sorting of reports, not an analytic classification.
+  alternatives_ru:
+  - Категории могут быть административной сортировкой донесений, а не аналитической классификацией.
+  assumptions_en:
+  - The summary in the MASTER is faithful to the compendium.
+  assumptions_ru:
+  - Резюме в MASTER верно сборнику.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-sandia-1949-categories-like-aaro
+  claim_en: The study claims, with verdict PARTIAL, that the 1949 Sandia sighting categories (three mutually exclusive rubrics) were identical in structure to AARO's 2026 verdict framework.
+  claim_ru: Исследование утверждает с вердиктом PARTIAL, что категории наблюдений Sandia 1949 года (три взаимоисключающие рубрики) были структурно идентичны рубрике вердиктов AARO 2026 года.
+  type: review-statement
+  polarity: positive
+  scope_en: Structure comparison by the study; AARO's framework is not quoted in the passages read.
+  scope_ru: Сравнение структур исследованием; в прочитанных местах рубрика AARO не цитируется.
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/topical/r02-nm-nuclear-complex-1948-1986.md:45
+    quote: UAP intelligence collection at Sandia Base in 1949 used a categorisation system identical in structure to AARO's 2026 verdict framework (three rubrics, mutually exclusive)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: AARO's verdict scheme having a different number of categories, or the 1949 scheme not being exclusive, would refute the claim.
+  falsifiable_by_ru: Схема вердиктов AARO с другим числом категорий или неисключающая схема 1949 опровергли бы утверждение.
+  alternatives_en:
+  - The two schemes share three bins by coincidence of any triage design.
+  alternatives_ru:
+  - Две схемы совпадают тремя ячейками по случайности любой схемы сортировки.
+  assumptions_en:
+  - AARO's 2026 framework has three rubrics; no cited source in the passages read.
+  assumptions_ru:
+  - Рубрика AARO 2026 имеет три категории; в прочитанных местах источник не указан.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-odni-usper-orange-orbs-2025
+  claim_en: 'Release 02 record ODNI-UAP-D001 is a first-person account by a senior U.S. intelligence-community officer of a late-2025 helicopter encounter at a U.S. weapons test range: a FLIR "super-hot"
+    closing object that split in two, "countless orange orbs swarming" at a mountain backdrop, T-formation orbs at 700 ft flaring and dimming in sequence, and the orbs later "chasing" fighter jets at about
+    23,000 ft.'
+  claim_ru: 'Запись Релиза 02 ODNI-UAP-D001 — рассказ от первого лица старшего офицера американского разведывательного сообщества о встрече на вертолёте в конце 2025 на американском оружейном полигоне:
+    FLIR-объект «super-hot», приближавшийся и разделившийся надвое, «countless orange orbs swarming» на фоне горы, орбы Т-формации на 700 футов, последовательно вспыхивающие и тускнеющие, и затем орбы,
+    «chasing» истребители на высоте около 23 000 футов.'
+  type: observation
+  polarity: positive
+  scope_en: One first-person narrative, USPER-redacted; paired by PdfPair with 32 FBI records.
+  scope_ru: Одно рассказ от первого лица, USPER-редактура; по PdfPair связан с 32 записями FBI.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9146
+    quote: 'USPER first-person narrative by senior USIC officer: helicopter encounter at U.S. weapons test range in late 2025'
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9146
+    quote: '"countless orange orbs swarming" at mountain backdrop'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Instrument data from the same night showing drones or flares, or a different text of the narrative, would explain or refute it.
+  falsifiable_by_ru: Данные приборов той же ночи, показывающие дроны или ракеты-ловушки, либо иной текст рассказа объяснили бы или опровергли его.
+  alternatives_en:
+  - Drone swarms or flares near a test range at night.
+  alternatives_ru:
+  - Рои дронов или ракеты-ловушки возле полигона ночью.
+  assumptions_en:
+  - The narrative and the FBI records describe the same event (study reading via PdfPair).
+  assumptions_ru:
+  - Рассказ и записи FBI описывают одно событие (прочтение исследования через PdfPair).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-pursue-curated-release-thesis
+  claim_en: The study states that Release 01 is a curated first-tranche release with an institutional thesis (a documented 1944-1968 founding, a 2013-2026 operational baseline, three "active" cases), not
+    a comprehensive declassification, because its gaps (iconic cases, intelligence agencies, 1968-2013) follow a pattern rather than chance.
+  claim_ru: Исследование утверждает, что Релиз 01 — курируемый релиз первой транши с институциональным тезисом (документированное основание 1944-1968, оперативная база 2013-2026, три «активных» случая),
+    а не исчерпывающее рассекречивание, потому что его пробелы (культовые случаи, разведывательные агентства, 1968-2013) образуют закономерность, а не случайность.
+  type: review-statement
+  polarity: positive
+  scope_en: Interpretation of selection; the release authors have not explained their criteria in the passages read.
+  scope_ru: Толкование отбора; авторы релиза не объяснили критерии в прочитанных местах.
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:8932
+    quote: The release is a curatorial product with a specific institutional thesis.
+    relation: supports
+  - source: pursue-release-01
+    locator: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:8962
+    quote: a comprehensive UAP declassification — iconic cases are systematically absent.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Official statements of the selection criteria that give a different logic (for example topic by agency availability), or later tranches filling the gaps, would weaken the thesis.
+  falsifiable_by_ru: Официальные заявления о критериях отбора с иной логикой (например, по доступности ведомства) либо следующие транши, закрывающие пробелы, ослабили бы тезис.
+  alternatives_en:
+  - Gaps follow from what agencies could release in the first tranche (clearance and time), not from curation.
+  - Release 02 already adds CIA and DOE records, which fills part of the gap.
+  alternatives_ru:
+  - Пробелы следуют из того, что ведомства могли выпустить в первой транше (рассекречивание и время), а не из кураторства.
+  - Релиз 02 уже добавляет записи ЦРУ и DOE, что закрывает часть пробелов.
+  assumptions_en:
+  - A first-tranche selection mirrors a plan; the plan is not documented.
+  assumptions_ru:
+  - Отбор первой транши отражает план; план не задокументирован.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r02-new-mexico-nuclear-complex-continuity
+  claim_en: The study states that the four New Mexico nuclear-complex records of Release 02 (D017 1948-1950, DOE D002 1970s, DOE D003 1986, DOE D001 Pantex) show continuous institutional UAP engagement
+    in that complex from 1948 to 2025 (78 years).
+  claim_ru: Исследование заявляет, что четыре записи ядерного комплекса Нью-Мексико в Релизе 02 (D017 1948-1950, DOE D002 1970-е, DOE D003 1986, DOE D001 Pantex) показывают непрерывное институциональное
+    внимание к НЛО в этом комплексе с 1948 по 2025 (78 лет).
+  type: review-statement
+  polarity: positive
+  scope_en: Four records spanning 38 years between extreme dates, with a 1986-to-modern gap; Pantex is in Texas.
+  scope_ru: Четыре записи, между крайними датами 38 лет, пробел от 1986 до современности; Pantex находится в Техасе.
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/topical/r02-nm-nuclear-complex-1948-1986.md:16
+    quote: continuous institutional UAP engagement at the heart of the U.S. nuclear-weapons complex spanning 1948 to the present
+    relation: supports
+  - source: pursue-release-02
+    locator: war-gov-pursue-archive/analysis/topical/r02-nm-nuclear-complex-1948-1986.md:88
+    quote: despite ~38 years between extreme dates
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A decade in 1948-2025 with no record, or evidence that the 1970s and 1986 items were private interest, would weaken "continuous institutional engagement".
+  falsifiable_by_ru: Десятилетие в 1948-2025 без записей либо доказательство, что материалы 1970-х и 1986 — частный интерес, ослабили бы «непрерывное институциональное внимание».
+  alternatives_en:
+  - Four records selected for release are not a sample of all DOE material; continuity is an artefact of selection.
+  alternatives_ru:
+  - Четыре записи, отобранные для выпуска, не выборка всех материалов DOE; непрерывность — артефакт отбора.
+  assumptions_en:
+  - Pantex belongs to the same "New Mexico corridor" institutional frame despite being in Texas.
+  assumptions_ru:
+  - Pantex входит в ту же институциональную рамку «коридора Нью-Мексико», хотя находится в Техасе.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106
+- id: f-pursue-archive-r01-corpus-claim-no-third-party
+  claim_en: 'The study states that the archive does not include independent third-party investigation of the underlying events or sceptic analysis: it extracts and verdict-tags what the released documents
+    say and leaves truth evaluation to the reader.'
+  claim_ru: 'Исследование заявляет, что архив не включает независимое стороннее расследование самих событий и скептический анализ: он извлекает и маркирует вердиктами то, что говорят выпущенные документы,
+    а оценку истинности оставляет читателю.'
+  type: method
+  polarity: negative
+  scope_en: Scope statement of Track 11.
+  scope_ru: Заявление об объёме Трека 11.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: pursue-readme
+    locator: war-gov-pursue-archive/README.md:237
+    quote: Independent third-party investigation of the underlying events.
+    relation: supports
+  - source: pursue-readme
+    locator: war-gov-pursue-archive/README.md:238
+    quote: Skeptic / debunker analysis (this archive faithfully extracts and verdict-tags what is in the released documents; truth-evaluation belongs to the reader).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A Track 11 card that cites an independent investigation or a sceptical analysis of an event would refute the scope statement for that card.
+  falsifiable_by_ru: Карточка Трека 11 со ссылкой на независимое расследование или скептический анализ события опровергла бы заявление об объёме для этой карточки.
+  alternatives_en:
+  - Some cards propose mundane explanations (the 🟧 marker for a plausible interpretation), which is a limited form of sceptical analysis.
+  alternatives_ru:
+  - Часть карточек предлагает обыденные объяснения (оранжевая метка), что является ограниченной формой скептического анализа.
+  assumptions_en:
+  - The scope list is complete for the whole of Track 11.
+  assumptions_ru:
+  - Перечень объёма полон для всего Трека 11.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0106

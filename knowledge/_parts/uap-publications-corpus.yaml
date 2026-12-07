@@ -1,0 +1,693 @@
+- id: f-uap-publications-corpus-bruehl-transients-nuclear
+  claim_en: Bruehl and Villarroel report that, on 2,718 days from 1949-11-19 to 1957-04-28, a transient in the first Palomar sky survey (POSS-I) was 45% more likely on dates within one day of an above-ground nuclear test (p = .008; odds ratio 1.45, 95% CI 1.10-1.90).
+  claim_ru: 'Брюль и Вильярроэль сообщают: на 2718 днях с 19.11.1949 по 28.04.1957 появление транзиента в первом Паломарском обзоре неба (POSS-I) было на 45% вероятнее в даты в пределах одного дня от наземного ядерного испытания (p = 0,008; отношение шансов 1,45, 95% ДИ 1,10-1,90).'
+  type: correlation
+  polarity: positive
+  scope_en: Daily binary data, 2,718 days; nuclear tests of three states pooled; transients found by the POSS-I transient catalogue.
+  scope_ru: Суточные бинарные данные, 2718 дней; испытания трёх государств объединены; транзиенты из каталога POSS-I.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: bruehl-2025
+    locator: uap-scientific-publications/sources/bruehl-villarroel-2025-poss-nuclear.md:26
+    quote: Results revealed significant (p = .008) associations between nuclear testing and observed transients, with transients 45% more likely on dates within ±1 day of nuclear testing.
+    relation: supports
+  - source: bruehl-2025
+    locator: knowledge/files/bruehl-2025/paper.txt:103
+    quote: Thus, a transient was 45% more likely to be observed on dates within a nuclear test window (day of test + /- 1 day) compared to dates outside of a nuclear test window.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: 1.45
+    ci:
+    - 1.1
+    - 1.9
+    n: 2718
+    p: 0.008
+  falsifiable_by_en: A re-analysis of the same transient catalogue with a pre-registered test window, or with test dates shuffled at random, that gives no excess of transients near test dates would refute the 45% excess.
+  falsifiable_by_ru: Повторный анализ того же каталога транзиентов с заранее зарегистрированным окном или со случайно перемешанными датами испытаний, не дающий избытка транзиентов около дат испытаний, опроверг бы избыток в 45%.
+  alternatives_en:
+  - 'Non-stationary survey effort: the number of plates taken or scanned per night varied, so transient counts could follow observing schedule and not nuclear tests.'
+  - Fallout or radiation effect on plates or emulsions that produces point-like defects near test dates (the paper itself rates this unlikely but does not exclude all local causes).
+  alternatives_ru:
+  - 'Нестационарные усилия обзора: число снятых или оцифрованных пластин менялось по ночам, и число транзиентов могло следовать графику наблюдений, а не испытаниям.'
+  - Влияние радиоактивных осадков на пластины или эмульсию, дающее точечные дефекты около дат испытаний (авторы считают это маловероятным, но не исключают все локальные причины).
+  assumptions_en:
+  - The transient catalogue is complete and unbiased in time.
+  - Nuclear test dates in the database are correct to within one day.
+  assumptions_ru:
+  - Каталог транзиентов полон и не смещён по времени.
+  - Даты ядерных испытаний в базе верны с точностью до одного дня.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-bruehl-transients-uap-count
+  claim_en: Bruehl and Villarroel report that, on days with at least one transient, the number of transients rises with the number of independent UAP reports (p = 0.015); each extra UAP report goes with an 8.5% increase in the number of transients identified.
+  claim_ru: 'Брюль и Вильярроэль сообщают: в дни хотя бы с одним транзиентом число транзиентов растёт с числом независимых сообщений об НЛО (p = 0,015); каждое лишнее сообщение связано с ростом числа транзиентов на 8,5%.'
+  type: correlation
+  polarity: positive
+  scope_en: Spearman rho = 0.14 (very small); transients were seen on only 310 of 2,718 days (11.4%).
+  scope_ru: Коэффициент Спирмена 0,14 (очень малый); транзиенты наблюдались лишь в 310 из 2718 дней (11,4%).
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: bruehl-2025
+    locator: uap-scientific-publications/sources/bruehl-villarroel-2025-poss-nuclear.md:22
+    quote: transient-count↔UAP-count (p=0.015, +8.5% per UAP)
+    relation: supports
+  - source: bruehl-2025
+    locator: knowledge/files/bruehl-2025/paper.txt:15
+    quote: For every additional UAP reported on a given date, there was an 8.5% increase in number of transients identified.
+    relation: supports
+  - source: bruehl-2025
+    locator: knowledge/files/bruehl-2025/paper.txt:236
+    quote: a very small positive correlation, which was well beyond chance, between the number of transients observed
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: 1.085
+    ci: null
+    n: 2718
+    p: 0.015
+  falsifiable_by_en: If the UAP-report series is replaced by a placebo series with the same seasonal and weekly profile and the association stays at the same size, the link to UAP reports is refuted.
+  falsifiable_by_ru: Если ряд сообщений об НЛО заменить контрольным рядом с тем же сезонным и недельным профилем и связь сохранится той же силы, связь именно с сообщениями об НЛО опровергнута.
+  alternatives_en:
+  - Both counts follow the same third variable (clear weather, observing activity, public attention in the 1952 wave).
+  alternatives_ru:
+  - Оба ряда следуют одной третьей переменной (ясная погода, интенсивность наблюдений, общественное внимание в волну 1952 г.).
+  assumptions_en:
+  - UAP report counts per date measure real events at similar rates across the period.
+  assumptions_ru:
+  - Число сообщений об НЛО за дату измеряет реальные события с примерно постоянной частотой за весь период.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-bruehl-nuclear-uap-count
+  claim_en: Bruehl and Villarroel report a small but significant association (p = .008) between nuclear testing and the number of UAP reports per date.
+  claim_ru: Брюль и Вильярроэль сообщают малую, но значимую связь (p = 0,008) между ядерными испытаниями и числом сообщений об НЛО за дату.
+  type: correlation
+  polarity: positive
+  scope_en: Same 2,718-day dataset; nuclear tests pooled into one daily indicator.
+  scope_ru: Тот же набор из 2718 дней; испытания объединены в один суточный индикатор.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: bruehl-2025
+    locator: uap-scientific-publications/sources/bruehl-villarroel-2025-poss-nuclear.md:22
+    quote: nuclear-tests↔UAP-count (p=0.008, "small but significant")
+    relation: supports
+  - source: bruehl-2025
+    locator: knowledge/files/bruehl-2025/paper.txt:16
+    quote: Small but significant (p = .008) associations between nuclear testing and number of UAP reports were also noted.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 2718
+    p: 0.008
+  falsifiable_by_en: A replication with an independent UAP report catalogue (not UFOCAT) over the same dates that shows no association would refute it.
+  falsifiable_by_ru: Репликация на независимом каталоге сообщений об НЛО (не UFOCAT) за те же даты, не показывающая связи, опровергла бы вывод.
+  alternatives_en:
+  - Press coverage of nuclear tests raised public attention to the sky and so the number of reports.
+  alternatives_ru:
+  - Освещение испытаний в прессе повышало внимание к небу и тем самым число сообщений.
+  assumptions_en:
+  - UAP report dates are accurate to the day.
+  assumptions_ru:
+  - Даты сообщений об НЛО точны до суток.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-bruehl-no-causal-claim
+  claim_en: Bruehl and Villarroel state that their findings do not show what transients are and do not necessarily imply causal associations.
+  claim_ru: Брюль и Вильярроэль заявляют, что их результаты не показывают, чем являются транзиенты, и не обязательно означают причинную связь.
+  type: review-statement
+  polarity: negative
+  scope_en: Authors' own limit statement for the whole POSS-I / nuclear-test / UAP analysis.
+  scope_ru: Собственное ограничение авторов для всего анализа POSS-I / ядерные испытания / НЛО.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: bruehl-2025
+    locator: knowledge/files/bruehl-2025/paper.txt:246
+    quote: Our findings do not definitively indicate what transients are nor do they necessarily imply causal associations.
+    relation: supports
+  - source: bruehl-2025
+    locator: uap-scientific-publications/sources/bruehl-villarroel-2025-poss-nuclear.md:51
+    quote: treat the temporal correlation as confirmation of a UAP↔nuclear-activity causal mechanism
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en:
+  - Reading the result as a causal link between UAP and nuclear weapons activity, which the authors do not claim.
+  alternatives_ru:
+  - Чтение результата как причинной связи НЛО и ядерной деятельности, чего авторы не утверждают.
+  assumptions_en:
+  - The Track 9 sub-archive follows the authors in treating the result as correlation only.
+  assumptions_ru:
+  - Подархив Трека 9 следует за авторами и считает результат только корреляцией.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-bruehl-nuclear-tests-pooled-no-spatial
+  claim_en: In Bruehl and Villarroel the nuclear-test variable is a single daily yes/no index for tests of three states (United States, Soviet Union, Great Britain); it has no spatial component and cannot support a claim about any one test site.
+  claim_ru: У Брюля и Вильярроэля переменная ядерных испытаний - единый суточный индикатор да/нет для испытаний трёх государств (США, СССР, Великобритания); пространственной составляющей нет, и по ней нельзя судить об отдельной площадке.
+  type: method
+  polarity: negative
+  scope_en: Scope limit that Track 9 applies when citing the paper for site-specific claims.
+  scope_ru: Ограничение области, которое Трек 9 применяет при ссылках на статью для утверждений о конкретных площадках.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: bruehl-2025
+    locator: uap-scientific-publications/sources/bruehl-villarroel-2025-poss-nuclear.md:42
+    quote: aggregates ALL above-ground tests by US, USSR, UK into a single per-day binary indicator — no spatial component
+    relation: supports
+  - source: bruehl-2025
+    locator: knowledge/files/bruehl-2025/paper.txt:350
+    quote: The nuclear testing variable was only available as a dichotomous index, that is, whether each date fell within a nuclear testing window
+    relation: supports
+  - source: bruehl-2025
+    locator: knowledge/files/bruehl-2025/paper.txt:36
+    quote: at least 124 above-ground nuclear tests were conducted by the United States (U.S.), Soviet Union, and Great Britain
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A version of the paper or a supplement with test dates split by site and a site-specific analysis would remove this limit.
+  falsifiable_by_ru: Версия статьи или приложение с датами испытаний по площадкам и анализом по площадкам сняли бы это ограничение.
+  alternatives_en:
+  - The authors may hold site-level data that they did not analyse.
+  alternatives_ru:
+  - У авторов могут быть данные по площадкам, которые они не анализировали.
+  assumptions_en:
+  - The stored paper text is the final published analysis.
+  assumptions_ru:
+  - Сохранённый текст статьи - окончательный опубликованный анализ.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-bruehl-prosaic-explanations-argued-against
+  claim_en: 'Cross-check: the study catalog presents fallout fogging of plates and an atmospheric Cherenkov glow as the authors'' prosaic mechanisms, but the paper itself argues against plate contamination and rates the atmospheric hypothesis unlikely because transients are point sources and peak one day after a test.'
+  claim_ru: 'Перекрёстная проверка: каталог исследования называет заливку пластин осадками и атмосферное черенковское свечение «прозаическими механизмами авторов», но сама статья возражает против загрязнения пластин и считает атмосферную гипотезу маловероятной, так как транзиенты точечные и чаще бывают на следующий день после испытания.'
+  type: review-statement
+  polarity: negative
+  scope_en: Wording of the study catalog entry versus the paper discussion section.
+  scope_ru: Формулировка записи каталога исследования и раздел обсуждения статьи.
+  record_status: open
+  evidence_level: E0
+  design: literature-review
+  evidence:
+  - source: bruehl-2025
+    locator: uap-scientific-publications/sources/bruehl-villarroel-2025-poss-nuclear.md:22
+    quote: a prosaic mechanism (atmospheric Cherenkov-radiation glow from fallout, or direct radiation-fogging of POSS-I photographic plates by airborne fission products)
+    relation: supports
+  - source: bruehl-2025
+    locator: knowledge/files/bruehl-2025/paper.txt:249
+    quote: Contamination of photographic plates by nuclear fallout produces diffuse fogged spots quite different in appearance than the
+    relation: undermines
+  - source: bruehl-2025
+    locator: knowledge/files/bruehl-2025/paper.txt:256
+    quote: Finally, the fact that transients were most likely to occur one day after a nuclear test (rather than the day of the test) argues against bomb debris ejected into the atmosphere as a plausible explanation.
+    relation: undermines
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: If the paper offers plate fogging as a live candidate in its own words, this cross-check is wrong.
+  falsifiable_by_ru: Если в самой статье заливка пластин названа живым кандидатом, эта проверка ошибочна.
+  alternatives_en:
+  - The catalog entry may summarise the hypotheses listed in the introduction and not the discussion.
+  alternatives_ru:
+  - Запись каталога может пересказывать гипотезы из введения, а не из обсуждения.
+  assumptions_en:
+  - The stored paper.txt is the full text of the published article.
+  assumptions_ru:
+  - Сохранённый paper.txt - полный текст опубликованной статьи.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-bruehl-bonferroni-critique-not-computed
+  claim_en: 'Cross-check: the study says none of the three p-values (0.008 to 0.015) survives a stringent Bonferroni correction over the speculative hypothesis space, but no correction is shown; with the three tests reported, a Bonferroni threshold of 0.0167 is passed by all three.'
+  claim_ru: 'Перекрёстная проверка: исследование утверждает, что ни одно из трёх p-значений (0,008-0,015) не переживает строгую поправку Бонферрони на пространство спекулятивных гипотез, но расчёта нет; для трёх заявленных тестов порог Бонферрони 0,0167 проходят все три.'
+  type: review-statement
+  polarity: negative
+  scope_en: Study critique of one paper; depends on how many hypotheses are counted.
+  scope_ru: Критика исследования в адрес одной статьи; зависит от числа учтённых гипотез.
+  record_status: open
+  evidence_level: E0
+  design: literature-review
+  evidence:
+  - source: bruehl-2025
+    locator: uap-scientific-publications/sources/bruehl-villarroel-2025-poss-nuclear.md:42
+    quote: none survive a stringent Bonferroni-style correction over the speculative hypothesis space
+    relation: supports
+  - source: bruehl-2025
+    locator: knowledge/files/bruehl-2025/paper.txt:16
+    quote: Small but significant (p = .008) associations between nuclear testing and number of UAP reports were also noted.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A stated count of hypotheses (for example 10) and a computed corrected threshold that three p-values fail would confirm the critique.
+  falsifiable_by_ru: Названное число гипотез (например, 10) и рассчитанный скорректированный порог, который три p-значения не проходят, подтвердили бы критику.
+  alternatives_en:
+  - With only three planned tests the correction is passed; the critique then holds only for a larger, undefined hypothesis space.
+  alternatives_ru:
+  - При трёх запланированных тестах поправка проходится; критика верна лишь для большего неопределённого пространства гипотез.
+  assumptions_en:
+  - The study counts hypotheses beyond the three tests reported in the paper.
+  assumptions_ru:
+  - Исследование считает гипотезы сверх трёх тестов, заявленных в статье.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-villarroel-aligned-transients
+  claim_en: Villarroel and co-authors report a shortlist of aligned multiple-transient candidates in the first Palomar sky survey, one with about 3.9 sigma significance; the alignments are hard to explain with known phenomena, although rare optical ghosting cannot be fully excluded.
+  claim_ru: Вильярроэль с соавторами приводят короткий список кандидатов в выровненные множественные транзиенты в первом Паломарском обзоре неба, один из них с значимостью около 3,9 сигма; выравнивания трудно объяснить известными явлениями, хотя редкое оптическое «духовое» изображение полностью не исключено.
+  type: observation
+  polarity: positive
+  scope_en: First Palomar Sky Survey plates; transient sample from Solano et al. 2022; initial exploration by the authors' own words.
+  scope_ru: Пластины первого Паломарского обзора; выборка транзиентов из Solano et al. 2022; по словам авторов - начальное исследование.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: villarroel-2025
+    locator: knowledge/files/villarroel-2025/paper.txt:70
+    quote: We provide a shortlist of the most promising candidate alignments, including one with ∼3.9σ statistical significance.
+    relation: supports
+  - source: villarroel-2025
+    locator: knowledge/files/villarroel-2025/paper.txt:71
+    quote: These aligned transients remain difficult to explain with known phenomena, even if rare optical ghosting producing point-like
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Showing that the shortlisted alignments are reproduced by optical ghosting in the plates (for example by matching ghost positions to bright stars) would refute the claim that they are hard to explain.
+  falsifiable_by_ru: Показ того, что выбранные выравнивания воспроизводятся оптическими «духами» на пластинах (например, совпадением положений с яркими звёздами), опроверг бы утверждение, что их трудно объяснить.
+  alternatives_en:
+  - Optical ghosting producing point-like sources (named by the authors).
+  - 'Statistical look-elsewhere effect: 3.9 sigma is the best of many tested alignments.'
+  alternatives_ru:
+  - Оптические «духи», дающие точечные источники (названо авторами).
+  - 'Эффект множественных сравнений: 3,9 сигма - лучшее из многих проверенных выравниваний.'
+  assumptions_en:
+  - The Solano et al. transient sample is free of plate defects and scan artefacts.
+  assumptions_ru:
+  - Выборка транзиентов Solano et al. свободна от дефектов пластин и артефактов сканирования.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-villarroel-earth-shadow-deficit
+  claim_en: Villarroel and co-authors report a deficit of POSS-I transients inside the Earth shadow of about 22 sigma against the theoretical hemispheric shadow at 42,164 km altitude, falling to about 7.6 sigma with a more realistic plate-based coverage.
+  claim_ru: Вильярроэль с соавторами сообщают дефицит транзиентов POSS-I внутри тени Земли около 22 сигма относительно теоретической полусферической тени на высоте 42 164 км, снижающийся до около 7,6 сигма при более реалистичном покрытии по пластинам.
+  type: observation
+  polarity: positive
+  scope_en: Geosynchronous-altitude shadow test; the result depends on the coverage model.
+  scope_ru: Тест тени на геосинхронной высоте; результат зависит от модели покрытия.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: villarroel-2025
+    locator: knowledge/files/villarroel-2025/paper.txt:75
+    quote: We also find a highly significant (∼22σ) deficit of POSS-I transients within Earth's shadow when
+    relation: supports
+  - source: villarroel-2025
+    locator: knowledge/files/villarroel-2025/paper.txt:77
+    quote: though at reduced significance (∼7.6σ) when a more realistic plate-based coverage is considered
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A shadow test run on plates after the satellite era, or on random point sources, that gives the same deficit would show the deficit is an instrument effect and not a reflection effect.
+  falsifiable_by_ru: Тест тени на пластинах эпохи спутников или на случайных точечных источниках, дающий такой же дефицит, показал бы, что дефицит - эффект прибора, а не отражения.
+  alternatives_en:
+  - Plate-based coverage (pointing and exposure geometry) lowers the significance from 22 to 7.6 sigma, so part of the deficit may be geometry.
+  - Transient selection steps may remove events in shadow-like regions.
+  alternatives_ru:
+  - Покрытие по пластинам (геометрия наведения и экспозиции) снижает значимость с 22 до 7,6 сигма, поэтому часть дефицита может быть геометрией.
+  - Шаги отбора транзиентов могут убирать события в областях, похожих на тень.
+  assumptions_en:
+  - Transients that are reflections must avoid the Earth shadow, while non-reflection artefacts do not.
+  assumptions_ru:
+  - Транзиенты-отражения обязаны избегать тени Земли, а артефакты-не отражения - нет.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-knuth-2019-acceleration-lower-bounds
+  claim_en: Knuth, Powell and Reali estimate lower bounds on the acceleration of craft in a handful of encounters (including Nimitz 2004) from about 100 g to thousands of g, with no observed air disturbance, no sonic booms and no excessive heat.
+  claim_ru: Кнут, Пауэлл и Реали оценивают нижние границы ускорения аппаратов в нескольких случаях (включая Nimitz 2004) примерно от 100 g до тысяч g, без наблюдаемого возмущения воздуха, без звуковых ударов и без чрезмерного нагрева.
+  type: observation
+  polarity: positive
+  scope_en: Handful of selected multi-witness, multi-modality encounters, 1951-2004; lower bounds from public video, radar and testimony.
+  scope_ru: Несколько отобранных случаев с несколькими свидетелями и сенсорами, 1951-2004; нижние оценки по открытым видео, радару и показаниям.
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: knuth-2019
+    locator: uap-scientific-publications/sources/knuth-powell-reali-2019-nimitz-physics.md:26
+    quote: Estimated accelerations range from almost 100 g to 1000s of gs with no observed air disturbance, no sonic booms, and no evidence of excessive heat commensurate with even the minimal estimated energies
+    relation: supports
+  - source: knuth-2019
+    locator: knowledge/files/knuth-2019/paper.txt:19
+    quote: Estimated accelerations range from almost 100 g to 1000s of gs with no observed air disturbance, no sonic booms, and no evidence of excessive heat commensurate with even the minimal estimated energies. In accordance with observations,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A prosaic model (camera artefact, parallax, range error) that reproduces the same apparent angular motion in the Nimitz ATFLIR video with an ordinary object at short range would refute the claimed lower bound.
+  falsifiable_by_ru: Прозаическая модель (артефакт камеры, параллакс, ошибка дальности), воспроизводящая то же угловое движение в видео ATFLIR Nimitz обычным объектом на малой дальности, опровергла бы заявленную нижнюю границу.
+  alternatives_en:
+  - Camera artefact or parallax in the FLIR clip, as argued by skeptical analysts (named in the study catalog).
+  - 'Range error: the acceleration scales with the assumed distance, which for the video is not measured.'
+  alternatives_ru:
+  - Артефакт камеры или параллакс в клипе FLIR, как утверждают скептические аналитики (названы в каталоге исследования).
+  - 'Ошибка дальности: ускорение масштабируется с принятой дистанцией, которая для видео не измерена.'
+  assumptions_en:
+  - Reported witness accounts and radar data are accurate and not fabricated.
+  - Constant-acceleration and Gaussian error models fit the unobserved motion.
+  assumptions_ru:
+  - Показания свидетелей и радарные данные верны и не сфабрикованы.
+  - Модели постоянного ускорения и гауссовых ошибок подходят для ненаблюдавшегося движения.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-knuth-2019-nimitz-atflir-75g
+  claim_en: Knuth, Powell and Reali give the most probable kinematic model of the Nimitz ATFLIR video as an overall acceleration of about 75.9 g (a_x = -35.64 g, a_z = 67.04 g), and about Mach 60 from the radar observations of Senior Chief Day.
+  claim_ru: 'Кнут, Пауэлл и Реали дают наиболее вероятную кинематическую модель видео ATFLIR Nimitz: суммарное ускорение около 75,9 g (a_x = -35,64 g, a_z = 67,04 g) и около 60 Маха по радарным наблюдениям старшины Дэя.'
+  type: observation
+  polarity: positive
+  scope_en: Nimitz video model with 15 frames (about 0.53 s); Mach estimate from radar.
+  scope_ru: Модель видео Nimitz на 15 кадрах (около 0,53 с); оценка числа Маха по радару.
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: knuth-2019
+    locator: knowledge/files/knuth-2019/paper.txt:763
+    quote: ax =−35.64± 0.08 g and az = 67.04± 0.18 g for an overall acceleration of about 75.9± 0.2 g
+    relation: supports
+  - source: knuth-2019
+    locator: knowledge/files/knuth-2019/paper.txt:798
+    quote: to the maximum speed of∼Mach 60 we estimated in Section 2.4.1 from the radar observations of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: 75.9
+    ci:
+    - 75.7
+    - 76.1
+    n: 15
+    p: null
+  falsifiable_by_en: Independent re-measurement of the object position in the same ATFLIR frames that gives a much smaller displacement would refute the model.
+  falsifiable_by_ru: Независимое повторное измерение положения объекта в тех же кадрах ATFLIR, дающее заметно меньшее смещение, опровергло бы модель.
+  alternatives_en:
+  - The paper says a more precise model would consist of several acceleration and deceleration episodes, so 75.9 g is an average, not a peak.
+  alternatives_ru:
+  - В статье сказано, что более точная модель состояла бы из нескольких эпизодов ускорения и торможения, поэтому 75,9 g - среднее, а не пик.
+  assumptions_en:
+  - The object length is about 40 ft and the range is the assumed value.
+  assumptions_ru:
+  - Длина объекта около 40 футов, а дальность - принятое значение.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-knuth-2019-fabricated-or-advanced
+  claim_en: Knuth, Powell and Reali conclude that the estimated flight characteristics mean the observations are fabricated or seriously in error, or the craft use technology far more advanced than any known on Earth, and they favour the second reading because of the number and quality of witnesses.
+  claim_ru: 'Кнут, Пауэлл и Реали заключают: оценённые лётные характеристики означают, что наблюдения сфабрикованы или серьёзно ошибочны, либо аппараты используют технологию, намного превосходящую известную на Земле; второе прочтение авторы предпочитают из-за числа и качества свидетелей.'
+  type: review-statement
+  polarity: positive
+  scope_en: Authors' interpretation of the acceleration bounds; an explicit two-way split that leaves out artefact and misidentification.
+  scope_ru: Интерпретация авторов по границам ускорения; явное деление на две части, не учитывающее артефакты и неверное опознание.
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  evidence:
+  - source: knuth-2019
+    locator: knowledge/files/knuth-2019/paper.txt:23
+    quote: The extreme estimated ﬂight characteristics reveal that these observations are either fabricated or seriously in error, or that these craft exhibit technology far more advanced than any known craft on Earth.
+    relation: supports
+  - source: knuth-2019
+    locator: knowledge/files/knuth-2019/paper.txt:787
+    quote: While fabrication and exaggeration cannot be ruled out, the fact
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Showing that a measurement-error or artefact explanation fits all the selected encounters would remove the need for the second branch.
+  falsifiable_by_ru: Показ того, что ошибка измерения или артефакт объясняет все отобранные случаи, снял бы необходимость второй ветви.
+  alternatives_en:
+  - Radar artefact, parallax or camera effect (named in the study catalog as the skeptical reading).
+  - 'Misidentification of conventional objects: the two-way split ignores it.'
+  alternatives_ru:
+  - Артефакт радара, параллакс или эффект камеры (названы в каталоге исследования как скептическое прочтение).
+  - 'Неверное опознание обычных объектов: двойное деление его игнорирует.'
+  assumptions_en:
+  - Witness count and variety of roles lower the chance of error or fabrication.
+  assumptions_ru:
+  - Число свидетелей и разнообразие их ролей снижают шанс ошибки или фальсификации.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-knuth-2019-uses-scu-baseline
+  claim_en: Knuth, Powell and Reali cite the SCU forensic analysis of the Nimitz encounter and note that it estimated accelerations varying from about 40 to 80 g, in line with their own model.
+  claim_ru: Кнут, Пауэлл и Реали ссылаются на судебно-технический анализ SCU по встрече Nimitz и отмечают, что он оценил ускорения от примерно 40 до 80 g, что согласуется с их моделью.
+  type: review-statement
+  polarity: positive
+  scope_en: Relation between the 2019 SCU report and the Entropy paper (shared authors Powell and Reali).
+  scope_ru: Связь отчёта SCU 2019 и статьи в Entropy (общие авторы Пауэлл и Реали).
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  evidence:
+  - source: knuth-2019
+    locator: uap-scientific-publications/sources/powell-2019-nimitz-csg11-forensic.md:22
+    quote: derive their kinematic-bounds inputs from the SCU 2019 forensic baseline
+    relation: supports
+  - source: knuth-2019
+    locator: knowledge/files/knuth-2019/paper.txt:766
+    quote: analysis [22] where the accelerations were estimated to vary from around 40 to 80 g.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'no'
+    circular: 'yes'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en:
+  - Because Powell and Reali co-wrote both works, the agreement is not an independent check.
+  alternatives_ru:
+  - Так как Пауэлл и Реали написали обе работы, согласие не является независимой проверкой.
+  assumptions_en:
+  - Reference [22] in the paper is the SCU report titled in the study catalog.
+  assumptions_ru:
+  - Ссылка [22] в статье - отчёт SCU с названием из каталога исследования.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103
+- id: f-uap-publications-corpus-medina-opportunity-null-model
+  claim_en: Medina, Brewer and Kirkpatrick report, from a Bayesian regression of about 98,700 NUFORC reports in the conterminous United States for 2001-2020, credible correlations that suggest people report more phenomena where they have more opportunity to see them.
+  claim_ru: Медина, Брюер и Киркпатрик сообщают по байесовской регрессии около 98 700 сообщений NUFORC в континентальных США за 2001-2020 гг. достоверные корреляции, позволяющие думать, что люди сообщают о большем числе явлений там, где у них больше возможностей их увидеть.
+  type: correlation
+  polarity: positive
+  scope_en: County-level model, 98,724 reports after filtering; NUFORC self-selected reports, not confirmed events.
+  scope_ru: Модель на уровне округов, 98 724 сообщения после фильтрации; самоотбор NUFORC, не подтверждённые события.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: medina-2023
+    locator: uap-scientific-publications/sources/medina-brewer-kirkpatrick-2023-environmental.md:26
+    quote: The model results find credible correlations between variables that suggest people see more 'phenomena' when they have more opportunity to.
+    relation: supports
+  - source: medina-2023
+    locator: knowledge/files/medina-2023/paper.txt:17
+    quote: The model results find credible correlations between variables that suggest people see
+    relation: supports
+  - source: medina-2023
+    locator: knowledge/files/medina-2023/paper.txt:133
+    quote: the number of reported sightings to 98,724
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 98724
+    p: null
+  falsifiable_by_en: A model with population density and reporting-culture covariates that leaves a large, spatially clustered residual unexplained by sky view and air traffic would weaken the null-model reading.
+  falsifiable_by_ru: Модель с плотностью населения и культурой сообщений, оставляющая большой пространственно кластеризованный остаток, не объясняемый обзором неба и авиатрафиком, ослабила бы чтение как нулевой модели.
+  alternatives_en:
+  - Population density and NUFORC awareness drive both visibility covariates and reports.
+  - Some reports describe real anomalies that the model cannot separate.
+  alternatives_ru:
+  - Плотность населения и известность NUFORC определяют и ковариаты обзора, и число сообщений.
+  - Часть сообщений описывает реальные аномалии, которые модель не отделяет.
+  assumptions_en:
+  - County-level aggregation is fine enough for the covariates.
+  - NUFORC hoaxes are few and spread evenly in space.
+  assumptions_ru:
+  - Агрегация по округам достаточно мелкая для ковариат.
+  - Мистификаций в NUFORC мало, и они распределены по пространству равномерно.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-uap-reverse-engineering-0103

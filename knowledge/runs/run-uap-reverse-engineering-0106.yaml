@@ -1,0 +1,37 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0106
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: war-gov-pursue-archive/README.md
+  sha256: e2604fe37a7dbf8ee7dd9182956f02084401efa5b030fc98be258f11f4993780
+- path: war-gov-pursue-archive/CHANGELOG.md
+  sha256: 696b809157afa57ce33ebee1c9343191f92599b2ebab436667feeb72360e75d2
+- path: war-gov-pursue-archive/manifest.json
+  sha256: 14ba30068f93726320bee605a82c2505c24102029155cd0e19009ed2fa5053de
+- path: war-gov-pursue-archive/manifest_r02.json
+  sha256: 0640d166576b5679ff7b7abb414b2ff22203e2151861eb479f8148b1378cd889
+- path: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md
+  sha256: 81bf7bc860b94f6e01e5f64cc5a93f1ca0b00245d081c8cd4ab14f0ba068db73
+- path: war-gov-pursue-archive/analysis/topical/r02-nm-nuclear-complex-1948-1986.md
+  sha256: 930ef16e2c850b5e374a0c82db0b8adf5b4417f334fea9c9030cf106e3e5a965
+- path: war-gov-pursue-archive/analysis/topical/propulsion-tech-claims.md
+  sha256: ea3110d4f7bda908f004153cf063ee7a7b0d80f34e83bd60057e8dffc0f438e4
+- path: war-gov-pursue-archive/catalog/irrelevant_sources.md
+  sha256: 7c448cb10cc91852a01dfad424d634998c8fdee6234dc658726eefda97554f79
+- path: war-gov-pursue-archive/catalog/typology.md
+  sha256: 46d9c4bba2772440c2b000f26bb01d9e7d7fd106104f8438ba2973f2e007c2cb
+outputs:
+- path: knowledge/_parts/pursue-archive.yaml
+  sha256: b18fd1c2cc20e15fa7ad452617c8ba0c9d601316c82b71461d21f447226d7a54
+counts:
+  sources: 0
+  findings: 71
+notes: Part pursue-archive (Track 11, PURSUE Release 01 and 02). All quotes self-checked by script (whitespace-normalised quote inside lines line-1..line+3). MASTER_pursue_claims.md was read in sections
+  (key claims index 0.0, 11, 12-13, and heading scan); analysis/topical was read only for r02-nm-nuclear-complex and the head of propulsion-tech-claims; catalog only irrelevant_sources and typology; manifests
+  only in part. Sections 1-10 of the MASTER beyond the key claims index were not read line by line. per-document and transcripts not read. Quotes come from the study's own text that reports what the official
+  records say, so evidence uses source ids pursue-release-01/02 and pursue-readme; sources.yaml has no id for MASTER_pursue_claims.md.
