@@ -968,7 +968,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1171,7 +1171,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1419,7 +1419,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2643,7 +2643,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3805,7 +3805,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4241,7 +4241,7 @@ findings:
     home page.
   scope_ru: В исследовании не приведено ни одного сообщения ОИЯИ; каталог указывает лишь главную страницу
     jinr.ru.
-  record_status: stated
+  record_status: open
   evidence_level: E0
   design: n/a
   evidence:
@@ -4271,8 +4271,8 @@ findings:
   - У автора исследования был доступ к упомянутым сообщениям ОИЯИ.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4721,24 +4721,32 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A paper reporting a gravitational anomaly in samples or decay chains of element 115
-    (none cited).
-  falsifiable_by_ru: Работа с сообщением о гравитационной аномалии в образцах или цепочках элемента 115
-    (не приведена).
+  falsifiable_by_en: A paper or data set on element 115 (or on its decay chains) that reports a gravitational
+    or other anomaly beyond the standard alpha chain ending in spontaneous fission would refute the statement;
+    the study itself cites none and checked only the abstract of the 2004 paper.
+  falsifiable_by_ru: Статья или набор данных по элементу 115 (или его цепочкам распада), сообщающие о гравитационной
+    или иной аномалии сверх стандартной альфа-цепочки, заканчивающейся спонтанным делением, опровергли бы
+    утверждение; само исследование таких работ не приводит и проверяло только аннотацию статьи 2004 года.
   alternatives_en:
-  - The experiments were not designed to measure gravity on single atoms living milliseconds; "not observed"
-    then reflects no measurement, not a null result.
+  - Nobody has set up a gravity measurement on single atoms that live milliseconds, so 'not observed' means
+    'not measured', not a measured null.
+  - The 2004 note rests on the abstract only; the paper body and follow-on papers were not searched, so
+    the absence of an entry is a limit of the survey.
   alternatives_ru:
-  - Опыты не рассчитаны на измерение гравитации у отдельных атомов, живущих миллисекунды; «не наблюдалось»
-    тогда отражает отсутствие измерения, а не нулевой результат.
+  - Гравитационные измерения на единичных атомах с временем жизни в миллисекунды никто не ставил, поэтому
+    «не наблюдалось» означает «не измерялось», а не измеренный ноль.
+  - Заметка по статье 2004 года опирается только на аннотацию; тело статьи и последующие работы не просматривались,
+    так что отсутствие записи — предел обзора.
   assumptions_en:
-  - Single-atom decay-chain experiments would have reported such an effect if present.
+  - A decay-chain experiment that saw a gravity effect would have reported it in its abstract.
+  - The study table of 'Lazar claimed' against 'Dubna observed' is a fair reading of the Dubna literature.
   assumptions_ru:
-  - Опыты с цепочками распада отдельных атомов сообщили бы о таком эффекте, если бы он был.
+  - Эксперимент по цепочкам распада, увидевший гравитационный эффект, сообщил бы о нём в аннотации.
+  - Таблица исследования «заявлял Лазар» и «наблюдала Дубна» верно передаёт литературу по Дубне.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5244,7 +5252,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8372,7 +8380,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9652,7 +9660,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9917,7 +9925,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10041,7 +10049,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11612,7 +11620,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0205
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12885,28 +12893,35 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A documented change in the numbers or structure of the core account made in response
-    to a specific debunking (for example the stable-isotope patch after Dubna) shows that the story is
-    adjusted; the study itself lists such changes.
-  falsifiable_by_ru: Задокументированное изменение чисел или структуры основного рассказа в ответ на конкретное
-    опровержение (например, «патч» о стабильном изотопе после Дубны) показывает, что рассказ подгоняется;
-    исследование само перечисляет такие изменения.
+  falsifiable_by_en: A dated record that Lazar changed a core element of the account (for example the stable-isotope
+    framing of element 115 after the 2004 synthesis) in answer to a specific debunking would refute the
+    'not a fabricator adjusting the story' reading; the study itself notes that large parts of the 2026
+    material are narration read from the 1991 scripts.
+  falsifiable_by_ru: Датированная запись о том, что Лазар изменил ключевой элемент рассказа (например, подачу
+    стабильного изотопа 115 после синтеза 2004 года) в ответ на конкретное опровержение, опровергла бы прочтение
+    «не поведение фальсификатора, подстраивающего историю»; само исследование отмечает, что большие части
+    материала 2026 года — закадровый текст по сценариям 1991 года.
   alternatives_en:
-  - The same study records that the stability framing of 115 was adjusted after the 2004 synthesis, so
-    'does not adjust' is only partly true.
-  - A rehearsed or script-based account is also stable.
+  - Verbatim reuse of old scripts (NARRATION-CANONICAL blocks) gives consistency by copying, not by independent
+    recall.
+  - A rehearsed or coached account stays stable as well; stability does not separate a true witness from
+    a fixed story.
   alternatives_ru:
-  - То же исследование фиксирует, что рамка стабильности 115 была скорректирована после синтеза 2004 г.,
-    так что «не подгоняет» верно лишь отчасти.
-  - Отрепетированный или сценарный рассказ тоже устойчив.
+  - Дословное повторение старых сценариев (блоки NARRATION-CANONICAL) даёт согласованность копированием,
+    а не независимой памятью.
+  - Отрепетированный рассказ тоже остаётся стабильным; стабильность не отличает свидетеля от заученной истории.
   assumptions_en:
-  - Consistency of an account is a weak indicator of its truth.
+  - The 9 craft, 22 personnel, 3 amplifiers, Papoose Lake and 223 g figures are the core of the claim and
+    were counted the same way across eras.
+  - The statement is the archive's own three-sentence assessment, not a test of truth.
   assumptions_ru:
-  - Устойчивость рассказа - слабый индикатор его истинности.
+  - Числа (9 аппаратов, 22 человека, 3 усилителя, Папуз-Лейк, 223 г) — ядро рассказа и считались одинаково
+    во все эпохи.
+  - Утверждение — собственная трёхфразная оценка архива, а не проверка истинности.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13318,7 +13333,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14136,22 +14151,32 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A public experiment or document that tests one of the five groups would move it out
-    of the list.
-  falsifiable_by_ru: Публичный эксперимент или документ, проверяющий одну из пяти групп, вывел бы её из
-    списка.
+  falsifiable_by_en: A public experiment, document or dated record that tests one of the five listed groups
+    (S-4 craft, the briefing documents, a stable isotope of element 115, the gravity-wave mechanism as described,
+    a direct encounter) would take that group off the list.
+  falsifiable_by_ru: Публичный опыт, документ или датированная запись, проверяющие одну из пяти групп (аппараты
+    на S-4, документы брифинга, стабильный изотоп 115, механизм гравитационных волн в описанном виде, прямая
+    встреча), убрали бы эту группу из списка.
   alternatives_en:
-  - '''Unfalsifiable now'' is not ''false''; it only states that no public test exists.'
+  - '''Unfalsifiable with current public evidence'' is a statement about access, not about truth; classified
+    material could already test them.'
+  - Some groups, such as the stable isotope, can in principle be tested by a physics experiment, so 'unfalsifiable'
+    may be too strong a word.
   alternatives_ru:
-  - «Непроверяемо сейчас» не значит «ложно»; это лишь констатация отсутствия публичной проверки.
+  - «Не опровергаемо на текущих публичных данных» — утверждение о доступе, а не об истинности; засекреченные
+    материалы могли бы их проверить.
+  - Некоторые группы, например стабильный изотоп, в принципе проверяются физическим опытом, так что слово
+    «неопровергаемо» может быть слишком сильным.
   assumptions_en:
-  - The list is complete for the Lazar account.
+  - The five-item list covers all central claims of the Lazar account.
+  - '''Public evidence'' means the open record available to the archive on the build date.'
   assumptions_ru:
-  - Список полон для рассказа Лазара.
+  - Список из пяти пунктов охватывает все центральные утверждения рассказа Лазара.
+  - «Публичные данные» — открытая запись, доступная архиву на дату сборки.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14183,22 +14208,32 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A published replication of any of the three mechanisms by a public institution would
-    refute the statement.
-  falsifiable_by_ru: Опубликованное воспроизведение любого из трёх механизмов государственным учреждением
-    опровергло бы утверждение.
+  falsifiable_by_en: A published replication by a public institution of the stable super-heavy isotope,
+    gravity-wave propulsion or the antimatter reactor would refute the statement; one dated search of the
+    physics literature that finds such a paper would show the survey missed it.
+  falsifiable_by_ru: Опубликованное воспроизведение публичным учреждением стабильного сверхтяжёлого изотопа,
+    гравитационно-волновой тяги или антиматериального реактора опровергло бы утверждение; один датированный
+    поиск по физической литературе, находящий такую работу, показал бы, что обзор её пропустил.
   alternatives_en:
-  - The study did not search all literature; absence in its survey is not absence in the world.
+  - The archive shows no systematic literature search, so 'no institution has reproduced' may only mean
+    'the archive did not find one'.
+  - The Dubna interview is cited as a voice that the mechanisms are quantitatively irrelevant; that is a
+    different claim from non-replication.
   alternatives_ru:
-  - Исследование не искало по всей литературе; отсутствие в его обзоре не значит отсутствия в мире.
+  - Архив не показывает систематического поиска по литературе, поэтому «ни одно учреждение не воспроизвело»
+    может значить лишь «архив не нашёл».
+  - Интервью из Дубны приводится как голос о количественной нерелевантности механизмов; это иное утверждение,
+    чем невоспроизведение.
   assumptions_en:
-  - The statement reflects the study's knowledge at the writing date.
+  - The sentence reflects the archive state at its build date.
+  - The three named mechanisms are the ones the Lazar account depends on.
   assumptions_ru:
-  - Утверждение отражает знания исследования на дату написания.
+  - Фраза отражает состояние архива на дату сборки.
+  - Три названных механизма — те, от которых зависит рассказ Лазара.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14733,7 +14768,7 @@ findings:
     device activity.
   scope_ru: Три события, одна площадка, одно лето; контрольных ночей и числа наблюдений без работы установки
     нет.
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: observational
   evidence:
@@ -14790,8 +14825,8 @@ findings:
   - Время событий и задержки приведены так, как опубликовано в B-HRON03, раздел 32.4.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15463,7 +15498,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -16084,7 +16119,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -16359,7 +16394,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -16924,7 +16959,7 @@ findings:
   polarity: positive
   scope_en: Wording of the release metadata for two 2023 cases (Western US and the bronze ellipsoid).
   scope_ru: Формулировка метаданных релиза для двух случаев 2023 года (Запад США и бронзовый эллипсоид).
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: case
   evidence:
@@ -16954,8 +16989,8 @@ findings:
   - Текст метаданных скопирован с портала без изменений.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -17986,7 +18021,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -18282,7 +18317,7 @@ findings:
   polarity: negative
   scope_en: Release 01 only.
   scope_ru: Только Релиз 01.
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: observational
   evidence:
@@ -18300,22 +18335,36 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A Release 01 record that contains sensor data, hardware or an engineering analysis
-    would refute the corresponding part.
-  falsifiable_by_ru: Запись Релиза 01 с данными сенсоров, оборудованием или инженерным анализом опровергла
-    бы соответствующую часть.
+  falsifiable_by_en: A Release 01 MISREP or other record that contains sensor data, imagery, recovered hardware,
+    a schematic, an R&D file or a technical analysis of a sighted object would refute the matching part;
+    a count of MISREP records without the 'not provided' boilerplate would show the claim 'no sensor data'
+    is too broad (the archive itself says only 'a substantial fraction').
+  falsifiable_by_ru: Запись Release 01 (MISREP или иная) с данными сенсоров, изображениями, найденной аппаратурой,
+    схемой, файлом НИОКР или техническим разбором наблюдаемого объекта опровергла бы соответствующую часть;
+    подсчёт записей MISREP без шаблона «not provided» показал бы, что «нет данных сенсоров» сказано слишком
+    широко (сам архив говорит лишь «существенная доля»).
   alternatives_en:
-  - The video and image records in the release do carry imagery; the statement applies to the MISREP forms.
+  - 'The archive text says ''systematically'' (summary) and ''a substantial fraction'' (section 8.5): the
+    categorical ''no sensor data or imagery'' goes beyond it.'
+  - The release does contain imagery (FBI photo set, a NASA thumbnail), so 'no imagery' holds only for the
+    MISREP forms.
+  - '''Not provided'' may mean withheld from the release, not absent in the files of the agencies.'
   alternatives_ru:
-  - Видео и изображения в релизе содержат образы; утверждение относится к формам MISREP.
+  - 'Текст архива говорит «систематически» (резюме) и «существенная доля» (раздел 8.5): категоричное «нет
+    данных сенсоров и изображений» выходит за его рамки.'
+  - В релизе есть изображения (набор фото ФБР, миниатюра NASA), так что «нет изображений» верно лишь для
+    форм MISREP.
+  - «Not provided» может значить «не включено в релиз», а не «отсутствует у ведомств».
   assumptions_en:
-  - '"Not provided" lines are about the MISREP form fields only.'
+  - The 'not provided' lines are form fields of the MISREP records only.
+  - The study has read all Release 01 records it classifies.
   assumptions_ru:
   - Строки «not provided» относятся только к полям форм MISREP.
+  - Исследование прочитало все записи Release 01, которые классифицирует.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    semantic: fail
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -19604,7 +19653,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -19654,24 +19703,32 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A recording or log showing that P2 and P3 gave their answers without hearing P1 (for
-    example separate call timestamps) would refute this finding.
-  falsifiable_by_ru: Запись или лог, показывающие, что P2 и P3 отвечали, не слыша P1 (например, раздельные
-    метки времени звонков), опровергли бы вывод.
+  falsifiable_by_en: A call recording, log or timestamps showing that P2 and P3 gave their answers separately,
+    without hearing P1 (or each other), would refute the finding; the percipient forms, which say they heard
+    the earlier answers, would then be wrong.
+  falsifiable_by_ru: Запись звонка, журнал или метки времени, показывающие, что P2 и P3 отвечали отдельно,
+    не слыша P1 (и друг друга), опровергли бы вывод; формы перципиентов, где сказано, что они слышали прежние
+    ответы, оказались бы неверными.
   alternatives_en:
-  - The overlap of answers may come from shared knowledge of the project (all three knew about the UAP
-    project) and not only from hearing each other.
+  - The overlap of answers may come from shared knowledge of the project (all three knew it was a UAP study)
+    and not only from hearing each other.
+  - P2 writes that she heard P1 before adding her own part, so her answer may be only partly shaped by it;
+    the loss of independence may be partial.
   alternatives_ru:
-  - Совпадения ответов могут объясняться общим знанием о проекте (все трое знали о проекте UAP), а не
-    только тем, что они слышали друг друга.
+  - Совпадения ответов могут идти от общего знания проекта (все трое знали, что это исследование UAP), а
+    не только от того, что они слышали друг друга.
+  - P2 пишет, что слышала P1 перед своим дополнением, так что её ответ мог быть лишь отчасти им обусловлен;
+    потеря независимости может быть частичной.
   assumptions_en:
-  - The percipient reports and the validation report describe the same call correctly.
+  - The percipient reports and the validation report describe the same call.
+  - The order P1, P2, P3 in the guide matches the order in the call.
   assumptions_ru:
-  - Отчёты перципиентов и отчёт валидации верно описывают один и тот же звонок.
+  - Отчёты перципиентов и отчёт валидации описывают один и тот же звонок.
+  - Порядок P1, P2, P3 в руководстве совпадает с порядком в звонке.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -20065,24 +20122,30 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A recount of the per-parameter table that gives a number other than 7 exact would
-    refute the count (see the recount finding).
-  falsifiable_by_ru: Пересчёт таблицы по параметрам, дающий не 7 точных совпадений, опроверг бы число
-    (см. вывод о пересчёте).
+  falsifiable_by_en: A recount of the per-parameter table (section 4.1 of the validation report) that gives
+    other numbers than 7 exact, 2 partial and 1 miss would refute the counts; a chance baseline showing
+    that 7 of 10 is expected from generic answers would show the counts carry no information.
+  falsifiable_by_ru: Пересчёт таблицы по параметрам (раздел 4.1 отчёта валидации), дающий иные числа, чем
+    7 точных, 2 частичных и 1 промах, опроверг бы счёт; базовая линия случайности, показывающая, что 7 из
+    10 ожидаемы для общих ответов, показала бы, что счёт не несёт информации.
   alternatives_en:
-  - With a reference built after the fact and no chance baseline, the same count could arise from generic
-    answers.
+  - '''Exact'' means at least one of three percipients matched, which is a lenient rule; a stricter rule
+    (all three) gives fewer exact matches.'
+  - With the reference scored after disclosure, the same count could come from generic wording.
   alternatives_ru:
-  - При референсе, собранном после опроса, и без шансового базиса такой же счёт мог возникнуть из общих
-    ответов.
+  - «Точно» означает совпадение хотя бы у одного из трёх перципиентов — мягкое правило; строгое правило
+    (у всех трёх) даёт меньше точных совпадений.
+  - Если эталон оценивали после раскрытия, тот же счёт мог дать общий язык ответов.
   assumptions_en:
-  - '"Exact" and "partial" were judged by the analyst who knew the reference.'
+  - The scorer judged 'exact' and 'partial' knowing the reference.
+  - The ten listed parameters are the whole set that was scored.
   assumptions_ru:
-  - «Точно» и «частично» оценивал аналитик, знавший референс.
+  - Оценивавший определял «точно» и «частично», зная эталон.
+  - Десять перечисленных параметров — весь набор, который оценивали.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -20120,24 +20183,30 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A repeat session with individually blinded percipients that reproduced the overlap
-    would not refute but would supersede this null statement.
-  falsifiable_by_ru: Повторный сеанс с индивидуально ослеплёнными перципиентами, воспроизводящий совпадения,
-    не опроверг бы, а заменил бы этот нулевой вывод.
+  falsifiable_by_en: A repeat session with individually blinded percipients and a control object that reproduces
+    the overlap would supersede this statement for the study; the validation report or cross-comparison
+    dropping the 'not independent convergence' wording would show the study changed its position.
+  falsifiable_by_ru: Повторный сеанс с индивидуально ослеплёнными перципиентами и контрольным объектом,
+    воспроизводящий совпадение, заменил бы это утверждение для исследования; если отчёт валидации или сводное
+    сравнение уберёт формулу «не независимая сходимость», это покажет смену позиции исследования.
   alternatives_en:
-  - The match counts may still reflect a real shared signal that the compromised protocol cannot separate
-    from mutual influence.
+  - The counts may still reflect a real shared signal that the compromised protocol cannot separate from
+    mutual influence.
+  - The statement concerns two of three percipients; P1's answers were given first and are less affected.
   alternatives_ru:
-  - Совпадения всё же могут отражать реальный общий сигнал, который нарушенный протокол не позволяет отделить
-    от взаимного влияния.
+  - Счёт всё же может отражать реальный общий сигнал, который нарушенный протокол не отделяет от взаимного
+    влияния.
+  - Утверждение касается двух из трёх перципиентов; ответы P1 даны первыми и затронуты меньше.
   assumptions_en:
-  - The report text states the status of the counts as the study authors intend it.
+  - The report wording ('do not establish') is the position of the study, not of one author.
+  - The same wording in the README, the report and the cross-comparison describes one session.
   assumptions_ru:
-  - Текст отчёта передаёт статус счёта так, как его понимают авторы исследования.
+  - Формулировка отчёта («не доказывают») — позиция исследования, а не одного автора.
+  - Одна и та же формулировка в README, отчёте и сводном сравнении относится к одному сеансу.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -20261,23 +20330,30 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A reference document that lists consciousness, non-terrestrial origin and the courier
-    role as reference values would refute it.
-  falsifiable_by_ru: Документ референса, где сознание, неземное происхождение и роль курьера указаны как
-    референсные значения, опроверг бы вывод.
+  falsifiable_by_en: A written reference (before the session) that lists no-own-consciousness, non-terrestrial
+    origin or the courier role as a reference value would refute the finding for that parameter; the Program
+    Director confirming the values in a dated message would do the same.
+  falsifiable_by_ru: Письменный эталон (до сеанса), в котором «нет собственного сознания», «неземное происхождение»
+    или роль курьера указаны как эталонные значения, опроверг бы вывод для этого параметра; датированное
+    подтверждение таких значений директором программы сделало бы то же.
   alternatives_en:
-  - The Program Director may have stated these values orally outside the written reference.
+  - The Program Director may have given these values orally outside the written reference table.
+  - '''Unknown race/type'' in the reference can be read as compatible with non-terrestrial origin, so one
+    of the three may be a loose match.'
   alternatives_ru:
-  - Руководитель программы мог назвать эти значения устно вне письменного референса.
+  - Директор программы мог назвать эти значения устно вне письменной таблицы эталона.
+  - «Неизвестная раса/тип» в эталоне можно читать как совместимое с неземным происхождением, так что одно
+    из трёх может быть нестрогим совпадением.
   assumptions_en:
-  - 'The reference table is complete: a parameter without a stated reference value is one the reference
-    does not cover.'
+  - The reference table of section 3 of the report is the complete disclosed reference.
+  - A parameter with no row in that table has no reference value.
   assumptions_ru:
-  - 'Эталонная таблица полна: параметр без указанного значения в эталоне эталоном не покрыт.'
+  - Таблица эталона в разделе 3 отчёта — полный раскрытый эталон.
+  - У параметра без строки в этой таблице нет эталонного значения.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -20318,22 +20394,30 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A computed chance baseline (for example answers of non-participants to the same ten
-    parameters) in the repository would refute the "not computed" part.
-  falsifiable_by_ru: Вычисленный шансовый базис (например, ответы не участвовавших людей по тем же десяти
-    параметрам) в репозитории опроверг бы часть «не вычислен».
+  falsifiable_by_en: A scoring sheet dated before the reference was disclosed, or a computed chance baseline
+    (for example answers of non-participants to the same ten parameters) in the repository, would refute
+    the corresponding half of the finding.
+  falsifiable_by_ru: Лист оценки с датой до раскрытия эталона или рассчитанная базовая линия случайности
+    (например, ответы не участвовавших людей по тем же десяти параметрам) в репозитории опровергли бы соответствующую
+    половину вывода.
   alternatives_en:
-  - Generic wording such as "part of a larger system" fits many unusual objects and matches by chance.
+  - Generic wording such as 'part of a larger system' fits many unusual objects, so matches can arise by
+    chance.
+  - The TP/FP/FN/TN grid in the protocol is a plan; the study may have meant to fill it later.
   alternatives_ru:
-  - Общие формулировки вроде «часть большей системы» подходят многим необычным предметам и совпадают случайно.
+  - Общие формулировки вроде «часть чего-то большего» подходят многим необычным объектам, так что совпадения
+    могут быть случайными.
+  - Сетка TP/FP/FN/TN в протоколе — план; исследование могло намереваться заполнить её позже.
   assumptions_en:
-  - The TP/FP template has not been filled elsewhere in the repository.
+  - The guide statement that scoring followed disclosure is accurate.
+  - The TP/FP template has not been filled in any other file of the repository.
   assumptions_ru:
-  - Шаблон TP/FP не заполнен в другом месте репозитория.
+  - Утверждение руководства о том, что оценка шла после раскрытия, точно.
+  - Шаблон TP/FP не заполнен ни в каком другом файле репозитория.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -20835,23 +20919,31 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A later session with individual blinding, a control object and a pre-stated scoring
-    rule that reproduces the match rate would show the session supports more than hypothesis generation.
-  falsifiable_by_ru: Повторный сеанс с индивидуальным ослеплением, контрольным объектом и заранее заданным
-    правилом оценки, воспроизводящий долю совпадений, показал бы, что сеанс поддерживает не только генерацию
-    гипотез.
+  falsifiable_by_en: A later session with individual blinding, a control object and a scoring rule fixed
+    before the session that reproduces the match rate would show the ECP supports more than hypothesis generation;
+    a validation report conclusion that says 'validation' would refute the quoted wording.
+  falsifiable_by_ru: Более поздний сеанс с индивидуальным ослеплением, контрольным объектом и правилом оценки,
+    заданным до сеанса, воспроизводящий долю совпадений, показал бы, что КП даёт больше, чем порождение
+    гипотез; вывод отчёта со словом «валидация» опроверг бы цитируемую формулировку.
   alternatives_en:
-  - The report may understate the value of the session out of caution given the compromised blinding.
+  - The report may understate the session out of caution because of compromised blinding and a very small
+    sample.
+  - '''Hypothesis generation'' is itself unfalsifiable as a use, so the conclusion says little about whether
+    the answers carry information.'
   alternatives_ru:
-  - Отчёт мог преуменьшить ценность сеанса из осторожности из-за нарушенного ослепления.
+  - Отчёт мог преуменьшить сеанс из осторожности из-за нарушенного ослепления и очень малой выборки.
+  - «Порождение гипотез» само по себе не проверяемо, так что вывод мало говорит о том, несут ли ответы информацию.
   assumptions_en:
-  - The validation report conclusion is the study position on ECP, not one author view.
+  - The conclusion of the validation report (status PRELIMINARY) is the study position on ECP, not one author
+    view.
+  - The session is the only evidence behind it.
   assumptions_ru:
-  - Вывод отчёта валидации — позиция исследования по КП, а не мнение одного автора.
+  - Вывод отчёта валидации (статус PRELIMINARY) — позиция исследования по КП, а не мнение одного автора.
+  - Этот сеанс — единственное свидетельство за ним.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21079,22 +21171,30 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: Re-running the pipeline stage on the crop and getting a score far from 0.98 would
-    refute it.
-  falsifiable_by_ru: Повторный запуск этапа на кропе с оценкой, далёкой от 0.98, опроверг бы вывод.
+  falsifiable_by_en: Re-running pipeline stage 5 on the stored crop with the same model (google/siglip2-so400m-patch14-384)
+    and prompt list and getting a score far from 0.98 would refute the number; a pipeline log showing the
+    0.98 was computed on the full photograph would refute the 'cropped' part.
+  falsifiable_by_ru: Повторный запуск этапа 5 конвейера на сохранённом кропе с той же моделью (google/siglip2-so400m-patch14-384)
+    и списком промптов, дающий оценку далеко от 0,98, опроверг бы число; журнал конвейера, показывающий,
+    что 0,98 посчитано на полном фото, опроверг бы часть про кроп.
   alternatives_en:
-  - The score depends on the prompt list and on the crop; a different prompt set changes it (see the 0.48
-    finding).
+  - The score depends on the prompt list and the crop boundary; another prompt set or crop gives another
+    score.
+  - A sigmoid zero-shot score of 0.98 is not a probability of fossil identity.
   alternatives_ru:
-  - Оценка зависит от списка промптов и кропа; другой набор промптов её меняет (см. вывод о 0.48).
+  - Оценка зависит от списка промптов и границы кропа; иной набор или кроп даёт иную оценку.
+  - Сигмоидная zero-shot оценка 0,98 — не вероятность того, что это ископаемое.
   assumptions_en:
-  - The crop is the artifact region found by detection and segmentation.
+  - The 'cropped' statement of the control-test report describes the same run that produced the 0.98 in
+    the JSON file.
+  - The crop is the artifact region found by the pipeline's detection step.
   assumptions_ru:
-  - Кроп — область артефакта, найденная детекцией и сегментацией.
+  - Слова «кроп» в отчёте контрольного теста относятся к тому же запуску, что дал 0,98 в JSON-файле.
+  - Кроп — область объекта, найденная на этапе детекции конвейера.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21132,23 +21232,30 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A re-run on the full photograph giving a score near 0.98 would refute it.
-  falsifiable_by_ru: Повторный запуск на полной фотографии с баллом около 0.98 опроверг бы вывод.
+  falsifiable_by_en: Re-running the same SigLIP2 model and prompt on the full photograph and getting a score
+    near 0.98 would refute the 0.8912; a second photograph of the object in the same conditions scoring
+    near 0.98 would show the drop comes from the crop, not from the object.
+  falsifiable_by_ru: Повторный запуск той же модели SigLIP2 с тем же промптом на полном фото с оценкой около
+    0,98 опроверг бы 0,8912; второе фото объекта в тех же условиях с оценкой около 0,98 показало бы, что
+    падение вызвано кропом, а не объектом.
   alternatives_en:
-  - The full photograph includes background that lowers the score; the crop score may be the fairer measure
-    of the object itself.
+  - The full photograph includes background that lowers the score; the crop score may describe the object
+    better.
+  - '''Therefore a crop score'' is the study reading; both numbers come from one model and one photograph.'
   alternatives_ru:
-  - Полное фото включает фон, снижающий оценку; оценка кропа может точнее характеризовать сам объект.
+  - Полное фото включает фон, снижающий оценку; оценка кропа может точнее описывать объект.
+  - «Поэтому это оценка кропа» — прочтение исследования; оба числа получены одной моделью на одном фото.
   assumptions_en:
-  - The 0.8912 value in the control report was computed on the same photograph and prompts as the 0.98
-    crop score.
+  - The 0.8912 in the control report and the 0.98 crop score use the same prompt ('a coral or sea urchin
+    fossil').
+  - CPU float32 inference matches the earlier run.
   assumptions_ru:
-  - Значение 0,8912 в отчёте контроля получено на той же фотографии и с теми же запросами, что и 0,98
-    для кропа.
+  - 0,8912 в отчёте контроля и 0,98 по кропу получены с одним промптом («a coral or sea urchin fossil»).
+  - Вывод на CPU в float32 совпадает с прежним запуском.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21356,26 +21463,34 @@ findings:
     ci: null
     n: 5
     p: null
-  falsifiable_by_en: A sample of 20-30 comparable fossils photographed in the artifact conditions that
-    puts the artifact far outside the fossil range would refute it.
-  falsifiable_by_ru: Выборка из 20–30 сопоставимых окаменелостей, снятых в условиях съёмки артефакта,
-    при которой артефакт окажется далеко за пределами диапазона окаменелостей, опровергла бы вывод.
+  falsifiable_by_en: A set of 20-30 echinoid fossils photographed in the artifact conditions whose scores
+    put the artifact (0.8912) well above the fossil range would refute 'not distinguishable'; recomputing
+    Z from the listed scores (mean 0.7320, SD 0.1738) and getting a value other than 0.916 would refute
+    the number.
+  falsifiable_by_ru: Набор из 20-30 ископаемых морских ежей, снятых в условиях объекта, у которых оценки
+    ставят объект (0,8912) заметно выше диапазона ископаемых, опроверг бы «неотличим»; пересчёт Z по приведённым
+    оценкам (среднее 0,7320, СО 0,1738) с результатом, отличным от 0,916, опроверг бы число.
   alternatives_en:
-  - With n = 5 the test has little power; "not distinguishable" does not prove that the object is a fossil.
-  - The artifact is far darker than the light fossils, so a lower score could reflect photography and
-    not material.
+  - With n = 5 (or 6) the test has little power; 'not distinguishable' does not show that the object is
+    a fossil.
+  - The artifact is darker than most controls and the controls come from mixed sources and cameras, so the
+    score gap could reflect photography.
+  - One fossil (A1, 0.9870) and the thumbnail A6 (0.9962) score higher than the artifact.
   alternatives_ru:
-  - При n = 5 мощность теста мала; «неотличим» не доказывает, что объект — окаменелость.
-  - Артефакт намного темнее светлых окаменелостей, поэтому более низкий балл может отражать съёмку, а
-    не материал.
+  - При n = 5 (или 6) тест маломощен; «неотличим» не показывает, что объект — ископаемое.
+  - Объект темнее большинства контролей, а контроли взяты из разных источников и камер, так что разрыв оценок
+    мог отражать съёмку.
+  - Одно ископаемое (A1, 0,9870) и миниатюра A6 (0,9962) получили оценку выше, чем объект.
   assumptions_en:
-  - Z-score is meaningful for a score distribution of five values from different cameras.
+  - A Z-score is meaningful for five scores from different cameras and sources.
+  - Population SD, not sample SD, is the right measure here.
   assumptions_ru:
-  - Z-оценка осмысленна для распределения из пяти значений с разных камер.
+  - Z-оценка осмысленна для пяти оценок с разных камер и из разных источников.
+  - Здесь уместно стандартное отклонение генеральной совокупности, а не выборочное.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21729,24 +21844,33 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: Laboratory analysis (SEM-EDS, XRF) showing a composition inconsistent with a fossil,
-    or consistent with one, would settle the question this finding leaves open.
-  falsifiable_by_ru: Лабораторный анализ (SEM-EDS, XRF), показывающий состав, несовместимый с окаменелостью
-    или совместимый с ней, снял бы вопрос, который этот вывод оставляет открытым.
+  falsifiable_by_en: Laboratory analysis (SEM-EDS, XRF, gamma spectroscopy over time) of the object, showing
+    a composition either consistent or inconsistent with a pyritized echinoid fossil, would settle the question
+    this finding leaves open; a control report conclusion that says 'confirms' or 'excludes' would refute
+    the quoted wording.
+  falsifiable_by_ru: Лабораторный анализ объекта (SEM-EDS, XRF, гамма-спектроскопия во времени), показывающий
+    состав, совместимый или несовместимый с пиритизированным ископаемым ежом, закрыл бы вопрос, который
+    этот вывод оставляет открытым; вывод отчёта контроля со словами «подтверждает» или «исключает» опроверг
+    бы цитируемую формулировку.
   alternatives_en:
-  - A larger and more homogeneous control set could place the artifact outside the fossil range and confirm
-    anomalous visual character.
+  - A larger, more uniform control set could place the artifact outside the fossil range and confirm an
+    unusual visual character.
+  - '''Neither confirms nor excludes'' is also true of any weak test; the sentence says little about the
+    object.'
   alternatives_ru:
-  - Больший и однородный контрольный набор мог бы поместить артефакт вне диапазона ископаемых и подтвердить
-    аномальный вид.
+  - Больший и более однородный контрольный набор мог бы вывести объект за диапазон ископаемых и подтвердить
+    необычный вид.
+  - «Ни подтверждает, ни исключает» верно для любого слабого теста; фраза мало говорит об объекте.
   assumptions_en:
   - The five echinoid controls and 13 control images are a fair sample of natural look-alikes.
+  - The conclusion paragraph of the control report (status COMPLETE) is the study position.
   assumptions_ru:
-  - Пять контрольных морских ежей и 13 контрольных изображений — честная выборка природных двойников.
+  - Пять контролей-ежей и 13 контрольных изображений — честная выборка природных двойников.
+  - Заключительный абзац отчёта контроля (статус COMPLETE) — позиция исследования.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -21839,22 +21963,28 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A committed laboratory report on the object would refute it.
-  falsifiable_by_ru: Приложенный лабораторный отчёт по объекту опроверг бы вывод.
+  falsifiable_by_en: A committed laboratory report on UAP-FRAG-001 (SEM-EDS, XRF or gamma spectroscopy)
+    in the repository, or a dated statement that the analysis was done, would refute the finding.
+  falsifiable_by_ru: Зафиксированный в репозитории лабораторный отчёт по UAP-FRAG-001 (SEM-EDS, XRF или
+    гамма-спектроскопия) либо датированное заявление о проведённом анализе опровергли бы вывод.
   alternatives_en:
-  - Laboratory analysis may exist outside the repository, or the object may be unavailable for sampling.
+  - Laboratory analysis may exist outside the repository, or the Program Director may hold results that
+    were not shared.
+  - The object may be unavailable for sampling, so 'not done' would reflect access, not neglect.
   alternatives_ru:
-  - Лабораторный анализ может существовать вне репозитория, либо объект может быть недоступен для отбора
-    проб.
+  - Лабораторный анализ может существовать вне репозитория, а директор программы может держать неопубликованные
+    результаты.
+  - Объект может быть недоступен для отбора проб, так что «не сделан» отражает доступ, а не небрежность.
   assumptions_en:
-  - The object is physically available to a laboratory; the study states analysis as recommended, not
-    as impossible.
+  - The guide statement 'recommended and not done' is current as of the record date.
+  - The control report marks XRF/SEM-EDS and gamma spectroscopy as Critical priority.
   assumptions_ru:
-  - Объект физически доступен лаборатории; исследование называет анализ рекомендуемым, а не невозможным.
+  - Фраза руководства «рекомендован и не сделан» актуальна на дату записи.
+  - Отчёт контроля помечает XRF/SEM-EDS и гамма-спектроскопию как критический приоритет.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22168,7 +22298,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22611,21 +22741,30 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: An OSF registration with a date before the session of 2026-04-04 would refute it
-    for the ECP session.
-  falsifiable_by_ru: Регистрация OSF с датой до сеанса 2026-04-04 опровергла бы вывод для сеанса КП.
+  falsifiable_by_en: An OSF (or other registry) registration for the ECP session or the study with a timestamp
+    before the session of 2026-04-04 would refute the finding; a registration ID added to the repository
+    would refute the 'no ID recorded' part.
+  falsifiable_by_ru: Регистрация в OSF (или ином реестре) сеанса КП или исследования с отметкой времени
+    до сеанса 2026-04-04 опровергла бы вывод; идентификатор регистрации, добавленный в репозиторий, опроверг
+    бы часть «ID не записан».
   alternatives_en:
-  - A preregistration may have been filed elsewhere and not recorded in the study status field.
+  - A preregistration may exist elsewhere and not be recorded in the status field.
+  - A late registration (after the session) would still leave the study not preregistered in the sense of
+    the standard (E3).
   alternatives_ru:
-  - Предрегистрация могла быть подана в другом месте и не отражена в поле статуса исследования.
+  - Предрегистрация может существовать в другом месте и не быть отмечена в поле статуса.
+  - Поздняя регистрация (после сеанса) всё равно оставила бы исследование непредрегистрированным в смысле
+    стандарта (E3).
   assumptions_en:
-  - The OSF status field is current as of the record date.
+  - The OSF status field ('To be determined') is current as of the July 2026 README.
+  - The whole repository was searched for a registration ID by the guide author.
   assumptions_ru:
-  - Поле статуса OSF актуально на дату записи.
+  - Поле статуса OSF («To be determined») актуально на момент README июля 2026 года.
+  - Автор руководства искал идентификатор регистрации по всему репозиторию.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22759,22 +22898,29 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A patent application naming UAP-FRAG-001 or its study as subject, found in a patent
-    register, would refute the statement.
-  falsifiable_by_ru: Патентная заявка, где предметом названы UAP-FRAG-001 или его исследование, найденная
-    в патентном реестре, опровергла бы утверждение.
+  falsifiable_by_en: A patent application naming UAP-FRAG-001 or this study as its subject, found in a patent
+    register (for example Kazpatent) under an ASRP applicant, would refute the statement.
+  falsifiable_by_ru: Патентная заявка, где предметом названы UAP-FRAG-001 или это исследование, найденная
+    в патентном реестре (например, Казпатент) на заявителя ASRP, опровергла бы утверждение.
   alternatives_en:
-  - A filing may exist under a sibling study or a different applicant without being linked in this repository.
+  - A filing may exist under a sibling study or another applicant and not be linked in this repository.
+  - '''No filing yet'' is a status on one date; it can change after the record date.'
   alternatives_ru:
-  - Заявка может существовать у родственного исследования или другого заявителя без связи с этим репозиторием.
+  - Заявка может существовать под родственным исследованием или другим заявителем и не быть связана в этом
+    репозитории.
+  - «Заявки пока нет» — статус на одну дату; он может измениться после даты записи.
   assumptions_en:
-  - The study statement covers all filings by its authors.
+  - The guide statement covers all filings by the authors, not only those in Kazakhstan.
+  - Patents named elsewhere in the repository are third-party or belong to sibling studies, as the guide
+    says.
   assumptions_ru:
-  - Заявление исследования охватывает все заявки его авторов.
+  - Утверждение руководства охватывает все заявки авторов, не только в Казахстане.
+  - Патенты, названные в других местах репозитория, — сторонние или относятся к родственным исследованиям,
+    как сказано в руководстве.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -22995,7 +23141,7 @@ findings:
     POSS-I transient catalogue.
   scope_ru: Суточные бинарные данные, 2718 дней; испытания трёх государств объединены; транзиенты из каталога
     POSS-I.
-  record_status: stated
+  record_status: proven
   evidence_level: E2
   design: observational
   evidence:
@@ -23021,32 +23167,40 @@ findings:
     - 1.9
     n: 2718
     p: 0.008
-  falsifiable_by_en: A re-analysis of the same transient catalogue with a pre-registered test window,
-    or with test dates shuffled at random, that gives no excess of transients near test dates would refute
-    the 45% excess.
-  falsifiable_by_ru: Повторный анализ того же каталога транзиентов с заранее зарегистрированным окном
-    или со случайно перемешанными датами испытаний, не дающий избытка транзиентов около дат испытаний,
-    опроверг бы избыток в 45%.
+  falsifiable_by_en: A re-analysis of the POSS-I transient catalogue with a test window fixed in advance,
+    or with the nuclear test dates shuffled at random, that gives no excess near test dates would refute
+    the 45% excess (relative risk 1.45); an independent recount of the 2x2 table (15.6% of test dates against
+    10.8% of other dates) giving another ratio would refute the number.
+  falsifiable_by_ru: Повторный анализ каталога транзиентов POSS-I с окном, заданным заранее, либо со случайно
+    перемешанными датами испытаний, не дающий избытка у дат испытаний, опроверг бы избыток 45% (относительный
+    риск 1,45); независимый пересчёт таблицы 2x2 (15,6% дат испытаний против 10,8% прочих дат) с другим
+    отношением опроверг бы число.
   alternatives_en:
-  - 'Non-stationary survey effort: the number of plates taken or scanned per night varied, so transient
-    counts could follow observing schedule and not nuclear tests.'
-  - Fallout or radiation effect on plates or emulsions that produces point-like defects near test dates
-    (the paper itself rates this unlikely but does not exclude all local causes).
+  - Survey effort varied by night (plates taken and scanned), so transient counts could follow the observing
+    schedule, not tests.
+  - Fallout or radiation fogging of plates could make point defects near test dates (the paper rates this
+    unlikely but does not exclude it).
+  - Tests from three states are pooled, and the window is chosen by the authors.
   alternatives_ru:
-  - 'Нестационарные усилия обзора: число снятых или оцифрованных пластин менялось по ночам, и число транзиентов
-    могло следовать графику наблюдений, а не испытаниям.'
-  - Влияние радиоактивных осадков на пластины или эмульсию, дающее точечные дефекты около дат испытаний
-    (авторы считают это маловероятным, но не исключают все локальные причины).
+  - Объём съёмки менялся по ночам (снятые и просмотренные пластинки), так что число транзиентов могло следовать
+    графику наблюдений, а не испытаниям.
+  - Радиоактивные осадки или засветка пластинок могли дать точечные дефекты возле дат испытаний (статья
+    считает это маловероятным, но не исключает).
+  - Испытания трёх государств объединены, а окно выбрано авторами.
   assumptions_en:
   - The transient catalogue is complete and unbiased in time.
-  - Nuclear test dates in the database are correct to within one day.
+  - Nuclear test dates are correct to within one day.
+  - The analysed SPSS dataset is available only on request, so the analysis is reproducible from public
+    sources in principle, not from a shared file.
   assumptions_ru:
-  - Каталог транзиентов полон и не смещён по времени.
-  - Даты ядерных испытаний в базе верны с точностью до одного дня.
+  - Каталог транзиентов полон и не искажён по времени.
+  - Даты ядерных испытаний верны с точностью до суток.
+  - Анализируемый набор SPSS доступен только по запросу, так что анализ воспроизводим по открытым источникам
+    в принципе, но не по общему файлу.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23065,7 +23219,7 @@ findings:
   polarity: positive
   scope_en: Spearman rho = 0.14 (very small); transients were seen on only 310 of 2,718 days (11.4%).
   scope_ru: Коэффициент Спирмена 0,14 (очень малый); транзиенты наблюдались лишь в 310 из 2718 дней (11,4%).
-  record_status: stated
+  record_status: proven
   evidence_level: E2
   design: observational
   evidence:
@@ -23098,24 +23252,32 @@ findings:
     ci: null
     n: 2718
     p: 0.015
-  falsifiable_by_en: If the UAP-report series is replaced by a placebo series with the same seasonal and
-    weekly profile and the association stays at the same size, the link to UAP reports is refuted.
-  falsifiable_by_ru: Если ряд сообщений об НЛО заменить контрольным рядом с тем же сезонным и недельным
-    профилем и связь сохранится той же силы, связь именно с сообщениями об НЛО опровергнута.
+  falsifiable_by_en: Replacing the UAP-report series by a placebo series with the same seasonal and weekly
+    profile and finding the same association (Spearman rho about 0.14, +8.5% per report) would refute the
+    link to UAP reports; a re-fit on the 310 days with at least one transient giving no positive slope would
+    refute the number.
+  falsifiable_by_ru: Замена ряда сообщений об НЛО плацебо-рядом с тем же сезонным и недельным профилем с
+    тем же размером связи (rho по Спирмену около 0,14, +8,5% на сообщение) опровергла бы связь с сообщениями
+    об НЛО; повторная подгонка на 310 днях хотя бы с одним транзиентом без положительного наклона опровергла
+    бы число.
   alternatives_en:
-  - Both counts follow the same third variable (clear weather, observing activity, public attention in
-    the 1952 wave).
+  - 'Both counts may follow a third variable: clear weather, observing activity or public attention in the
+    1952 wave.'
+  - The correlation is very small (rho = 0.14) and rests on only 310 of 2,718 days.
   alternatives_ru:
-  - Оба ряда следуют одной третьей переменной (ясная погода, интенсивность наблюдений, общественное внимание
-    в волну 1952 г.).
+  - 'Оба ряда могут следовать третьей переменной: ясной погоде, активности наблюдений или вниманию публики
+    в волне 1952 года.'
+  - Корреляция очень мала (rho = 0,14) и опирается лишь на 310 из 2718 дней.
   assumptions_en:
-  - UAP report counts per date measure real events at similar rates across the period.
+  - UAP report counts per date (UFOCAT) measure events at similar rates across the period.
+  - The restriction to days with at least one transient removes the zero-day bias, as the paper states.
   assumptions_ru:
-  - Число сообщений об НЛО за дату измеряет реальные события с примерно постоянной частотой за весь период.
+  - Число сообщений об НЛО по датам (UFOCAT) отражает события с похожей частотой на всём периоде.
+  - Ограничение днями хотя бы с одним транзиентом убирает смещение нулевых дней, как сказано в статье.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23155,22 +23317,28 @@ findings:
     ci: null
     n: 2718
     p: 0.008
-  falsifiable_by_en: A replication with an independent UAP report catalogue (not UFOCAT) over the same
-    dates that shows no association would refute it.
-  falsifiable_by_ru: Репликация на независимом каталоге сообщений об НЛО (не UFOCAT) за те же даты, не
-    показывающая связи, опровергла бы вывод.
+  falsifiable_by_en: A replication with a UAP-report catalogue independent of UFOCAT over the same 2,718
+    days that shows no association with nuclear test dates would refute the p = .008 association.
+  falsifiable_by_ru: Повтор с каталогом сообщений об НЛО, независимым от UFOCAT, на тех же 2718 днях, не
+    показывающий связи с датами ядерных испытаний, опроверг бы связь с p = 0,008.
   alternatives_en:
   - Press coverage of nuclear tests raised public attention to the sky and so the number of reports.
+  - The effect is described as 'small but significant'; with many tests of one data set a p of .008 may
+    not survive a multiplicity correction.
   alternatives_ru:
-  - Освещение испытаний в прессе повышало внимание к небу и тем самым число сообщений.
+  - Освещение ядерных испытаний в прессе повышало внимание к небу и число сообщений.
+  - Эффект назван «малым, но значимым»; при многих проверках на одном наборе p = 0,008 может не выдержать
+    поправки на множественные сравнения.
   assumptions_en:
-  - UAP report dates are accurate to the day.
+  - UAP report dates in UFOCAT are accurate to the day.
+  - Nuclear tests are pooled into one daily indicator without loss of meaning.
   assumptions_ru:
-  - Даты сообщений об НЛО точны до суток.
+  - Даты сообщений об НЛО в UFOCAT точны до суток.
+  - Объединение испытаний в один суточный индикатор не теряет смысла.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23759,7 +23927,7 @@ findings:
     events.
   scope_ru: Модель на уровне округов, 98 724 сообщения после фильтрации; самоотбор NUFORC, не подтверждённые
     события.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -23806,7 +23974,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23849,24 +24017,30 @@ findings:
     - 0.947
     n: 98724
     p: null
-  falsifiable_by_en: Finer-scale models (city level) that show more light pollution going with more reports
-    would refute the county-level sign.
-  falsifiable_by_ru: Модели более мелкого масштаба (уровень города), показывающие рост сообщений с ростом
-    засветки, опровергли бы знак на уровне округов.
+  falsifiable_by_en: A city-level model, or a refit with population density and distance to urban areas
+    added, in which more light pollution goes with more reports (coefficient above 1) would refute the county-level
+    sign (0.923, 95% range 0.899-0.947).
+  falsifiable_by_ru: Модель на уровне городов либо повторная подгонка с добавлением плотности населения
+    и расстояния до городов, где больше засветки идёт с большим числом сообщений (коэффициент выше 1), опровергла
+    бы знак на уровне округов (0,923; 95% интервал 0,899-0,947).
   alternatives_en:
-  - Light pollution is a proxy for urban areas, where sky view is poor but observer numbers are high;
-    the sign depends on the other covariates.
+  - Light pollution stands in for urban areas, where sky view is poor but observer numbers are high; the
+    sign depends on other covariates.
+  - NUFORC reports are self-selected, so the result describes reporting, not events.
   alternatives_ru:
-  - Засветка - показатель городов, где обзор неба плох, а число наблюдателей велико; знак зависит от других
-    ковариат.
+  - Засветка заменяет городскую территорию, где обзор неба плох, а число наблюдателей велико; знак зависит
+    от других ковариат.
+  - Сообщения NUFORC самоотобраны, так что результат описывает подачу сообщений, а не события.
   assumptions_en:
-  - The exponentiated coefficient is read per one standard deviation.
+  - The exponentiated coefficient is read per one standard deviation of the predictor.
+  - Geocoding of reports to counties (done by the authors, data on request) is accurate.
   assumptions_ru:
-  - Экспонента коэффициента читается на одно стандартное отклонение.
+  - Экспоненцированный коэффициент читается на одно стандартное отклонение предиктора.
+  - Привязка сообщений к округам (сделана авторами, данные по запросу) точна.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23909,22 +24083,30 @@ findings:
     - 1.131
     n: 98724
     p: null
-  falsifiable_by_en: A model that adds population density and shows the air-traffic coefficient falling
-    to 1 would refute an independent air-traffic effect.
-  falsifiable_by_ru: Модель с плотностью населения, в которой коэффициент авиатрафика падает до 1, опровергла
-    бы самостоятельный эффект авиатрафика.
+  falsifiable_by_en: A model that adds population density and shows the air-traffic coefficient (1.099)
+    falling to 1 would refute an independent air-traffic effect; the military coefficient (1.013, interval
+    0.994-1.033, credibility 92%) is already not credible at the 95% level, so a refit with an interval
+    clearly spanning 1 would refute the 'slightly more' reading.
+  falsifiable_by_ru: Модель с добавленной плотностью населения, где коэффициент авиатрафика (1,099) падает
+    до 1, опровергла бы самостоятельный эффект авиатрафика; коэффициент военных территорий (1,013; интервал
+    0,994-1,033; достоверность 92%) уже не достоверен на уровне 95%, так что повторная подгонка с интервалом,
+    явно охватывающим 1, опровергла бы прочтение «чуть больше».
   alternatives_en:
   - Airports sit near cities, so air traffic stands in for population.
+  - Military area is a weak, non-credible effect; reading it as 'more reports' overstates it.
   alternatives_ru:
-  - Аэропорты стоят рядом с городами, поэтому авиатрафик замещает население.
+  - Аэропорты стоят у городов, так что авиатрафик заменяет население.
+  - Военная территория — слабый, недостоверный эффект; читать его как «больше сообщений» значит преувеличивать.
   assumptions_en:
   - Airport and installation boundary data are complete for 2001-2020.
+  - The credibility percentages are posterior probabilities of a positive coefficient.
   assumptions_ru:
-  - Данные об аэропортах и границах объектов полны за 2001-2020.
+  - Данные о границах аэропортов и объектов полны за 2001-2020.
+  - Проценты достоверности — апостериорные вероятности положительного коэффициента.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -23966,22 +24148,28 @@ findings:
     - 1.072
     n: 98724
     p: null
-  falsifiable_by_en: A model with a finer cloud-cover measure (hourly, per sighting) that shows a clear
-    negative effect would refute the null.
-  falsifiable_by_ru: Модель с более точной мерой облачности (почасовой, на каждое сообщение), показывающая
-    явный отрицательный эффект, опровергла бы нуль.
+  falsifiable_by_en: A model with a finer cloud-cover measure (hourly, at the report time) that shows a
+    clear negative effect would refute the null (coefficient 0.998, credibility 48/52).
+  falsifiable_by_ru: Модель с более точной мерой облачности (почасовой, на момент сообщения), показывающая
+    явный отрицательный эффект, опровергла бы нулевой результат (коэффициент 0,998; достоверность 48/52).
   alternatives_en:
-  - Annual mean cloud cover is too coarse to show the effect of cloud on single nights.
+  - Annual mean cloud cover is too coarse to show the effect of cloud on single nights, so 'no relationship'
+    may be an artefact of the scale.
+  - A wide interval (0.929-1.072) is also compatible with a modest effect in either direction.
   alternatives_ru:
-  - Среднегодовая облачность слишком груба, чтобы показать влияние облаков на отдельные ночи.
+  - Среднегодовая облачность слишком груба, чтобы показать влияние облаков на отдельные ночи, так что «нет
+    связи» может быть артефактом масштаба.
+  - Широкий интервал (0,929-1,072) совместим и с умеренным эффектом любого знака.
   assumptions_en:
   - County mean cloud cover represents viewing conditions on report dates.
+  - The cloud-cover layer covers the whole 2001-2020 period.
   assumptions_ru:
-  - Средняя облачность округа отражает условия наблюдения в даты сообщений.
+  - Средняя облачность по округу представляет условия видимости в даты сообщений.
+  - Слой облачности покрывает весь период 2001-2020.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -24801,7 +24989,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -24917,7 +25105,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -27246,7 +27434,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0203
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
