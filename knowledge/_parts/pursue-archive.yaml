@@ -37,10 +37,10 @@
   assumptions_ru:
   - Исследование скачало полный индекс портала 2026-05-08.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -86,10 +86,10 @@
   assumptions_ru:
   - Манифест перечисляет все записи релиза.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -135,10 +135,10 @@
   assumptions_ru:
   - Коды присваиваются исследованием последовательно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -186,10 +186,10 @@
   assumptions_ru:
   - Метки ведомств на портале равны создавшим ведомствам.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -232,10 +232,10 @@
   assumptions_ru:
   - Оба числа относятся к одному корпусу Трека 11.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -243,9 +243,9 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0106
 - id: f-pursue-archive-r02-odni-pairs-32-r01
-  claim_en: 'The official war.gov CSV field PdfPair links ODNI-UAP-D001 (Release 02) to 32 Release 01 records: FBI photos A001-A008, B001-B024 and the USPER statement; the study reads ODNI-UAP-D001 as the
+  claim_en: 'The study reports that the official war.gov CSV field PdfPair links ODNI-UAP-D001 (Release 02) to 32 Release 01 records (the changelog lists FBI photos A001-A008, B001-B024 and the USPER statement; the manifest lists A001-A008 and B001-B024); the study reads ODNI-UAP-D001 as the
     witness narrative for the FBI Western US IR-photo set.'
-  claim_ru: 'Официальное поле PdfPair в CSV war.gov связывает ODNI-UAP-D001 (Релиз 02) с 32 записями Релиза 01: фото FBI A001-A008, B001-B024 и заявление USPER; исследование читает ODNI-UAP-D001 как свидетельское
+  claim_ru: 'Исследование сообщает, что официальное поле PdfPair в CSV war.gov связывает ODNI-UAP-D001 (Релиз 02) с 32 записями Релиза 01 (в changelog перечислены фото FBI A001-A008, B001-B024 и заявление USPER; в манифесте — A001-A008 и B001-B024); исследование читает ODNI-UAP-D001 как свидетельское
     повествование к набору ИК-фото FBI Западные США.'
   type: observation
   polarity: positive
@@ -279,10 +279,10 @@
   assumptions_ru:
   - Исследование верно прочитало столбец PdfPair в CSV.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -326,10 +326,10 @@
   assumptions_ru:
   - Исследование знает прежнюю практику DOE; в прочитанных местах источник для этого не приведён.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -375,10 +375,10 @@
   assumptions_ru:
   - Повторная загрузка шла по пути, независимому от первой.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -425,10 +425,10 @@
   assumptions_ru:
   - Поля подразделения и сенсора в MISREP прочитаны верно сквозь редактуру.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -472,10 +472,10 @@
   assumptions_ru:
   - Строка «Declassified on» называет лицо, принявшее решение.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -519,10 +519,10 @@
   assumptions_ru:
   - Транскрипты D74 и D75 сохранили формулировку подписи.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -566,10 +566,10 @@
   assumptions_ru:
   - Текст маркера пережил редактуру и OCR без изменений.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -615,10 +615,10 @@
   assumptions_ru:
   - Исследование сравнило полный текст каждого MISREP с метаданными видео.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -662,10 +662,10 @@
   assumptions_ru:
   - Обе формы пришли из одного подразделения; личность оператора отредактирована и потому неизвестна.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -711,10 +711,10 @@
   assumptions_ru:
   - Оба вылета выполнены в одном районе одной эскадрильей.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -758,10 +758,10 @@
   assumptions_ru:
   - Транскрипт верно показывает значение списка.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -805,10 +805,10 @@
   assumptions_ru:
   - Ни одна другая запись релиза не прочитана как отнесённая к обычному объекту.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -854,10 +854,10 @@
   assumptions_ru:
   - Слово «FLY» в кавычках — выбор слова оператором, а не измеренный трек.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -901,10 +901,10 @@
   assumptions_ru:
   - Метки мест портала используются как есть.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -950,10 +950,10 @@
   assumptions_ru:
   - Поля MGRS и вылета в MISREP верны; ошибочна именно часть с именем файла.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1005,10 +1005,10 @@
   assumptions_ru:
   - Свидетели были достаточно независимы, чтобы считаться 6-7 наблюдателями; запись не показывает их независимости.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1016,9 +1016,9 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0106
 - id: f-pursue-archive-western-us-2023-aaro-compelling
-  claim_en: The release metadata classifies the Western US 2023 event as "among the most compelling within AARO's current holdings"; the study says this is the only such framing in the release and that
+  claim_en: The release metadata classifies the Western US 2023 event as "among the most compelling within AARO's current holdings"; the study calls it the only "most compelling" classification in the release and that
     it departs from AARO's neutral public posture.
-  claim_ru: Метаданные релиза относят событие Запад США 2023 к «among the most compelling within AARO's current holdings»; исследование говорит, что это единственная такая формулировка в релизе и что она
+  claim_ru: Метаданные релиза относят событие Запад США 2023 к «among the most compelling within AARO's current holdings»; исследование называет её единственной классификацией «most compelling» в релизе и что она
     отходит от нейтральной публичной позиции AARO.
   type: observation
   polarity: positive
@@ -1052,10 +1052,10 @@
   assumptions_ru:
   - Текст метаданных скопирован с портала без изменений.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1105,10 +1105,10 @@
   assumptions_ru:
   - Сравнение с Blackhawk отражает реальное впечатление свидетеля о размере, а не подсказку интервьюера.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1154,10 +1154,10 @@
   assumptions_ru:
   - Копии с портала — полный выпущенный набор.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1201,10 +1201,10 @@
   assumptions_ru:
   - Описания метода нет в полном релизе за пределами записей, прочитанных исследованием.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1250,10 +1250,10 @@
   assumptions_ru:
   - Часть отметки со временем суток внутренне согласована и упорядочена (по утверждению исследования).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1299,10 +1299,10 @@
   assumptions_ru:
   - Часы сенсора сбиты на постоянную величину, равную сдвигу тихоокеанского времени.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1348,10 +1348,10 @@
   assumptions_ru:
   - Резюме агента сохраняет показания свидетеля без пересказа.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1395,10 +1395,10 @@
   assumptions_ru:
   - «Break off» и «pursue» описывают увиденное свидетелем, а не вывод исследования.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1442,10 +1442,10 @@
   assumptions_ru:
   - OCR телетайпа 1947 верно сохранил заглавные буквы и слова.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1490,10 +1490,10 @@
   assumptions_ru:
   - OCR формы перечисляет все категории.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1539,10 +1539,10 @@
   assumptions_ru:
   - Шаблон MISREP 2024 происходит от формы 1949; ни один прочитанный документ этого родства не показывает.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1586,10 +1586,10 @@
   assumptions_ru:
   - Агент сообщает о собственном наблюдении отметок, а не о слухах.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1633,10 +1633,10 @@
   assumptions_ru:
   - Меморандум — предположение автора, а не вывод FBI.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1680,10 +1680,10 @@
   assumptions_ru:
   - Транскрипт исследования точен.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1727,10 +1727,10 @@
   assumptions_ru:
   - Квадратные скобки [unknown] в OCR — скобки самого документа.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1780,10 +1780,10 @@
   assumptions_ru:
   - Утверждение «самый ранний в корпусе ASRP» ограничено этим корпусом.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1827,10 +1827,10 @@
   assumptions_ru:
   - Телеграмма воспроизводит слова капитана без правки посольства.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1876,10 +1876,10 @@
   assumptions_ru:
   - Портал показывал все семь записей Госдепартамента как доступные.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1929,10 +1929,10 @@
   assumptions_ru:
   - Формулировки метаданных портала скопированы исследованием точно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1976,10 +1976,10 @@
   assumptions_ru:
   - Поиск по ключевым словам в трёх фрагментах был полным.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2023,10 +2023,10 @@
   assumptions_ru:
   - Фраза экипажа «obviously a satellite in a very similar orbit» — собственное мнение экипажа.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2070,10 +2070,10 @@
   assumptions_ru:
   - Указанные номера страниц относятся к пагинации оригинального транскрипта.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2117,10 +2117,10 @@
   assumptions_ru:
   - Пометка сделана сотрудником NASA в 1965 и не добавлена позже.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2164,10 +2164,10 @@
   assumptions_ru:
   - Ни одна другая запись релиза не прочитана как одобряющая теорию.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2217,10 +2217,10 @@
   assumptions_ru:
   - Поиск исследования охватил транскрипты всех читаемых записей.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2264,10 +2264,10 @@
   assumptions_ru:
   - Строки «not provided» относятся только к полям форм MISREP.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2311,10 +2311,10 @@
   assumptions_ru:
   - Карточки по документам (не читались в этом проходе) содержат ровно 1522 заявления.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2357,10 +2357,10 @@
   assumptions_ru:
   - Выборка взята случайно, а не отобрана.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2406,10 +2406,10 @@
   assumptions_ru:
   - Дата в записи совпадает с публичным событием.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2453,10 +2453,10 @@
   assumptions_ru:
   - Описания AARO процитированы точно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2500,10 +2500,10 @@
   assumptions_ru:
   - Текст описания AARO прочитан полностью.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2547,10 +2547,10 @@
   assumptions_ru:
   - Хеши манифеста — хеши доставленных файлов.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2588,10 +2588,10 @@
   assumptions_ru:
   - Исследование верно привело оба поля.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2635,10 +2635,10 @@
   assumptions_ru:
   - Два актива DVIDS — независимые записи.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2682,10 +2682,10 @@
   assumptions_ru:
   - У каждого MISREP есть одно подходящее видео.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2729,10 +2729,10 @@
   assumptions_ru:
   - MISREP и PR-записи периода взяты из одной коллекции AARO.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2772,10 +2772,10 @@
   assumptions_ru:
   - Двух записей достаточно, чтобы говорить о закономерности (исследование называет её «emerging»).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2819,10 +2819,10 @@
   assumptions_ru:
   - Транскрипты отражают файлы, а не сбой обработки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2870,10 +2870,10 @@
   assumptions_ru:
   - Транскрипты Whisper верно передают сказанное экипажем.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2918,10 +2918,10 @@
   assumptions_ru:
   - «Замкнута» означает, что четыре миссии присутствуют, а не что вся аудиозапись Mercury присутствует.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2965,10 +2965,10 @@
   assumptions_ru:
   - Резюме исследования верно отражает отредактированный текст.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3012,10 +3012,10 @@
   assumptions_ru:
   - «Неопознанный объект» — слова объекта, а не вывод об НЛО.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3055,10 +3055,10 @@
   assumptions_ru:
   - Резюме — точное прочтение письма.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3098,10 +3098,10 @@
   assumptions_ru:
   - Извещение подлинное и относится к 1986.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3145,10 +3145,10 @@
   assumptions_ru:
   - Резюме в MASTER верно сборнику.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3186,10 +3186,10 @@
   assumptions_ru:
   - Рубрика AARO 2026 имеет три категории; в прочитанных местах источник не указан.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3235,10 +3235,10 @@
   assumptions_ru:
   - Рассказ и записи FBI описывают одно событие (прочтение исследования через PdfPair).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3284,10 +3284,10 @@
   assumptions_ru:
   - Отбор первой транши отражает план; план не задокументирован.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3331,10 +3331,10 @@
   assumptions_ru:
   - Pantex входит в ту же институциональную рамку «коридора Нью-Мексико», хотя находится в Техасе.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3378,10 +3378,10 @@
   assumptions_ru:
   - Перечень объёма полон для всего Трека 11.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

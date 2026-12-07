@@ -1,0 +1,60 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0201
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: README.md
+  sha256: d7bd7977edd41fec21705e92e5ea466ccd8eade332f6d857d66bd214ef5f0993
+- path: analysis/cross_comparison.md
+  sha256: 802265faa43d3336f51a7def9628d8415facea42fc92be6547c8462ed9be24f5
+- path: analysis/ecp_validation_report.md
+  sha256: aa9bdc419d7110eeea136a7543fe3daf2e6924eee85b6a62e945d7e20f5ef35c
+- path: analysis/uap-taxonomy.md
+  sha256: be4d89dac9b4a11803b6ed1d7267fb6d9d1a527668f12d24219824ae697a5b10
+- path: data/processed/control-hq-results.json
+  sha256: 8c5dfd0aebcd035ffcbddb850b7a75981f888fabeee70922e57e4d646f3e013d
+- path: data/processed/control-test-results.json
+  sha256: d852d1edb99c0f44bd35c169582f93cdf14068f28913c548cce0098a70247e3a
+- path: data/processed/detection_bbox.json
+  sha256: 572a2bb7ff19ab91f1688ef8f4c8c1ef6fb39428147bd05e47ab15dc82d3c1a9
+- path: data/processed/material_hypothesis.json
+  sha256: f97566bf3291afee677f1784096bb8162daf5a10bbb700fa3b8b2aa26fe8296e
+- path: data/processed/siglip_scores.json
+  sha256: 73942487271b60525ffaf17aa1d669f08670d7af93d6609f800beb0db6d4eae5
+- path: experiments/protocol_ai.md
+  sha256: 79142a6f7a8c74d43808178cb6cc35ce7270438e974f5866ce3cf5ee71fc91b7
+- path: experiments/protocol_corporate_scan.md
+  sha256: fd1086ac94de957d6d0a9c805754e85cd56f0d0cfe4231621a0fe03d24935e29
+- path: experiments/protocol_ecp.md
+  sha256: 52ca60b402f69cbb76ffcc556755bc61c4bb5df9b6479dfd43c61a9be5b02f3c
+- path: guide/ECOSYSTEM.md
+  sha256: c3c4538dc24c8796f230e2864ef4a6e5fc5ba2b07d4fd4db0d8d839c522539f0
+- path: guide/EVIDENCE.md
+  sha256: e94a131aec657f7b411810884207ea04b3ce65aa858f110a932ade62c9113924
+- path: guide/EXPERIMENT.md
+  sha256: 7df702ba01dbd3d4dc94c5c1ad5e215687a8b0fa87eea978e77e2310a05917cf
+- path: guide/OPEN.md
+  sha256: cf3d52efce84586fe18d12a8a18c7401651b4adff66f5a26b7f8a4e40089e803
+- path: guide/STUDY.md
+  sha256: 28f8dcd580e905c5d1e09d59f5641d42ce205bae887d4cd5bc24b4c7944943c1
+- path: guide/TRACKS.md
+  sha256: e426d2e971142f99af5adcfd1a81833f968011f6271d04d8983245145def562f
+- path: reports/ai_reports/AI-2026-04-07-001-llm-visual.md
+  sha256: 75c395bb96f8911cb480855e02bedb98674ea2d741bba7a46829aa4a5b68b207
+- path: reports/ai_reports/AI-2026-04-07-001.md
+  sha256: 9c84368fb3d060709115758f77dc0cd2bd191d931dc81621185c482fb638e499
+- path: reports/ai_reports/AI-2026-04-09-control-test.md
+  sha256: c754474550401da7fffaf14d132f16ad1db293005bfb0ba759dfc1c5a948fcf5
+- path: reports/percipient_reports/ECP-2026-04-04-001-vladislav.md
+  sha256: 804b099104fbc43f3edde644d0788f54caf8f4769a14aed2d79bea7ae403e557
+- path: reports/percipient_reports/ECP-2026-04-04-002-ekaterina.md
+  sha256: 49eda5014839db7213250959cf2c6ebf107caec5351d21c4b364b78f5b448c93
+- path: reports/percipient_reports/ECP-2026-04-04-003-tatyana.md
+  sha256: 204d4e27f25b6dd93b2c3f0525f9b3d47f0546d02b81a709ee83924815b3f12e
+outputs:
+- path: knowledge/_parts/track1-experiment.yaml
+  sha256: 04d5978c210550ae9b3fb9d61d254899f53f461524593a117f7f152e8564cb30

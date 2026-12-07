@@ -1,10 +1,10 @@
 - id: f-lazar-chernobrov-core-lazar-core-counts-stable
-  claim_en: The Lazar archive reports that three counting figures of the account (9 craft at S-4, 22 personnel, 3 gravity amplifiers) stay the same in all recorded appearances from 1989 to 2026.
-  claim_ru: Архив Лазара сообщает, что три числовые величины рассказа (9 аппаратов на S-4, 22 человека персонала, 3 гравитационных усилителя) не меняются во всех записанных выступлениях с 1989 по 2026 год.
+  claim_en: The Lazar archive reports that three counting figures of the account (9 craft at S-4, 22 personnel, 3 gravity amplifiers) survive intact from 1989 to 2026.
+  claim_ru: Архив Лазара сообщает, что три числовые величины рассказа (9 аппаратов на S-4, 22 человека персонала, 3 гравитационных усилителя) сохраняются без изменений с 1989 по 2026 год.
   type: review-statement
   polarity: positive
-  scope_en: 24 transcribed appearances of one witness, 1989-2026; consistency of his own account, not external confirmation.
-  scope_ru: 24 транскрибированных выступления одного свидетеля, 1989-2026; согласованность его собственного рассказа, а не внешнее подтверждение.
+  scope_en: Study's synthesis of one witness's account over 1989-2026 (24 transcribed appearances); consistency of his own account, not external confirmation, and not a per-appearance check.
+  scope_ru: Сводка исследования по рассказу одного свидетеля за 1989-2026 годы (24 транскрибированных выступления); согласованность его собственного рассказа, а не внешнее подтверждение и не проверка по каждому выступлению.
   record_status: stated
   evidence_level: E1
   design: expert-opinion
@@ -31,10 +31,10 @@
   assumptions_ru:
   - Транскрипты исследования полны и точны для учтённых выступлений.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -72,10 +72,10 @@
   assumptions_ru:
   - «Без структурных изменений» - прочтение составителя каталога.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -119,10 +119,10 @@
   assumptions_ru:
   - Устойчивость рассказа - слабый индикатор его истинности.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -160,10 +160,10 @@
   assumptions_ru:
   - Сопоставление закадрового текста с LT-91 в исследовании верно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -207,10 +207,10 @@
   assumptions_ru:
   - Датированные цитаты в мастер-таблице верно приписаны Лазару (а не Lear или Huff).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -256,10 +256,10 @@
   assumptions_ru:
   - Периоды полураспада NUBASE2020 - текущая лучшая оценка измеренных значений.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -305,10 +305,10 @@
   assumptions_ru:
   - Значения в таблице NUBASE2020 - оценённые рекомендуемые значения.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -346,10 +346,10 @@
   assumptions_ru:
   - Корпус охватывает все выступления Лазара этого периода.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -391,10 +391,10 @@
   assumptions_ru:
   - Датированные цитаты верно атрибутированы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -432,10 +432,10 @@
   assumptions_ru:
   - Атрибуция исследования к LK19 и JRE1315 верна.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -473,10 +473,10 @@
   assumptions_ru:
   - Рассказ Knapp точен, экспертам задали тот же вопрос.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -520,10 +520,10 @@
   assumptions_ru:
   - Собеседник - тот, кем его называет ASRP.media (высокопоставленный представитель ОИЯИ); личность скрыта.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -565,10 +565,10 @@
   assumptions_ru:
   - Прочтение «155» как «115» в исследовании верно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -610,10 +610,10 @@
   assumptions_ru:
   - Текст сноски верно приписан редакции ASRP.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -625,8 +625,8 @@
   claim_ru: Исследование сообщает, что рассекреченное фото Nellis Range, показанное на камеру в BL18, почти точно соответствует описанию Лазара о биометрическом сканере по костям ладони.
   type: observation
   polarity: positive
-  scope_en: One photo, one device type; the photo shows a scanner at a different range, not at S-4.
-  scope_ru: Одно фото, один тип устройства; фото показывает сканер на другом полигоне, а не на S-4.
+  scope_en: One photo from a Nellis/Tonopah stealth-era article, one device type; the match is judged on camera by Lazar himself, and the photo does not show that the device stood at S-4.
+  scope_ru: Одно фото из статьи о стелс-программе Nellis/Tonopah, один тип устройства; совпадение оценивает на камеру сам Лазар, а фото не показывает, что устройство стояло на S-4.
   record_status: stated
   evidence_level: E1
   design: case
@@ -657,10 +657,10 @@
   assumptions_ru:
   - Фото подлинное и опубликовано так, как сказано в исследовании.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -668,8 +668,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0104
 - id: f-lazar-chernobrov-core-lazar-1941-map-road
-  claim_en: The study reports that the oldest US Department of the Interior map of Papoose Lake (1941) shows a road into the mountain where Lazar placed S-4, that maps of 1950 and 1952 removed the road, and that a pre-existing silver mine is the study's own hypothesis for what the road served.
-  claim_ru: Исследование сообщает, что старейшая карта Министерства внутренних дел США района Papoose Lake (1941) показывает дорогу в гору там, где Лазар поместил S-4, что карты 1950 и 1952 гг. дорогу убрали, и что ранее существовавшая серебряная шахта - собственная гипотеза исследования о назначении дороги.
+  claim_en: The study reports that the oldest US Department of the Interior map of Papoose Lake (1941) shows a road into the mountain where Lazar placed S-4, that maps of 1950 and 1952 removed the road, and that a pre-existing silver mine taken over by the CIA is a hypothesis stated in the recorded JRE2479 segment, not a shown fact.
+  claim_ru: Исследование сообщает, что старейшая карта Департамента внутренних дел США озера Papoose Lake (1941) показывает дорогу в гору там, где Лазар поместил S-4, что карты 1950 и 1952 годов дорогу убрали, и что ранее существовавшая серебряная шахта, переделанная ЦРУ, - это гипотеза из записанного фрагмента JRE2479, а не установленный факт.
   type: observation
   polarity: positive
   scope_en: One map series; location of the road relative to S-4 is Lazar's claim.
@@ -704,10 +704,10 @@
   assumptions_ru:
   - Карта подлинная и публично архивирована, как указано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -747,10 +747,10 @@
   assumptions_ru:
   - Снимки подлинные и датированы, как указано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -788,10 +788,10 @@
   assumptions_ru:
   - Даты и границы участка таковы, как описано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -817,6 +817,14 @@
     locator: bob-lazar-archive/analysis/MASTER_technical_claims.md:955
     quote: Tavernetti sent the test results to a third polygrapher who agreed the results appeared truthful.
     relation: supports
+  - source: lazar-master-claims
+    locator: bob-lazar-archive/analysis/MASTER_technical_claims.md:951
+    quote: '"No" to all three "knowingly lie" questions'
+    relation: supports
+  - source: lazar-master-claims
+    locator: bob-lazar-archive/analysis/MASTER_technical_claims.md:953
+    quote: Ran four tests.
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -835,10 +843,10 @@
   assumptions_ru:
   - Результаты полиграфа озвучены на камеру точно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -876,10 +884,10 @@
   assumptions_ru:
   - Собеседник - действительно тот офицер безопасности, названный в 1989 г.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -917,10 +925,10 @@
   assumptions_ru:
   - Документы существуют, как описано; исследование ссылается на них через интервью, а не через копии.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -966,10 +974,10 @@
   assumptions_ru:
   - Прочтение исследования о том, кто произнёс каждую реплику (диктор или Лазар), верно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1007,10 +1015,10 @@
   assumptions_ru:
   - Цитаты 1993 и 1997 гг. верно атрибутированы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1062,10 +1070,10 @@
   assumptions_ru:
   - Исследование приписывает каждую величину нужному говорящему.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1103,10 +1111,10 @@
   assumptions_ru:
   - Транскрипты полны для перечисленных выступлений.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1144,10 +1152,10 @@
   assumptions_ru:
   - Корпус 1989-1991 полон.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1189,10 +1197,10 @@
   assumptions_ru:
   - Список полон для рассказа Лазара.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1230,10 +1238,10 @@
   assumptions_ru:
   - Утверждение отражает знания исследования на дату написания.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1271,10 +1279,10 @@
   assumptions_ru:
   - Документ ЦРУ говорит то, что указано в исследовании; ссылки в этой строке нет.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1312,10 +1320,10 @@
   assumptions_ru:
   - Высказывание точно процитировано из фильма.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1357,10 +1365,10 @@
   assumptions_ru:
   - Рейд состоял так, как описано на камеру.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1402,10 +1410,10 @@
   assumptions_ru:
   - Счёт в README совпадает с файлами.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1443,10 +1451,10 @@
   assumptions_ru:
   - Гипотеза задумана как карта возможностей, а не результат.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1473,6 +1481,10 @@
     locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:572
     quote: Symmetrical crystal oscillators (paired quartz generators)
     relation: supports
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:150
+    quote: 26 Aug 2001, 19:30–20:00 MSK, 30 min, −3 %
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1491,10 +1503,10 @@
   assumptions_ru:
   - Статья сообщает опыт так, как он прошёл; сравнение часов выполнено по протоколу парных кварцевых генераторов.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1540,10 +1552,10 @@
   assumptions_ru:
   - Кварцевые генераторы сравнивались, как описано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1566,6 +1578,10 @@
     quote: обратно пропорционально кубу расстояния
     relation: supports
     quote_lang: ru
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:1446
+    quote: Five primary sources.
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1582,10 +1598,10 @@
   assumptions_ru:
   - Утверждение о измеренных часах, а не о теории.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1627,10 +1643,10 @@
   assumptions_ru:
   - Состав 21 + 10 мышей и число погибших взяты из TM-02 / NET-03-2001.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1668,10 +1684,10 @@
   assumptions_ru:
   - Исследование полностью просмотрело книги.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1697,6 +1713,22 @@
     locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:971
     quote: no quantitative published time-rate measurement from these three events exists
     relation: qualifies
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:952
+    quote: strongest documented causal correlation
+    relation: supports
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:963
+    quote: 20 June 2002, 02:10
+    relation: supports
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:964
+    quote: 114 min
+    relation: supports
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:965
+    quote: Duty magnetometer trigger
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1717,10 +1749,10 @@
   assumptions_ru:
   - Время событий и задержки приведены так, как опубликовано в B-HRON03, раздел 32.4.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1758,10 +1790,10 @@
   assumptions_ru:
   - Время, как опубликовано, точно до минуты.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1799,10 +1831,10 @@
   assumptions_ru:
   - Первичный источник существует, но не оцифрован.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1828,6 +1860,18 @@
     locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:1308
     quote: readers should not interpret "patent application" as "patent"
     relation: supports
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:152
+    quote: filed 2003-04-09
+    relation: supports
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:1308
+    quote: failure to provide supplementary materials
+    relation: supports
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:1319
+    quote: 2001–2003 patent co-author
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1844,10 +1888,10 @@
   assumptions_ru:
   - Данные реестра верно взяты из PAT-RF2003-GP.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1869,6 +1913,14 @@
     locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:1461
     quote: «50 landing sites as Lovondatr design basis» — RETRACTED. Not in any primary source.
     relation: supports
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:165
+    quote: sites around Medveditskaya Zone (not 50)
+    relation: supports
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:166
+    quote: observations in Chernobrov's card-file
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1885,10 +1937,10 @@
   assumptions_ru:
   - Исследование искало число во всех первичных книгах.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1926,10 +1978,10 @@
   assumptions_ru:
   - Пересказ «Правды» - единственный источник в корпусе.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1971,10 +2023,10 @@
   assumptions_ru:
   - Прочтение вёрстки NET-09-2003 верно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1996,6 +2048,10 @@
     locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:1330
     quote: without a manned time-flight being publicly announced
     relation: supports
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:1326
+    quote: Manned MV flight 1999–2017 window; ≤ 2030 hard.
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -2012,10 +2068,10 @@
   assumptions_ru:
   - Дата смерти Черноброва и текст прогноза верны.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2023,8 +2079,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0104
 - id: f-lazar-chernobrov-core-chernobrov-core-claims-same-author
-  claim_en: The study treats nine Chernobrov claims (for example Lovondatr-1 completed on 7 April 1988, 4 installations by 1993, field fall-off 1/r^3, Konov 3 %) as STRONG because they are attested across at least three 'independent primary sources', but the sources are books, articles and an interview by the same author and his collaborators.
-  claim_ru: Исследование считает девять заявлений Черноброва (например, «Ловондатр-1» завершён 7 апреля 1988 г., 4 установки к 1993 г., спад поля 1/r^3, Конов 3 %) СИЛЬНЫМИ, потому что они подтверждены не менее чем тремя «независимыми первичными источниками», но источники - книги, статьи и интервью одного автора и его соавторов.
+  claim_en: The study treats nine Chernobrov claims (for example Lovondatr-1 completed on 7 April 1988, 4 installations by 1993, field fall-off 1/r^3, Konov 3 %) as STRONG because they are attested across at least three 'independent primary sources'; it notes that the author repeatedly self-cites the date, and the listed sources (his books, his TM-02 article, NET texts, the patent) are largely his own or co-authored texts, so the count is by document, not by independent author.
+  claim_ru: Исследование относит девять утверждений Черноброва (например, завершение Ловондатр-1 7 апреля 1988 г., 4 установки к 1993 г., спад поля 1/r^3, Конов 3 %) к СИЛЬНЫМ, потому что они засвидетельствованы не менее чем в трёх «независимых первичных источниках»; исследование отмечает, что автор многократно сам себя цитирует по дате, а перечисленные источники (его книги, статья TM-02, тексты NET, патент) в основном его собственные или написанные в соавторстве, так что счёт идёт по документам, а не по независимым авторам.
   type: review-statement
   polarity: positive
   scope_en: Nine claims; independence is counted by document, not by author.
@@ -2057,10 +2113,10 @@
   assumptions_ru:
   - Все перечисленные коды источников написаны Чернобровым или в соавторстве.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2102,10 +2158,10 @@
   assumptions_ru:
   - Диапазон - утверждение обо всей установке.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2147,10 +2203,10 @@
   assumptions_ru:
   - TM-02 и NET-03-2001 описывают одну группу.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2192,10 +2248,10 @@
   assumptions_ru:
   - Прочтение охвата в исследовании верно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2207,8 +2263,8 @@
   claim_ru: Исследование находит, что в последней публичной лекции Черноброва (ZIG-17, 25 марта 2017 г.) нет утверждения, что «трёхзвёздник» - машина времени; отождествление идёт из главы о корреляции в его книге 2003 г. (B-HRON03, раздел 32.4) и является перекрёстной ссылкой аналитика.
   type: null-result
   polarity: negative
-  scope_en: One lecture transcript (two Whisper passes), grep over both.
-  scope_ru: Один транскрипт лекции (два прогона Whisper), поиск по обоим.
+  scope_en: One final lecture (ZIG-17); the study's own reading of it, plus the B-HRON03 chapter.
+  scope_ru: Одна последняя лекция (ZIG-17); собственное прочтение исследования, плюс глава B-HRON03.
   record_status: stated
   evidence_level: E1
   design: observational
@@ -2216,6 +2272,10 @@
   - source: chernobrov-master-claims
     locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:1414
     quote: a single-chapter device↔UFO causal hypothesis that Chernobrov documented but did not amplify on the lecture circuit
+    relation: supports
+  - source: chernobrov-master-claims
+    locator: chernobrov-archive/analysis/MASTER_chernobrov_claims.md:1414
+    quote: The ZIG-17 closing position on the 3-star UFO specimen is phenomenological-morphological, not theoretical-causal
     relation: supports
   independence:
     independent_sources: 0
@@ -2233,10 +2293,10 @@
   assumptions_ru:
   - Поиск охватывает все нужные термины и написания.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2278,10 +2338,10 @@
   assumptions_ru:
   - Архив содержит все значимые тексты Черноброва.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2319,10 +2379,10 @@
   assumptions_ru:
   - Корпус репрезентативен для опубликованного Чернобровым.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2366,10 +2426,10 @@
   assumptions_ru:
   - Термины поиска охватывают русское и английское написания.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2409,10 +2469,10 @@
   assumptions_ru:
   - Структурное сопоставление не навязано аналитиком.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2456,10 +2516,10 @@
   assumptions_ru:
   - Цифры верно взяты из источников, названных в исследовании.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2497,10 +2557,10 @@
   assumptions_ru:
   - Транскрипт точен.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2542,10 +2602,10 @@
   assumptions_ru:
   - Критерии подлинности Черноброва применяются единообразно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-uap-reverse-engineering-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

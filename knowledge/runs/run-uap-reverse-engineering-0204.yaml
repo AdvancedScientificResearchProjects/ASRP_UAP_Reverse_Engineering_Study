@@ -1,0 +1,28 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0204
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: bob-lazar-archive/analysis/MASTER_technical_claims.md
+  sha256: f72969f65d41bfb5f8cfb4bd605599f2b43d0db1be4db3bd4c4a5363b0cd11ec
+- path: bob-lazar-archive/README.md
+  sha256: 6526de9ba43230d32343f89e448059f2d6964f85e0876a09d440645e99eab850
+- path: bob-lazar-archive/catalog/asrp_media_115_interview.md
+  sha256: e0ce58ee6dcc666e242213e3d58573831f43d71b084ebea50bab1befae233815
+- path: chernobrov-archive/analysis/MASTER_chernobrov_claims.md
+  sha256: effe33b885aa82ff73957859e1bbfe69ca22275c68d973050d52b33ecc1dd903
+- path: chernobrov-archive/analysis/cases/06_chernobrov_case_catalog.md
+  sha256: ec344b4732544486362ec0afbed08a853bf093f191b42c82dac532063c9d9a4f
+- path: chernobrov-archive/analysis/cases/16_pictograms_case_catalog.md
+  sha256: c648bc485e8ee0466cb0c895fa6de5ea5e19b02e0bd4437753e7dc34842df161
+- path: knowledge/files/nubase-2020/paper.txt
+  sha256: 2dec56eb96c6358b100ad5bd26ae626836a781d9f5b361683034abfc25bd126a
+- path: knowledge/sources.yaml
+  sha256: e922dc6e012450af03f42335ef4908c738ebaabeb1d2a0f911804abb40b62648
+outputs:
+- path: knowledge/_parts/lazar-chernobrov-core.yaml
+  sha256: 7ec061391bed16eded5f74756dab4f17ce16c9b5f8ded72e7c34af9b156aa798

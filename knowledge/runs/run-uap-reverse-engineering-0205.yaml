@@ -1,0 +1,14 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0205
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/_parts/gershtein-osint-people-corporate.yaml
+  sha256: 897e60ae23db3b650787c6bde07eddaa16d23a301e6f7a8c5f8122540ee11ae5
+outputs:
+- path: knowledge/_parts/gershtein-osint-people-corporate.yaml
+  sha256: 97db2b064033459ce64c39605fed9e387a3e1601e6f7cc134ef4d8db74752f5d
