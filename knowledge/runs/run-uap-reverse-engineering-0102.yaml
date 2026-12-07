@@ -1,0 +1,126 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0102
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: dubna-element-115-analysis/README.md
+  sha256: b70530194f8147ed0ef59353f6103638dcea84be586ab4aac3d3576dc4e50a4d
+- path: dubna-element-115-analysis/catalog/interview.md
+  sha256: 5d1352ec86c65d33d6c2c7bac6e1d98776e8b6e69d6e857425ea49524ee299fc
+- path: dubna-element-115-analysis/catalog/sources.md
+  sha256: 779cce3e363a156d41f31b23b56cea78be6972d0106acb0e073e4722490e2946
+- path: dubna-element-115-analysis/analysis/MASTER_claims.md
+  sha256: d3556ee11388fa1cea8872f16cee0719e442482982f5a79157e8c40ae5f56b07
+- path: dubna-element-115-analysis/analysis/jinr-facts-and-history.md
+  sha256: 39057b6a875df0199379fbe509ca7e520d676abaa47543ed5a6276ee39027b16
+- path: dubna-element-115-analysis/analysis/lazar-dubna-connection.md
+  sha256: 0a11a3c65c93f7fc32b2dbcc657b2141a92e105531db999334342940407b7bc4
+- path: dubna-element-115-analysis/analysis/bn800-mox-analogy.md
+  sha256: e27d5278f596e27d5446c985a48cb6bd625f0b0af6ba2a6fb9036ec1407fc361
+- path: dubna-element-115-analysis/analysis/kazakhstan-uap-geological.md
+  sha256: aa9faf320f68b3c4b28e4b361cd6ccd02634a4d2d50a6dc62d7aad4c9f300fef
+- path: dubna-element-115-analysis/analysis/soviet-uap-research.md
+  sha256: 2fd21b25cb4314e6977a18396f1caaac63ebdf8e3d87fbc8dffa349c1c62115a
+- path: dubna-element-115-analysis/analysis/superheavy-factory-2020.md
+  sha256: f30b13ed9f1c2d786efb6148caf95a7354652ffea1bd9c12cf184f32c28c2cc1
+- path: dubna-element-115-analysis/transcripts/asrp_media_interview_EN.md
+  sha256: 571fab67ac5405593ab2775ee98d9e6f098d24ad08658413533963fce49c57d9
+- path: references/README.md
+  sha256: a0b07f45cbab8e6554c3401176ff6a84e14197eef8926b6afd5c1398a4ed36f1
+- path: references/sources.json
+  sha256: a28b44fbd7bf80e1a240548a985f838bacdb447569148f96be17786eec835734
+- path: references/notes/aaro2024.md
+  sha256: 28472d08ec0e98d7a60217264c52d299b3d9d3d1bcb75d25ffaf1483a9ae0897
+- path: references/notes/barber2011.md
+  sha256: 5f2747b548ffee035296f1281fa8dd76ac76e9c4d657db72abfc487e2105675e
+- path: references/notes/bruehl2025.md
+  sha256: 332ac6066722e313da24e6d6aab94e97bbe3903dd8a84f32b92f00f4f0257fae
+- path: references/notes/coplen2002.md
+  sha256: b4b0c13b629e3b218ebe4b60d80bad9bb318ffd3c78f827b4bb8897039727087
+- path: references/notes/domine2025.md
+  sha256: e81c312c5897ea2b7101923f67ad04b4339eacce302b7886a41149cf5f67787b
+- path: references/notes/gates2015.md
+  sha256: 1e83904d8acd9b6da2c153fa8de22311acb8502e8a39208174630ec7c16e0c7d
+- path: references/notes/gates2018.md
+  sha256: d9ea3ec8171f753c0a8fe7d6c552f413781b124c3d1dc974c9ac70723cd19a99
+- path: references/notes/giuliani2019.md
+  sha256: 4a62ad7833f5bf584bbb6ecdb98c985a3eb29702d937852cd049e4064b89f0c0
+- path: references/notes/grosvenor2025.md
+  sha256: eec9e4ce51ff98f9d3430b2f3b62ed099362ae53aa28ec88cd02ca6b676b5185
+- path: references/notes/iaea2015.md
+  sha256: bc7fa0c51059852958f5a0d28aa732568debab20b12c86f3bef098fff98e74f7
+- path: references/notes/iupac2015.md
+  sha256: fc24118802751899c63e4960650f43adf655e17bd462cd85111d417758f7f711
+- path: references/notes/jcgm2008.md
+  sha256: 6d61199a5981f6e756ef7a5614299bbb376d4631f99ea7ee9a3683134907027a
+- path: references/notes/karol2016.md
+  sha256: afdd22f55b174b1cabfa352ce94d9e728e6f34ddec94a537e18d9f04e74a1684
+- path: references/notes/karpov2012.md
+  sha256: 349549f22c6b0b0a92f6bbc7d9ac0e708b7f9e7eaef64674729c93602d54b850
+- path: references/notes/knuth2019.md
+  sha256: f76f31dcf837205eab73af16db439698f6c58551770ffd72415596881016ae8d
+- path: references/notes/knuth2025.md
+  sha256: 555ffac6c4fed80eb344faf166105ba412ac60cd079fb6fd9b5346c90e007daa
+- path: references/notes/lomas2025.md
+  sha256: f1f3399c366e16d21146aeb5c568917c29bd3245efd7f6315e8a312983e9b1f3
+- path: references/notes/medina2023.md
+  sha256: 1319ec5cf8b17cc66b522c4a49e226aabe3d6ba75cfe6904e3d2a2434f8d2951
+- path: references/notes/nasa2023.md
+  sha256: 7639df74de4c2549241852b85abddb34cc190a1f23bbe8b32a8965ea5a07a935
+- path: references/notes/nolan2022.md
+  sha256: 90e4ff71c8c1300f7c92d689699704f9b782d07ed3366d8c240284444f9d1a1f
+- path: references/notes/nubase2020.md
+  sha256: dba6908385a2d58b3b0075f4ca0f8f5db4485bad403127c12fd4e09e908c76e1
+- path: references/notes/odni2021.md
+  sha256: f646dbc79b99962adaa0a7887b94462fda085d5608b84a0d7e026c343137f8b6
+- path: references/notes/odni2022.md
+  sha256: 5273bdaf99745d4fd6221f59b076c9ad53025ff1d916925844a5fe26735c1f1b
+- path: references/notes/oganessian2004.md
+  sha256: 6c4d8625e43ca234570ac90c2c4569d5c9905369f235bf7b084b316d015d4aec
+- path: references/notes/oganessian2005.md
+  sha256: bacc7e9680accf7a104a3f3849d17a9d77c4a745209ed3bfb4752ed30928bb47
+- path: references/notes/oganessian2010.md
+  sha256: 7dd267e12baa88db8ab4f8c2f4ffd20f6ff1b459dec06a1141300df17e99bb52
+- path: references/notes/oganessian2013.md
+  sha256: 9f2330be606a3cc6b134331b8b4c377c6233073f625fb8132634179eb9dc56cc
+- path: references/notes/oganessian2022a.md
+  sha256: fbc0d6cbfd571dc230f7e3c44901a28798f76cfff163d0b585355bc0f3e1ba10
+- path: references/notes/oganessian2022b.md
+  sha256: 8c0ff314da9785a3382554e3662cabb8fa9be975f8816d23a108cff0463f00b1
+- path: references/notes/ohrstrom2016.md
+  sha256: 8a1242aadbc067ed4afe01d5efdad59356f910782fcec1ed39ea4834d8c60172
+- path: references/notes/powell2022.md
+  sha256: de35ec19dea062950f5903678e32df99564bfb794e4ad08650a3004ee7a4baa2
+- path: references/notes/rudolph2013.md
+  sha256: cf857ab7013adeb3d7c16a550495bb43b918ed20138a737090e6a103f3e3528f
+- path: references/notes/szydagis2025.md
+  sha256: 6d7e9da79d2370661b8935f7348a77a8c9c488a58c6cfc294634e5257a945214
+- path: references/notes/unodc2009.md
+  sha256: 2b1170bd3f5d52565ab329641849dcf586e3c553674de0dfba93361f41f1c2bf
+- path: references/notes/vallee2025.md
+  sha256: 20727537e54bf4c4f10ce5710137128e041a9a7a5270ea827528c03fa7d061e8
+- path: references/notes/watters2023.md
+  sha256: 8713d65532f68fd14bdf1d7845a2fc7c75979cf89f3630c7fb129bc4a6ce64e3
+- path: knowledge/files/nubase-2020/paper.txt
+  sha256: 2dec56eb96c6358b100ad5bd26ae626836a781d9f5b361683034abfc25bd126a
+- path: knowledge/files/ohrstrom-2016/paper.txt
+  sha256: 3c43fe7ec5fabee3d7928e04bb4a617ce4e7b470e24a20875ada1ad38f8ea1c4
+- path: graph/REFERENCES-LAYER.md
+  sha256: a83d655878ec5a4e32d0586f539fcaade47b214386b87117683b3c2c9b77d43a
+- path: knowledge/sources.yaml
+  sha256: e922dc6e012450af03f42335ef4908c738ebaabeb1d2a0f911804abb40b62648
+outputs:
+- path: knowledge/_parts/dubna-element115-refs.yaml
+  sha256: 83b9fa9227fc12e05289316f2f9a268b37a6f3a8a87467ee13bd8e2f34b5ec04
+counts:
+  sources: 0
+  findings: 156
+notes: 'Part dubna-element115-refs: Track 4 (JINR interview, element 115 / Mc, Lazar-Dubna link) and the verified literature base (reading notes, study verdicts). Quotes were located by script (exact substring
+  of one line, whitespace-normalised fallback) and re-checked (quote inside lines line-1..line+3); the corner checker passes K1-K11 on a temporary corner with these findings. Findings quoting the study
+  notes use the paper id as source for what the paper reports and references-notes-readme for what the study judges. Agent cross-checks (membership count 18 vs 20, 22 orders of magnitude arithmetic, 286Nh/289Fl/290Nh/290Fl
+  half-lives, cold vs hot fusion, first-dozens-of-atoms claim, LLNL target supply, dubnium chemistry and IUPAC priority, verdict totals 36 vs 38) are record_status open, evidence E0. Stored NUBASE2020 and
+  Ohrstrom 2016 texts give second evidence.'

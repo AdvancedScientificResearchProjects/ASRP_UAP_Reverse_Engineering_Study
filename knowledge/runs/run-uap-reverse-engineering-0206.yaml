@@ -1,0 +1,18 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0206
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: war-gov-pursue-archive/analysis/MASTER_pursue_claims.md
+  sha256: 81bf7bc860b94f6e01e5f64cc5a93f1ca0b00245d081c8cd4ab14f0ba068db73
+- path: war-gov-pursue-archive/CHANGELOG.md
+  sha256: 696b809157afa57ce33ebee1c9343191f92599b2ebab436667feeb72360e75d2
+- path: war-gov-pursue-archive/README.md
+  sha256: e2604fe37a7dbf8ee7dd9182956f02084401efa5b030fc98be258f11f4993780
+outputs:
+- path: knowledge/_parts/pursue-archive.yaml
+  sha256: 8b29da6d440923a193c0b25c1d3bb65dc9055df4d0c5a5095bcc34e6fe4c06e7
