@@ -1,0 +1,519 @@
+standard: asrp-knowledge/1.0
+corner: uap-reverse-engineering
+thesis:
+  id: t-main
+  claim_en: 'The study is an exploratory multi-track hub (11 tracks) asking whether the object UAP-FRAG-001
+    can be studied by combining percipient reports (one ECP session, 3 percipients, 7 of 10 reference
+    parameters match, blinding compromised for 2 of 3), machine vision (the headline SigLIP2 score of
+    0.98 is a crop score; the full photo scores 0.89, inside the range of real echinoid fossils) and archives;
+    by its own account the results are descriptive, not validation: no preregistration, no patent, no
+    lab analysis, and the archive tracks record claims without validating them.'
+  claim_ru: 'Исследование — разведочный многотрековый хаб (11 треков), который спрашивает, можно ли изучать
+    объект UAP-FRAG-001, сочетая отчёты перципиентов (один сеанс КП, 3 перципиента, совпадает 7 из 10
+    эталонных параметров, ослепление нарушено у 2 из 3), машинное зрение (заголовочная оценка SigLIP2
+    0,98 — оценка кропа; полное фото даёт 0,89, в диапазоне настоящих ископаемых морских ежей) и архивы;
+    по его собственной оценке результаты описательные, а не валидирующие: нет предрегистрации, патента,
+    лабораторного анализа, а архивные треки фиксируют утверждения, но не валидируют их.'
+  source_locator: README.md:39
+premises:
+- id: p-ecp-matches-descriptive
+  claim_en: 'The single ECP session shows 7 of 10 reference parameters matching exactly, but this count
+    is descriptive only: the reference was scored after disclosure, three exact matches have no matching
+    reference value, and blinding was compromised for two of three percipients.'
+  claim_ru: 'Единственный сеанс КП показывает точное совпадение 7 из 10 эталонных параметров, но этот
+    счёт только описательный: эталон оценивался после раскрытия, у трёх «точных» совпадений нет соответствующего
+    значения в эталоне, а ослепление нарушено у двух из трёх перципиентов.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-track1-experiment-ecp-counts-descriptive
+    relation: supports
+  - finding: f-track1-experiment-ecp-no-independent-convergence
+    relation: qualifies
+  - finding: f-track1-experiment-ecp-blinding-compromised
+    relation: undermines
+  - finding: f-track1-experiment-ecp-exact-without-reference-value
+    relation: undermines
+  - finding: f-track1-experiment-ecp-scoring-post-hoc-no-baseline
+    relation: undermines
+  falsifiable_by_en: A repeat session with individually blinded percipients and a control object that
+    reproduced the match rate would support independent convergence; a chance baseline showing that 7
+    of 10 matches is expected for generic answers would refute the claim that the match carries information.
+  falsifiable_by_ru: Повторный сеанс с индивидуально ослеплёнными перципиентами и контрольным объектом,
+    воспроизводящий долю совпадений, поддержал бы независимую сходимость; базовая линия случайности, показывающая,
+    что 7 из 10 ожидаемы для любых общих ответов, опровергла бы информативность совпадения.
+  assumptions_en:
+  - The ten reference parameters are statements of the Program Director and are taken as the reference
+    without independent check.
+  - Scoring by the study team after disclosure reflects the answer text fairly.
+  assumptions_ru:
+  - Десять эталонных параметров — утверждения директора программы и приняты как эталон без независимой
+    проверки.
+  - Оценка командой исследования после раскрытия честно отражает текст ответов.
+- id: p-vision-no-discrimination
+  claim_en: 'The machine-vision result does not separate the object from ordinary echinoid fossils: the
+    headline SigLIP2 score of 0.98 is a crop score, the full photograph scores 0.89, inside the range
+    of real fossils, and the control test neither confirms nor excludes anomalous origin.'
+  claim_ru: 'Результат машинного зрения не отличает объект от обычных ископаемых морских ежей: заголовочная
+    оценка SigLIP2 0,98 относится к кропу, полное фото даёт 0,89, что лежит в диапазоне настоящих ископаемых,
+    а контрольный тест не подтверждает и не исключает аномальное происхождение.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-track1-experiment-ai-siglip-full-photo-0-89
+    relation: supports
+  - finding: f-track1-experiment-ai-control-within-fossil-range
+    relation: supports
+  - finding: f-track1-experiment-ai-control-neither-confirms-nor-excludes
+    relation: supports
+  - finding: f-track1-experiment-ai-siglip-crop-0-98
+    relation: undermines
+  falsifiable_by_en: A control set of verified non-fossil dark objects scoring well below the artifact
+    on the full photograph, or a lab analysis showing a non-fossil composition, would refute the claim
+    that vision cannot separate the object from fossils.
+  falsifiable_by_ru: Контрольный набор проверенных не-ископаемых тёмных объектов с оценкой заметно ниже
+    артефакта на полном фото или лабораторный анализ с не-ископаемым составом опровергли бы утверждение,
+    что зрение не отличает объект от ископаемых.
+  assumptions_en:
+  - SigLIP2 zero-shot scores on a photograph reflect visual morphology, not material composition.
+  - The five echinoid fossil controls are representative of natural look-alikes.
+  assumptions_ru:
+  - Оценки SigLIP2 по фотографии отражают визуальную морфологию, а не состав материала.
+  - Пять контрольных ископаемых ежей представительны для природных двойников.
+- id: p-no-validation
+  claim_en: 'The study results are descriptive, not validation: no preregistration, no patent filing,
+    no laboratory analysis, and the study itself limits ECP to hypothesis generation.'
+  claim_ru: 'Результаты исследования описательные, не валидирующие: нет предрегистрации, нет патентной
+    заявки, нет лабораторного анализа, а само исследование ограничивает КП генерацией гипотез.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-track1-experiment-prereg-none
+    relation: supports
+  - finding: f-track1-experiment-no-patent-for-study
+    relation: supports
+  - finding: f-track1-experiment-ai-lab-analysis-not-done
+    relation: supports
+  - finding: f-track1-experiment-ecp-hypothesis-generation-only
+    relation: supports
+  falsifiable_by_en: A dated preregistration record, a filed patent application or a completed SEM-EDS/XRF
+    analysis of the object committed to the repository would refute the corresponding part of this claim.
+  falsifiable_by_ru: Датированная запись предрегистрации, поданная патентная заявка или завершённый анализ
+    SEM-EDS/XRF объекта, внесённые в репозиторий, опровергли бы соответствующую часть утверждения.
+  assumptions_en:
+  - The repository holds all preregistration, patent and laboratory records of Track 1.
+  - The study text states its own status accurately.
+  assumptions_ru:
+  - Репозиторий содержит все записи предрегистрации, патентов и лабораторных работ Трека 1.
+  - Текст исследования точно описывает собственный статус.
+- id: p-archives-record-not-validate
+  claim_en: 'The archive tracks (Lazar, Chernobrov, Dubna/Element 115, Gershtein, PURSUE, people, corporate)
+    record claims without validating them: central testimony is unfalsifiable with public evidence, independent
+    replication of its mechanisms is absent, and the released documents give no sensor data or hardware.'
+  claim_ru: 'Архивные треки (Лазар, Чернобров, Дубна/элемент 115, Герштейн, PURSUE, люди, корпорации)
+    фиксируют утверждения, но не валидируют их: ключевые свидетельства неопровержимы публичными данными,
+    независимого воспроизведения механизмов нет, а выпущенные документы не дают данных датчиков или материальных
+    образцов.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-lazar-chernobrov-core-lazar-honest-assessment-consistency
+    relation: supports
+  - finding: f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence
+    relation: supports
+  - finding: f-lazar-chernobrov-core-lazar-no-public-replication-of-mechanisms
+    relation: supports
+  - finding: f-pursue-archive-r01-no-sensor-data-no-hardware
+    relation: supports
+  - finding: f-dubna-element115-refs-no-antigravity-observed
+    relation: supports
+  falsifiable_by_en: A primary-source verification (independent replication, released sensor data or a
+    physical sample analysed in an independent laboratory) of a core archive claim would show that the
+    archives can validate, not only record, claims.
+  falsifiable_by_ru: Проверка по первичному источнику (независимое воспроизведение, опубликованные данные
+    датчиков или физический образец, проанализированный в независимой лаборатории) ключевого архивного
+    утверждения показала бы, что архивы способны валидировать, а не только фиксировать утверждения.
+  assumptions_en:
+  - The study verdict labels (corroborated, partial, drifted, retracted) grade source consistency and
+    not physical truth.
+  - The archives were assembled from public material only.
+  assumptions_ru:
+  - Метки вердиктов исследования (подтверждено, частично, дрейф, отозвано) оценивают согласованность источников,
+    а не физическую истину.
+  - Архивы собраны только из публичных материалов.
+- id: p-archive-facts-verifiable
+  claim_en: 'Part of what the archives record is verifiable against primary public sources: the Dubna
+    synthesis of element 115 was replicated by independent laboratories and named by IUPAC, and the PURSUE
+    releases are counted and itemised.'
+  claim_ru: 'Часть записанного в архивах проверяема по первичным публичным источникам: синтез элемента
+    115 в Дубне воспроизведён независимыми лабораториями и получил имя от IUPAC, а релизы PURSUE пересчитаны
+    и перечислены.'
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-dubna-element115-refs-oganessian-2004-chains
+    relation: supports
+  - finding: f-dubna-element115-refs-rudolph-2013-replication
+    relation: supports
+  - finding: f-dubna-element115-refs-gates-2015-chains
+    relation: supports
+  - finding: f-dubna-element115-refs-gates-2018-mass
+    relation: supports
+  - finding: f-dubna-element115-refs-ohrstrom-2016-name
+    relation: supports
+  - finding: f-dubna-element115-refs-nubase-2020-288mc
+    relation: supports
+  - finding: f-pursue-archive-r01-composition
+    relation: supports
+  - finding: f-pursue-archive-r02-composition
+    relation: supports
+  - finding: f-pursue-archive-r01-r02-zero-overlap
+    relation: supports
+  - finding: f-lazar-chernobrov-core-lazar-cia-2013-area51-ack
+    relation: supports
+  - finding: f-dubna-element115-refs-oganessian-2004-verdict
+    relation: qualifies
+  - finding: f-dubna-element115-refs-rudolph-2013-verdict
+    relation: qualifies
+  - finding: f-dubna-element115-refs-karol-2016-verdict
+    relation: qualifies
+  - finding: f-dubna-element115-refs-iupac-2015-verdict
+    relation: qualifies
+  - finding: f-dubna-element115-refs-giuliani-2019-verdict
+    relation: qualifies
+  - finding: f-lazar-chernobrov-core-lazar-220ms-upper-bound-understated
+    relation: undermines
+  - finding: f-dubna-element115-refs-barber-2011-study-claim
+    relation: undermines
+- id: p-literature-mixed
+  claim_en: 'The scientific literature on UAP is mixed and mostly non-confirming for the study object:
+    a statistical association of POSS-I transients with nuclear tests has no causal claim and a contested
+    significance, Ubatuba isotope analyses are terrestrial, and official reports find no verifiable evidence
+    of recovered technology.'
+  claim_ru: 'Научная литература по НЛО неоднородна и в основном не подтверждает идею для объекта исследования:
+    статистическая связь транзиентов POSS-I с ядерными испытаниями не имеет причинного утверждения и спорной
+    значимости, анализы изотопов Убатубы — земные, а официальные отчёты не находят проверяемых свидетельств
+    извлечённой техники.'
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-uap-publications-corpus-bruehl-no-causal-claim
+    relation: supports
+  - finding: f-uap-publications-corpus-bruehl-bonferroni-critique-not-computed
+    relation: supports
+  - finding: f-uap-publications-corpus-powell-2022-ubatuba-mg-isotopes-terrestrial
+    relation: supports
+  - finding: f-uap-publications-corpus-knuth-2025-ubatuba-physical-evidence-terrestrial
+    relation: supports
+  - finding: f-uap-publications-corpus-nolan-2022-council-bluffs-isotopes-terrestrial
+    relation: supports
+  - finding: f-uap-publications-corpus-aaro-historical-record-no-evidence
+    relation: supports
+  - finding: f-uap-publications-corpus-nasa-2023-no-identification-data-gaps
+    relation: supports
+  - finding: f-uap-publications-corpus-odni-2021-144-reports-insufficient-data
+    relation: supports
+  - finding: f-uap-publications-corpus-condon-report-null-conclusion
+    relation: supports
+  - finding: f-uap-publications-corpus-blue-book-no-threat-no-extraterrestrial-conclusion
+    relation: supports
+  - finding: f-uap-publications-corpus-medina-opportunity-null-model
+    relation: supports
+  - finding: f-uap-publications-corpus-watters-null-hypothesis-cannot-be-proved
+    relation: supports
+  - finding: f-uap-publications-corpus-bruehl-transients-nuclear
+    relation: qualifies
+  - finding: f-uap-publications-corpus-bruehl-transients-uap-count
+    relation: qualifies
+  - finding: f-uap-publications-corpus-bruehl-nuclear-tests-pooled-no-spatial
+    relation: qualifies
+  - finding: f-uap-publications-corpus-powell-2022-trace-elements-labs-disagree
+    relation: qualifies
+  - finding: f-uap-publications-corpus-powell-2022-custody-chain-breaks
+    relation: qualifies
+  - finding: f-uap-publications-corpus-grosvenor-reporting-bias-not-discounted
+    relation: qualifies
+  - finding: f-uap-publications-corpus-knuth-2025-preprint-status-vs-peer-review-claim
+    relation: qualifies
+  - finding: f-uap-publications-corpus-knuth-2019-fabricated-or-advanced
+    relation: undermines
+  - finding: f-uap-publications-corpus-domine-outlier-upper-limit
+    relation: undermines
+  - finding: f-uap-publications-corpus-condon-paradox-summary-vs-cases
+    relation: undermines
+- id: p-method-layer-and-checks
+  claim_en: The OSINT methodology layer applies explicit criteria (five criteria all required, seven-step
+    pipeline) that the study own archive claims do not meet, and the adversarial passes are methodology
+    only, not yet executed.
+  claim_ru: Методический слой OSINT применяет явные критерии (пять критериев обязательны, семишаговый
+    конвейер), которым собственные архивные утверждения исследования не удовлетворяют, а состязательные
+    проходы пока только методика и не выполнены.
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-gershtein-osint-people-corporate-osint-five-criteria-all-required
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-osint-seven-step-pipeline
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-osint-lazar-narratives-fail
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-osint-kosmopoisk-fails-criteria
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-osint-people-cluster-needs-base-rate
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-osint-ecp-error-mode-3
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-osint-core-principle
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-corp-adversarial-runs-not-executed
+    relation: qualifies
+  - finding: f-gershtein-osint-people-corporate-osint-model-fit-not-discovery
+    relation: qualifies
+  - finding: f-gershtein-osint-people-corporate-osint-element115-independent-repro-flag
+    relation: qualifies
+  - finding: f-gershtein-osint-people-corporate-corp-llm-never-author
+    relation: undermines
+- id: p-hypothesis-sources
+  claim_en: 'Several working hypotheses of the study are taken from the archives and are not evidence:
+    the fuel supply chain (Lazar, element 115, JINR-LLNL, EG&G), the Lazar-Chernobrov convergence and
+    the Kazakhstan layer hypothesis.'
+  claim_ru: 'Несколько рабочих гипотез исследования взяты из архивов и не являются доказательствами: цепочка
+    топливоснабжения (Лазар, элемент 115, JINR-LLNL, EG&G), сходимость Лазар-Чернобров и гипотеза казахстанского
+    слоя.'
+  role: motivation
+  critical: false
+  rests_on:
+  - finding: f-lazar-chernobrov-core-lazar-fuel-chain-is-hypothesis-mapping
+    relation: hypothesis_source
+  - finding: f-lazar-chernobrov-core-chernobrov-lazar-convergence-reading
+    relation: hypothesis_source
+  - finding: f-dubna-element115-refs-kz-hypothesis
+    relation: hypothesis_source
+  - finding: f-gershtein-osint-people-corporate-parallel-world-origin-ufo
+    relation: hypothesis_source
+  - finding: f-gershtein-osint-people-corporate-corp-fuel-loop-no-pipeline
+    relation: undermines
+  - finding: f-dubna-element115-refs-kz-no-evidence
+    relation: undermines
+- id: p-asrp-affiliated-content
+  claim_en: The study includes ASRP-affiliated content (Banchenko Arcanum-12 cycle, ASRP.media interview)
+    that is not independent peer-reviewed literature; the study treats it as internal-author or testimony
+    material.
+  claim_ru: Исследование включает контент, аффилированный с ASRP (цикл Арканум-12 Банченко, интервью ASRP.media),
+    который не является независимой рецензируемой литературой; исследование трактует его как материал
+    внутреннего автора или свидетельство.
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-uap-publications-corpus-banchenko-arcanum-not-peer-reviewed-content-not-stored
+    relation: supports
+  - finding: f-uap-publications-corpus-banchenko-author-validation-contour-differs
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-corp-banchenko-author-exception
+    relation: supports
+  - finding: f-dubna-element115-refs-asrp-interview-testimony
+    relation: supports
+  - finding: f-dubna-element115-refs-interview-footnote-study
+    relation: supports
+  - finding: f-dubna-element115-refs-interview-provenance
+    relation: qualifies
+  - finding: f-lazar-chernobrov-core-lazar-asrp-prosody-footnote-is-interpretation
+    relation: qualifies
+- id: p-reference-base-quality
+  claim_en: 'The reference base of the study has known defects, so its citations need checking: of the
+    cards verified against sources, many are misreported in bibliographic or numerical details.'
+  claim_ru: 'Справочная база исследования имеет известные дефекты, поэтому её ссылки требуют проверки:
+    среди карточек, сверенных с источниками, многие неверны в библиографических или числовых деталях.'
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-dubna-element115-refs-refs-verdict-totals
+    relation: supports
+  - finding: f-dubna-element115-refs-refs-known-gaps
+    relation: supports
+  - finding: f-dubna-element115-refs-refs-base-counts
+    relation: supports
+  - finding: f-uap-publications-corpus-audit-tally-sums-to-81-not-79
+    relation: supports
+  - finding: f-dubna-element115-refs-refs-verdict-definitions
+    relation: supports
+  - finding: f-uap-publications-corpus-limina-publisher-scu-vs-suaps
+    relation: qualifies
+  - finding: f-uap-publications-corpus-knuth-2025-author-count-33-vs-34
+    relation: qualifies
+  - finding: f-uap-publications-corpus-hessdalen-project-start-1981-vs-1984
+    relation: qualifies
+- id: p-ecp-matches-descriptive-detail
+  claim_en: 'Supporting detail for: The single ECP session shows 7 of 10 reference parameters matching
+    exactly, but this count is descriptive only: the reference was scored after disclosure, three exact
+    matches have no matching reference value, and blinding was compromised for two of three percipients.'
+  claim_ru: 'Детали к утверждению: Единственный сеанс КП показывает точное совпадение 7 из 10 эталонных
+    параметров, но этот счёт только описательный: эталон оценивался после раскрытия, у трёх «точных» совпадений
+    нет соответствующего значения в эталоне, а ослепление нарушено у двух из трёх перципиентов.'
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-track1-experiment-ecp-reference-after-responses
+    relation: supports
+  - finding: f-track1-experiment-ecp-recount-exact
+    relation: qualifies
+  - finding: f-track1-experiment-ecp-hypothesis-generation-only
+    relation: qualifies
+  - finding: f-track1-experiment-ecp-divergent-details
+    relation: qualifies
+  - finding: f-track1-experiment-ecp-beacon-function-mixed
+    relation: qualifies
+  - finding: f-track1-experiment-ecp-single-session
+    relation: undermines
+  - finding: f-track1-experiment-ecp-p1-partial-blind
+    relation: undermines
+  - finding: f-track1-experiment-ecp-p3-aligns-with-p2
+    relation: undermines
+  - finding: f-track1-experiment-ecp-no-control-object
+    relation: undermines
+  - finding: f-track1-experiment-ecp-reference-unverified
+    relation: undermines
+  - finding: f-track1-experiment-ecp-radioactivity-not-detected
+    relation: undermines
+- id: p-vision-no-discrimination-detail
+  claim_en: 'Supporting detail for: The machine-vision result does not separate the object from ordinary
+    echinoid fossils: the headline SigLIP2 score of 0.98 is a crop score, the full photograph scores 0.89,
+    inside the range of real fossils, and the control test neither confirms nor excludes anomalous origin.'
+  claim_ru: 'Детали к утверждению: Результат машинного зрения не отличает объект от обычных ископаемых
+    морских ежей: заголовочная оценка SigLIP2 0,98 относится к кропу, полное фото даёт 0,89, что лежит
+    в диапазоне настоящих ископаемых, а контрольный тест не подтверждает и не исключает аномальное происхождение.'
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-track1-experiment-ai-control-above-negatives
+    relation: supports
+  - finding: f-track1-experiment-ai-control-cannot-resolve
+    relation: supports
+  - finding: f-track1-experiment-ai-rgb-limit
+    relation: supports
+  - finding: f-track1-experiment-llm-visual-fossil-echinoid
+    relation: supports
+  - finding: f-track1-experiment-llm-visual-no-incompatible-feature
+    relation: supports
+  - finding: f-track1-experiment-ai-clip-not-anomalous
+    relation: supports
+  - finding: f-track1-experiment-ai-control-design
+    relation: qualifies
+  - finding: f-track1-experiment-ai-control-limitations
+    relation: qualifies
+  - finding: f-track1-experiment-ai-detection-and-mask
+    relation: qualifies
+  - finding: f-track1-experiment-ai-anomaly-detector-placeholder
+    relation: qualifies
+  - finding: f-track1-experiment-llm-visual-blind-claim
+    relation: qualifies
+  - finding: f-track1-experiment-llm-visual-odd-features
+    relation: qualifies
+  - finding: f-track1-experiment-ai-control-colour
+    relation: qualifies
+  - finding: f-track1-experiment-ai-cross-method-convergence
+    relation: qualifies
+  - finding: f-track1-experiment-ai-control-best-fossil-higher
+    relation: undermines
+  - finding: f-track1-experiment-ai-biometal-vs-ai-result
+    relation: undermines
+- id: p-no-validation-detail
+  claim_en: 'Supporting detail for: The study results are descriptive, not validation: no preregistration,
+    no patent filing, no laboratory analysis, and the study itself limits ECP to hypothesis generation.'
+  claim_ru: 'Детали к утверждению: Результаты исследования описательные, не валидирующие: нет предрегистрации,
+    нет патентной заявки, нет лабораторного анализа, а само исследование ограничивает КП генерацией гипотез.'
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-track1-experiment-taxonomy-vocabulary-not-finding
+    relation: supports
+  - finding: f-track1-experiment-ai-quality-metrics-pending
+    relation: supports
+  - finding: f-track1-experiment-ai-source-photo-missing
+    relation: supports
+  - finding: f-track1-experiment-ai-protocol-targets-vs-implementation
+    relation: supports
+  - finding: f-track1-experiment-taxonomy-temporal-placement
+    relation: qualifies
+  - finding: f-track1-experiment-ecp-protocol-thresholds
+    relation: qualifies
+  - finding: f-track1-experiment-hsp-scan-not-verifiable
+    relation: qualifies
+  - finding: f-track1-experiment-ecp-signal-hypothesis-label
+    relation: undermines
+- id: p-archives-record-not-validate-detail
+  claim_en: 'Supporting detail for: The archive tracks (Lazar, Chernobrov, Dubna/Element 115, Gershtein,
+    PURSUE, people, corporate) record claims without validating them: central testimony is unfalsifiable
+    with public evidence, independent replication of its mechanisms is absent, and the released documents
+    give no sensor data or hardware.'
+  claim_ru: 'Детали к утверждению: Архивные треки (Лазар, Чернобров, Дубна/элемент 115, Герштейн, PURSUE,
+    люди, корпорации) фиксируют утверждения, но не валидируют их: ключевые свидетельства неопровержимы
+    публичными данными, независимого воспроизведения механизмов нет, а выпущенные документы не дают данных
+    датчиков или материальных образцов.'
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-lazar-chernobrov-core-lazar-all-moscovium-isotopes-short-lived
+    relation: supports
+  - finding: f-lazar-chernobrov-core-lazar-fuel-chain-is-hypothesis-mapping
+    relation: supports
+  - finding: f-lazar-chernobrov-core-lazar-corpus-coverage-24-of-55
+    relation: supports
+  - finding: f-lazar-chernobrov-core-chernobrov-30apr1991-cannot-verify
+    relation: supports
+  - finding: f-lazar-chernobrov-core-chernobrov-patent-discontinued
+    relation: supports
+  - finding: f-lazar-chernobrov-core-chernobrov-case-verdicts-are-cataloguer-reading
+    relation: supports
+  - finding: f-lazar-chernobrov-core-chernobrov-no-tesla-wattage-figures
+    relation: supports
+  - finding: f-lazar-chernobrov-core-chernobrov-no-cross-reference-to-lazar
+    relation: supports
+  - finding: f-pursue-archive-r01-corpus-claim-no-third-party
+    relation: supports
+  - finding: f-pursue-archive-pursue-curated-release-thesis
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-master-verdict-scope
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-corp-no-programmatic-continuity
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-corp-fuel-loop-no-pipeline
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-corp-egng-s4-single-source
+    relation: supports
+  - finding: f-dubna-element115-refs-interview-no-fast-reactor
+    relation: supports
+  - finding: f-dubna-element115-refs-kz-no-evidence
+    relation: supports
+  - finding: f-dubna-element115-refs-kz-no-natural-115
+    relation: supports
+  - finding: f-dubna-element115-refs-nubase-2020-master-1s
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-corp-absence-not-refutation
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-people-no-causal-claim
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-people-recap-provenance-grade
+    relation: supports
+  - finding: f-gershtein-osint-people-corporate-tf-frolov-not-peer-reviewed
+    relation: supports
+  - finding: f-lazar-chernobrov-core-lazar-core-counts-stable
+    relation: qualifies
+  - finding: f-lazar-chernobrov-core-lazar-core-thesis-shape-stable
+    relation: qualifies
+  - finding: f-pursue-archive-study-verdict-distribution
+    relation: qualifies
+  - finding: f-pursue-archive-study-qa-95-percent-verbatim
+    relation: qualifies
+  - finding: f-lazar-chernobrov-core-lazar-polygraph-no-deception-indicated
+    relation: qualifies
+  - finding: f-lazar-chernobrov-core-lazar-tests-on-115-claimed
+    relation: qualifies
+  - finding: f-lazar-chernobrov-core-chernobrov-mice-died-before-ignition
+    relation: qualifies
+  - finding: f-lazar-chernobrov-core-chernobrov-envelope-vs-konov-3pct
+    relation: qualifies
+  - finding: f-lazar-chernobrov-core-lazar-hand-bone-scanner-vindication
+    relation: undermines
+  - finding: f-lazar-chernobrov-core-lazar-1982-records-corroborate-employment-trace
+    relation: undermines

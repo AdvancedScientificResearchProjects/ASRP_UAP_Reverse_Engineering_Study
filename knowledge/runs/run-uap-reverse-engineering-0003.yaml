@@ -1,0 +1,33 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0003
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: argument
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-argument/1.0
+inputs:
+- path: knowledge/_parts/dubna-element115-refs.yaml
+  sha256: e374f8f940c7bb9f14e3c4b54018ef5aace6b727ba435d8e8fa6d9b6e7e90f64
+- path: knowledge/_parts/gershtein-osint-people-corporate.yaml
+  sha256: 97db2b064033459ce64c39605fed9e387a3e1601e6f7cc134ef4d8db74752f5d
+- path: knowledge/_parts/lazar-chernobrov-core.yaml
+  sha256: 7ec061391bed16eded5f74756dab4f17ce16c9b5f8ded72e7c34af9b156aa798
+- path: knowledge/_parts/pursue-archive.yaml
+  sha256: 8b29da6d440923a193c0b25c1d3bb65dc9055df4d0c5a5095bcc34e6fe4c06e7
+- path: knowledge/_parts/track1-experiment.yaml
+  sha256: 04d5978c210550ae9b3fb9d61d254899f53f461524593a117f7f152e8564cb30
+- path: knowledge/_parts/uap-publications-corpus.yaml
+  sha256: 196bdad5293be13497a593593494aec1cb982f7a012e2691af6c26f141c83a17
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 70207d16ba06c070c0a10c140c9f2fe4846c17fb382dad123a1fc3270af13eac
+- path: knowledge/argument.yaml
+  sha256: 425125713b3e66afcdb700b21d85bb19c037c9342772cf5b2d5d1dfcacfb155d
+counts:
+  findings: 534
+  premises: 14
+notes: 'Merged six part files into findings.yaml (535 -> 534: f-dubna-element115-refs-bruehl-2025-correlation
+  folded into f-uap-publications-corpus-bruehl-transients-uap-count; its notes-file
+  evidence line was kept). Wrote argument.yaml with 4 critical premises; detail findings
+  sit in non-critical support premises. K8 fields filled for 8 findings.'
