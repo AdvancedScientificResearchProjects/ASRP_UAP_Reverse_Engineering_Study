@@ -39,6 +39,65 @@ sources:
   notes_ru: 'Статья об открытии: четыре цепочки распада (три 288-115, одна 287-115) на циклотроне У-400
     в Дубне, авторы из Дубны и Ливермора. Вердикт исследования: matches. Уровень источника в исследовании:
     L3.'
+  appraisal:
+    basis: abstract
+    design: observational
+    n: 4
+    control: unknown
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    effect:
+      size: cross sections about 3 pb (3n channel) and 1 pb (4n channel)
+    level: E2
+    citation_fidelity: not-checked
+    notes_en: 'Abstract read via OpenAlex: 48Ca + 243Am at the Dubna U400 cyclotron; three five-alpha chains at 248 MeV and one four-alpha chain at 253 MeV, all ending in spontaneous fission, assigned to 288-115 and 287-115. The abstract matches the finding''s statement about alpha chains ending in spontaneous fission and mentions no gravitational effect; the full text (paywalled) was not read, so the ''no entry on anti-gravity'' part is only consistent, not checked. Citation fidelity is therefore not-checked: only the alpha-chain part of the finding was compared with the abstract. Four atoms is a small sample, but later independent work repeated the chains.'
+    notes_ru: 'Прочитана аннотация (OpenAlex): 48Ca + 243Am на циклотроне У-400 в Дубне; три цепочки из пяти альфа-распадов при 248 МэВ и одна из четырёх при 253 МэВ, все завершаются спонтанным делением, отнесены к 288-115 и 287-115. Аннотация совпадает с утверждением вывода о цепочках, заканчивающихся спонтанным делением, и не упоминает гравитационных эффектов; полный текст (платный) не читался, поэтому часть «нет записи об антигравитации» лишь согласуется, но не проверена. Четыре атома — малая выборка, но позднее независимые работы повторили цепочки.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
+  followup:
+    status: replicated
+    items:
+    - title: New Insights into the 243Am + 48Ca Reaction Products Previously Observed in the Experiments on Elements 113, 115, and 117
+      doi: 10.1103/PhysRevLett.108.022502
+      year: 2012
+      relation: replicates
+      note_en: Same group; 21 new 288-115 chains, decay properties in full agreement with 2003 (abstract read).
+      note_ru: Та же группа; 21 новая цепочка 288-115, свойства распада полностью согласуются с 2003 годом (читалась аннотация).
+    - title: Investigation of the 243Am + 48Ca reaction products previously observed in the experiments on elements 113, 115, and 117
+      doi: 10.1103/PhysRevC.87.014302
+      year: 2013
+      relation: replicates
+      note_en: Same group; 28 chains of 288-115 and isotopes 287, 288, 289 (abstract read).
+      note_ru: Та же группа; 28 цепочек 288-115 и изотопы 287, 288, 289 (читалась аннотация).
+    - title: Spectroscopy of Element 115 Decay Chains
+      doi: 10.1103/PhysRevLett.111.112502
+      year: 2013
+      relation: replicates
+      note_en: 'Independent lab (GSI): 30 correlated alpha chains after 48Ca + 243Am, consistent with assignment to Z = 115 (abstract read).'
+      note_ru: 'Независимая лаборатория (GSI): 30 коррелированных альфа-цепочек после 48Ca + 243Am, согласуются с отнесением к Z = 115 (читалась аннотация).'
+    - title: Eleven new heaviest isotopes of elements Z = 105 to Z = 117 identified among the products of 249Bk + 48Ca reactions
+      doi: 10.1103/PhysRevC.83.054315
+      year: 2011
+      relation: supports
+      note_en: Daughters 289-115 and 290-115 observed in the chains of element 117 (abstract read).
+      note_ru: Дочерние 289-115 и 290-115 наблюдались в цепочках элемента 117 (читалась аннотация).
+    - title: Discovery of the elements with atomic numbers Z = 113, 115 and 117 (IUPAC Technical Report)
+      doi: 10.1515/pac-2015-0502
+      year: 2016
+      relation: supports
+      note_en: IUPAC/IUPAP working party found the Dubna-Livermore-Oak Ridge claims for 115 and 117 in compliance with the discovery criteria (abstract read).
+      note_ru: Рабочая группа IUPAC/IUPAP признала заявки Дубна-Ливермор-Окридж по 115 и 117 соответствующими критериям открытия (читалась аннотация).
+    - title: 'First experiment at the Super Heavy Element Factory: High cross section of 288Mc in the 243Am + 48Ca reaction and identification of the new isotope 264Lr'
+      doi: 10.1103/PhysRevC.106.L031301
+      year: 2022
+      relation: replicates
+      note_en: 'Same group, new facility: 55 chains of 288Mc, 3n cross section 17 pb (abstract read).'
+      note_ru: 'Та же группа, новая установка: 55 цепочек 288Mc, сечение 3n 17 пб (читалась аннотация).'
+    notes_en: The element 115 chains of this paper were repeated by the same group and by an independent laboratory (GSI), and the claim was accepted by IUPAC/IUPAP in 2016, so the source holds up as a synthesis report. Only abstracts were read; none of the abstracts reports a gravitational anomaly, which is consistent with, but does not by itself prove, the study's absence claim. No retraction or critique was found among the first 50 citing works by citation count or in a title search.
+    notes_ru: Цепочки элемента 115 из этой статьи повторены той же группой и независимой лабораторией (GSI), а заявка принята IUPAC/IUPAP в 2016 году, так что источник выдерживает проверку как отчёт о синтезе. Читались только аннотации; ни одна не сообщает о гравитационной аномалии, что согласуется с утверждением исследования об отсутствии, но само по себе его не доказывает. Среди первых 50 цитирующих работ по числу цитирований и в поиске по названию отзыва или критики не найдено.
+    checked_by: agent:sonnet:run-uap-reverse-engineering-0801
+    checked_at: '2026-12-07'
 - id: oganessian-2005
   kind: article
   title: Synthesis of elements 115 and 113 in the reaction 243Am+48Ca
@@ -1387,6 +1446,23 @@ sources:
   notes_ru: 'Более 98 000 публичных сообщений за 2001–2020 гг.: «люди видят больше явлений, когда у них
     больше возможностей видеть». Вердикт исследования: misreported. Уровень источника в исследовании:
     L3.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 98724
+    control: 'no'
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'no'
+    effect:
+      size: light pollution 0.923 per SD (more light, fewer reports); air traffic 1.099 per SD
+      ci: light 0.899-0.947; air traffic 1.068-1.131
+    level: E2
+    citation_fidelity: matches
+    notes_en: 'Peer-reviewed Bayesian small-area regression of 98,724 public NUFORC reports (2001-2020) on county-level sky-view and air-traffic variables; five covariates, credibility reported per coefficient (cloud cover non-credible, military area 92% for a positive sign). Limits: volunteered and unverifiable reports, county-level ecological analysis, no drones or satellites, reports assumed independent. The core findings quote the table values correctly; the hub''s note on this paper flags only a mismatch in author names (printed initials), not in results.'
+    notes_ru: 'Рецензируемая байесовская регрессия малых областей по 98 724 публичным сообщениям NUFORC (2001–2020) на переменные обзора неба и воздушного движения по округам; пять ковариат, достоверность указана для каждого коэффициента (облачность недостоверна, военная площадь 92 % для положительного знака). Ограничения: добровольные непроверяемые сообщения, экологический анализ на уровне округов, нет дронов и спутников, сообщения считаются независимыми. Основные выводы цитируют значения таблицы верно; заметка хаба об этой статье отмечает расхождение только в именах авторов (инициалы), не в результатах.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: bruehl-2025
   kind: article
   title: Transients in the Palomar Observatory Sky Survey (POSS-I) may be associated with nuclear testing
@@ -1421,6 +1497,24 @@ sources:
     L2 (L1 in-house, L2 contested or outside mainstream venues, L3 mainstream).'
   notes_ru: 'Корреляционное исследование по 2 718 дням; авторы пишут, что результаты «не обязательно означают
     причинную связь». Вердикт исследования: matches. Уровень источника в исследовании: L2.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 2718
+    control: 'no'
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'no'
+    effect:
+      size: RR 1.45 for a transient within +/-1 day of a nuclear test
+      ci: 1.10-1.90
+      p: 0.008
+    level: E2
+    citation_fidelity: matches
+    notes_en: 'Peer-reviewed correlation study on 2,718 days (1949-1957): transients were more frequent within a nuclear-test window (15.6% vs 10.8% of days) and rose with UFOCAT report counts (+8.5% per report, Spearman rho 0.138 among transient days). Limits: not preregistered (described as a preliminary test of speculative hypotheses), several windows and tests with only the one-day-after window significant, heterogeneous report data, the transient list is the authors'' own, and the authors say the results do not necessarily imply causation. The core findings quote the numbers correctly.'
+    notes_ru: 'Рецензируемое корреляционное исследование по 2 718 дням (1949–1957): транзиенты чаще в окне ядерного испытания (15,6 % против 10,8 % дней) и растут с числом сообщений UFOCAT (+8,5 % на сообщение, rho Спирмена 0,138 среди дней с транзиентами). Ограничения: нет предрегистрации (предварительная проверка спекулятивных гипотез), несколько окон и тестов, значимо только окно «через день», неоднородные данные сообщений, список транзиентов авторский, авторы пишут, что результаты не обязательно означают причинность. Основные выводы цитируют числа верно.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: villarroel-2025
   kind: article
   title: Aligned, Multiple-transient Events in the First Palomar Sky Survey
@@ -5811,6 +5905,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Protocol document (v2.0) describing percipient levels, reporting format and an empty TP/FP/FN/TN template for convergence. Its document-control table dates v2.0 to 2026-04-06, two days after the session of 2026-04-04, so it is not a pre-session registration; it computes no chance baseline and defines no control objects.
+    notes_ru: 'Документ протокола (v2.0): уровни перципиентов, формат отчётности и пустой шаблон TP/FP/FN/TN для конвергенции. По таблице версий v2.0 датирован 2026-04-06, то есть через два дня после сеанса 2026-04-04, поэтому это не предрегистрация; базовая вероятность случайного совпадения не считается, контрольные объекты не заданы.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: ai-protocol
   kind: internal-experiment
   title: 'Protocol: AI vision pipeline for UAP-FRAG-001'
@@ -5874,6 +5982,22 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 3
+    control: 'no'
+    blinding: none
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: 7 of 10 reference parameters exact for at least one percipient, 2 partial, 1 miss (descriptive counts)
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Report of one group-call session with three percipients whose answers were scored against a reference disclosed afterwards; the report itself calls the counts descriptive and says blinding was compromised for two of three (the first had also seen the object). Limits: one session, no control objects, no chance baseline, scoring after disclosure, three ''exact'' parameters have no matching row in the reference table, and the analyst and the reference source belong to the same programme.'
+    notes_ru: 'Отчёт об одном сеансе в групповом звонке с тремя перципиентами; ответы оценены по референсу, раскрытому после сеанса. Сам отчёт называет подсчёты описательными и признаёт нарушение ослепления у двух из трёх (первый перципиент к тому же видел объект ранее). Ограничения: один сеанс, нет контрольных объектов, нет базовой вероятности случайного совпадения, оценка после раскрытия, три «точных» параметра не имеют строки в референсе, аналитик и источник референса из одной программы.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: ecp-report-001
   kind: internal-experiment
   title: ECP-2026-04-04 percipient report 001
@@ -5916,6 +6040,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: case
+    n: 1
+    control: 'no'
+    blinding: none
+    preregistered: 'no'
+    coi: unknown
+    level: E0
+    citation_fidelity: matches
+    notes_en: Individual record of the second percipient of the session; it states in the header that the percipient heard earlier answers in the same group call, and the pre-session state block is not formally recorded. It is a single subjective report with no control and no independent check, useful only as a record of what was said.
+    notes_ru: Индивидуальная запись второго перципиента сеанса; в шапке указано, что перципиент слышал предыдущие ответы в том же групповом звонке, состояние перед сеансом формально не записано. Это один субъективный отчёт без контроля и независимой проверки; годится лишь как запись сказанного.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: ecp-report-003
   kind: internal-experiment
   title: ECP-2026-04-04 percipient report 003
@@ -5937,6 +6075,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: case
+    n: 1
+    control: 'no'
+    blinding: none
+    preregistered: 'no'
+    coi: unknown
+    level: E0
+    citation_fidelity: matches
+    notes_en: Individual record of the third percipient of the session; it states in the header that the percipient heard earlier answers in the same group call, and the pre-session state block is not formally recorded. It is a single subjective report with no control and no independent check, useful only as a record of what was said.
+    notes_ru: Индивидуальная запись третьего перципиента сеанса; в шапке указано, что перципиент слышал предыдущие ответы в том же групповом звонке, состояние перед сеансом формально не записано. Это один субъективный отчёт без контроля и независимой проверки; годится лишь как запись сказанного.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: ai-report-2026-04-07-001
   kind: internal-experiment
   title: AI report AI-2026-04-07-001 (vision pipeline, SigLIP2)
@@ -5958,6 +6110,22 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 1
+    control: 'no'
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: Biological/Organic family score 0.9800 labelled HIGH; top prompt score 0.4805
+    level: E0
+    citation_fidelity: matches
+    notes_en: Ten-stage pipeline report on one photograph (detection, segmentation, SigLIP2 matching, anomaly detection, depth); the 0.98 'HIGH' material score belongs to the cropped image and the report has no control images. Its own limitations say all material hypotheses are visual-only RGB and anomaly detection has no training distribution.
+    notes_ru: 'Отчёт десятистадийного конвейера по одной фотографии (детекция, сегментация, сопоставление SigLIP2, аномалии, глубина); оценка материала 0,98 «HIGH» относится к кропу, контрольных изображений в отчёте нет. Собственные ограничения: все гипотезы о материале только по RGB, у детекции аномалий нет обучающего распределения.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: ai-report-2026-04-07-001-llm-visual
   kind: internal-experiment
   title: AI report AI-2026-04-07-001, LLM visual reading
@@ -6000,6 +6168,22 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 5
+    control: 'yes'
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: artifact 0.8912 vs mean of five similar fossils 0.7320 (SD 0.1738), Z = 0.916
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Control test of the SigLIP2 material score on the full photograph against 5 similar fossils (+1 thumbnail), 5 dissimilar biological and 2 non-biological images: artifact 0.8912, within one SD of similar fossils. Limits stated by the report: n = 5, mixed image sources, no identical-condition photograph, one model, RGB only; ''not statistically distinguishable'' at n = 5 is weak evidence of sameness, not of equivalence.'
+    notes_ru: 'Контрольный тест оценки материала SigLIP2 на полном фото против 5 похожих ископаемых (+1 миниатюра), 5 непохожих биологических и 2 небиологических изображений: артефакт 0,8912, в пределах одного СКО от похожих ископаемых. Ограничения по отчёту: n = 5, разные источники изображений, нет фото в тех же условиях, одна модель, только RGB; «статистически неразличимо» при n = 5 — слабое свидетельство сходства, а не эквивалентности.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: analysis-cross-comparison
   kind: own-publication
   title: Cross comparison (root analysis)
@@ -6021,6 +6205,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 3
+    control: 'no'
+    blinding: none
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Table of 14 themes comparing the three percipient answers with HIGH, MEDIUM and LOW overlap levels, with an explicit sentence that the levels describe overlap in recorded responses only and are not independent convergence. No statistics, no control and a different theme list from the ten reference parameters.
+    notes_ru: Таблица из 14 тем со сравнением ответов трёх перципиентов и уровнями пересечения HIGH, MEDIUM, LOW; прямо сказано, что уровни описывают лишь пересечение записанных ответов, а не независимую конвергенцию. Статистики и контроля нет, список тем отличается от десяти референсных параметров.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: analysis-cross-archive-synthesis
   kind: own-publication
   title: Cross-archive synthesis (Track 8)
@@ -6105,6 +6303,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Front page of the study; its limits-of-evidence section and the sentence that the counts do not show independent convergence restate the validation report faithfully. A summary of the study's own material, not a separate source of data.
+    notes_ru: Титульная страница исследования; раздел об ограничениях доказательств и фраза о том, что подсчёты не показывают независимой конвергенции, верно повторяют отчёт валидации. Сводка собственных материалов исследования, а не отдельный источник данных.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: guide-study
   kind: own-publication
   title: 'Guide: the study, what this hub is'
@@ -6126,6 +6338,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Guide page describing what the hub is and is not (not validated, not patented, not preregistered). The statements on patent and preregistration are the study's own and consistent with the ecosystem page.
+    notes_ru: Страница руководства о том, чем хаб является и не является (не валидирован, не запатентован, не предрегистрирован). Утверждения о патенте и предрегистрации собственные и согласуются со страницей об экосистеме.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: guide-evidence
   kind: own-publication
   title: 'Guide: evidence, claimed versus shown'
@@ -6147,6 +6373,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Guide page listing what the study shows, claims and has not done (scoring after disclosure, no chance baseline, no lab analysis, ECP as hypothesis generation only). Its statements were checked against the validation report and the protocol and agree; it is the study describing itself, not an outside check.
+    notes_ru: 'Страница руководства: что исследование показывает, что заявляет и чего не сделало (оценка после раскрытия, нет базовой вероятности, нет лабораторного анализа, КП только как генерация гипотез). Утверждения сверены с отчётом валидации и протоколом и совпадают; это описание исследования самим собой, а не внешняя проверка.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: guide-experiment
   kind: own-publication
   title: 'Guide: Track 1, the experiment'
@@ -6168,6 +6408,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Guide page of the study that retells the ECP session and the AI control test from the underlying reports; the quoted lines (blinding sequence, 0.98 crop score versus 0.89 full photograph, within-fossil-range result) agree with the reports they cite. It adds no new data and carries the same limits as its sources.
+    notes_ru: Страница руководства исследования, пересказывающая сеанс КП и контрольный тест ИИ по первичным отчётам; процитированные строки (последовательность ослепления, 0,98 для кропа против 0,89 для полного фото, результат внутри диапазона ископаемых) совпадают с отчётами. Новых данных нет; ограничения те же, что у источников.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: guide-open
   kind: own-publication
   title: 'Guide: open questions'
@@ -6189,6 +6443,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Guide page of open questions and of what would settle them (repeat session with individual blinding and controls, laboratory analysis, same-condition photographs). It states that laboratory analysis is recommended and not done; no laboratory report exists in the repository.
+    notes_ru: Страница руководства с открытыми вопросами и тем, что их закрыло бы (повторный сеанс с индивидуальным ослеплением и контролями, лабораторный анализ, фото в тех же условиях). Указано, что лабораторный анализ рекомендован и не выполнен; лабораторного отчёта в репозитории нет.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: guide-ecosystem
   kind: own-publication
   title: 'Guide: ASRP ecosystem, IP and course'
@@ -6210,6 +6478,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: 'Guide page on the ASRP ecosystem: states there is no patent filing for this study and that the OSF preregistration status is ''To be determined'' with no registration ID. These are the study''s own statements of absence; the absence of a registration cannot be confirmed from this page alone.'
+    notes_ru: 'Страница руководства об экосистеме ASRP: указано, что патентной заявки на это исследование нет, а статус предрегистрации OSF — «To be determined» без ID. Это собственные утверждения исследования об отсутствии; отсутствие регистрации по этой странице одной подтвердить нельзя.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: guide-tracks
   kind: own-publication
   title: 'Guide: the eleven tracks'
@@ -6273,6 +6555,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: expert-opinion
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: The study's own synthesis table of Lazar claims mapped against external verification events; the closing 'honest assessment' says the mechanisms are unfalsifiable with public evidence and unreplicated, and calls the 37-year consistency 'a notable datum', not proof. It is the study's editorial judgement on interview material, not a test; the sentence on fabricator behaviour is an inference, not evidence.
+    notes_ru: Собственная сводная таблица утверждений Лазара с сопоставлением внешних верификационных событий; итоговая «честная оценка» говорит, что механизмы неопровержимы публичными данными и не воспроизведены, а 37-летнюю согласованность называет «заметным фактом», но не доказательством. Это редакционное суждение исследования об интервью, а не проверка; фраза о поведении фальсификатора — вывод, а не свидетельство.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: chernobrov-master-claims
   kind: own-publication
   title: 'Chernobrov archive: master table of claims'
@@ -6820,6 +7116,20 @@ sources:
     the study states, not what it proves.'
   notes_ru: 'Документ самого исследования (ASRP). Источник из этого же репозитория: выводы из него фиксируют,
     что утверждает исследование, а не что оно доказывает.'
+  appraisal:
+    basis: full-text
+    design: expert-opinion
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Study-written README and analysis of the Dubna sub-archive that sets the Lazar claims against the published element 115 work and a 2021 interview. The statement that no anomalous gravitational behaviour has been observed rests on absence in the literature the author looked at (the 2004 paper was read in abstract only), so it is an absence claim, not a measurement.
+    notes_ru: Написанные исследованием README и анализ подархива Дубны, сопоставляющие утверждения Лазара с опубликованными работами по элементу 115 и интервью 2021 года. Утверждение, что аномального гравитационного поведения не наблюдалось, опирается на отсутствие в просмотренной литературе (статья 2004 года прочитана только по аннотации), то есть это утверждение об отсутствии, а не измерение.
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: lazar-readme
   kind: own-publication
   title: Track 2 README
@@ -6928,6 +7238,22 @@ sources:
     the raw images and models, which are not all tracked.
   notes_ru: JSON-результаты собственного 10-этапного конвейера исследования (pipeline/). Воспроизводимость
     зависит от исходных изображений и моделей, часть которых не хранится в git.
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 1
+    control: 'yes'
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: Biological/Organic score 0.98 (cropped image) and 0.8912 (full photograph), SigLIP2 zero-shot
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Machine-readable outputs of the vision pipeline for one image: material_hypothesis.json holds the 0.98 family score and the best prompt, control-test-results.json holds the full-photograph score 0.8912 and the control images. Values equal those quoted in the findings; the data are one model''s zero-shot scores on one object and say nothing about composition.'
+    notes_ru: 'Машиночитаемые выходы конвейера зрения для одного изображения: material_hypothesis.json содержит оценку семейства 0,98 и лучший промпт, control-test-results.json — оценку полного фото 0,8912 и контрольные изображения. Значения равны процитированным в выводах; это zero-shot оценки одной модели для одного объекта, они ничего не говорят о составе.'
+    appraised_by: agent:sonnet:run-uap-reverse-engineering-0801
+    appraised_at: '2026-12-07'
 - id: ecp-percipient-sketches-and-control-images
   kind: dataset
   title: UAP-FRAG-001 percipient sketches and control images (data/raw)

@@ -1,0 +1,34 @@
+standard: asrp-knowledge/1.1
+run_id: run-uap-reverse-engineering-0801
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-source-appraisal/1.0
+inputs:
+- path: knowledge/sources.yaml
+  sha256: e922dc6e012450af03f42335ef4908c738ebaabeb1d2a0f911804abb40b62648
+- path: knowledge/argument.yaml
+  sha256: 425125713b3e66afcdb700b21d85bb19c037c9342772cf5b2d5d1dfcacfb155d
+outputs:
+- path: knowledge/sources.yaml
+  sha256: 87ef10a7fd1faec6d23001e2fa8a5a7367a26816c05be196a610a61978146325
+- path: knowledge/argument.yaml
+  sha256: 1db0cb766f84961d23b646926750ad8fbc19e78fc302e7f9c82bbcc39bee05e1
+counts:
+  core_findings: 23
+  sources_appraised: 19
+  full_text: 17
+  abstract: 1
+  metadata_only: 0
+  own_documents: 16
+  external_sources: 3
+  followups: 1
+  thesis_context: true
+  findings_upgraded_to_source_text: 0
+  pdf_stored: 0
+  citation_fidelity_matches: 19
+  citation_fidelity_overstated: 0
+  citation_fidelity_misreported: 0
+notes: 'Full text read for 2 stored papers (bruehl-2025, medina-2023) and for the 16 own documents and data files (checked every core evidence quote at its locator: all found). oganessian-2004 is paywalled (not an open licence), so only the abstract was read (OpenAlex; Crossref has none). Own ASRP documents appraised as studies: one session, 3 percipients, no control objects, blinding compromised, no preregistration, protocol v2.0 dated after the session. Follow-up (level 2) only for the external source under a critical premise (oganessian-2004: replicated); the own documents under critical premises keep the K16 warning by design. No stored paper was added; no finding was upgraded because no new source text became available. Thesis context: 5 for, 5 against (abstracts read through OpenAlex); no independent literature on this object found. Network: api.openalex.org only, plain curl, 0.3 s pauses; no refusals. record_status was not changed.'

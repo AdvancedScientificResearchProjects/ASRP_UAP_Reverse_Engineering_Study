@@ -4686,6 +4686,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0102
 - id: f-dubna-element115-refs-no-antigravity-observed
+  tier: core
+  basis: study-text
   claim_en: The study states that no anomalous gravitational behaviour has been observed for element 115,
     only standard superheavy-nucleus decay signatures (alpha chains ending in spontaneous fission), and
     that the 2004 paper and follow-on literature contain no entry on anti-gravity behaviour; its note
@@ -12866,6 +12868,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0104
 - id: f-lazar-chernobrov-core-lazar-honest-assessment-consistency
+  tier: core
+  basis: study-text
   claim_en: The Lazar archive states that the 37-year consistency of the core claim shape is 'not proof
     of truth' but is 'not the behaviour of a fabricator freely adjusting the story to match each new era's
     debunkers'.
@@ -14124,6 +14128,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0104
 - id: f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence
+  tier: core
+  basis: study-text
   claim_en: 'The study classes as unfalsifiable with current public evidence: alien craft at S-4, the
     alien briefing documents and their content, the existence of a stable isotope of element 115, the
     gravity-wave propulsion mechanism as described, and any direct alien encounter.'
@@ -14185,6 +14191,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0104
 - id: f-lazar-chernobrov-core-lazar-no-public-replication-of-mechanisms
+  tier: core
+  basis: study-text
   claim_en: The study states that independent verification of the mechanisms (stable super-heavy isotope,
     gravity-wave propulsion, antimatter reactor) requires physics experiments that no public institution
     has yet reproduced.
@@ -19662,6 +19670,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-ecp-blinding-compromised
+  tier: core
+  basis: own-data
   claim_en: Blinding was compromised for two of the three percipients because they answered in sequence
     in one group call and heard earlier answers, so their responses cannot be read as independent observations;
     the report requires individual sessions in future.
@@ -20086,6 +20096,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-ecp-counts-descriptive
+  tier: core
+  basis: own-data
   claim_en: The validation report counts, over ten reference parameters, 7 exact matches (70%), 2 partial
     (20%) and 1 complete miss (10%, radioactivity), and calls these counts descriptive only.
   claim_ru: Отчёт валидации насчитывает по десяти референсным параметрам 7 точных совпадений (70%), 2
@@ -20154,6 +20166,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-ecp-no-independent-convergence
+  tier: core
+  basis: own-data
   claim_en: The study states that its ECP counts do not establish independent convergence among the percipients.
   claim_ru: Исследование само заявляет, что его счёты по КП не доказывают независимой конвергенции перципиентов.
   type: null-result
@@ -20291,6 +20305,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-ecp-exact-without-reference-value
+  tier: core
+  basis: own-data
   claim_en: 'Three of the parameters scored exact (no own consciousness, non-terrestrial origin, courier)
     have no matching value in the disclosed reference table: the reference lists consciousness as "Not
     specified" and the creators as "no idea", and has no row for non-terrestrial origin or the courier.'
@@ -20363,6 +20379,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-ecp-scoring-post-hoc-no-baseline
+  tier: core
+  basis: own-data
   claim_en: The ten reference parameters were scored after the reference was disclosed, and no chance
     baseline for the response overlap is computed; the ECP protocol carries only an empty TP/FP/FN/TN
     template.
@@ -20893,6 +20911,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-ecp-hypothesis-generation-only
+  tier: core
+  basis: study-text
   claim_en: The validation report concludes that the session supports ECP as a structured hypothesis-generation
     tool within the ASRP framework, not as standalone validation.
   claim_ru: Отчёт валидации заключает, что сеанс поддерживает КП как структурированный инструмент генерации
@@ -21133,6 +21153,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-ai-siglip-crop-0-98
+  tier: core
+  basis: own-data
   claim_en: The SigLIP2 material-family step scores the artifact as Biological / Organic with 0.98 (best
     prompt "a coral or sea urchin fossil"); the control-test report states that this 0.98 was obtained
     on a cropped artifact image.
@@ -21203,6 +21225,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-ai-siglip-full-photo-0-89
+  tier: core
+  basis: own-data
   claim_en: On the full photograph the same material-family score is 0.8912, not 0.98; the headline 0.98
     is therefore a crop score.
   claim_ru: На полной фотографии тот же балл по семейству материала равен 0.8912, а не 0.98; значит, заголовочное
@@ -21415,6 +21439,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-ai-control-within-fossil-range
+  tier: core
+  basis: own-data
   claim_en: Against five similar echinoid fossils (mean 0.7320, SD 0.1738) the artifact has Z = 0.916
     (80th percentile) and is not statistically distinguishable from them; with the sixth fossil (thumbnail
     A6) Z = 0.617 (67th percentile).
@@ -21814,6 +21840,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-ai-control-neither-confirms-nor-excludes
+  tier: core
+  basis: own-data
   claim_en: 'The control test states that it neither confirms nor excludes anomalous origin: the artifact
     is visually consistent with, but not identical to, known echinoid fossils.'
   claim_ru: 'Контрольный тест заявляет, что он не подтверждает и не исключает аномальное происхождение:
@@ -21934,6 +21962,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-ai-lab-analysis-not-done
+  tier: core
+  basis: own-data
   claim_en: Laboratory analysis (SEM-EDS, XRF, gamma spectroscopy over time) is recommended as critical
     and has not been done; no such report is in the repository.
   claim_ru: Лабораторный анализ (SEM-EDS, XRF, гамма-спектроскопия во времени) рекомендован как критический
@@ -22715,6 +22745,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-prereg-none
+  tier: core
+  basis: study-text
   claim_en: 'The study is not preregistered: the OSF preregistration status reads "To be determined" and
     no registration ID is recorded in the repository.'
   claim_ru: 'Исследование не предрегистрировано: статус предрегистрации OSF — «To be determined», идентификатора
@@ -22872,6 +22904,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-no-patent-for-study
+  tier: core
+  basis: study-text
   claim_en: The study states that it has no patent filing; patents named elsewhere in the repository belong
     to sibling studies or are third-party patents under study.
   claim_ru: Исследование заявляет, что патентной заявки по нему нет; патенты, названные в репозитории,
@@ -23129,6 +23163,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-uap-publications-corpus-bruehl-transients-nuclear
+  tier: core
+  basis: source-text
   claim_en: Bruehl and Villarroel report that, on 2,718 days from 1949-11-19 to 1957-04-28, a transient
     in the first Palomar sky survey (POSS-I) was 45% more likely on dates within one day of an above-ground
     nuclear test (p = .008; relative risk 1.45, 95% CI 1.10-1.90).
@@ -23209,6 +23245,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0103
 - id: f-uap-publications-corpus-bruehl-transients-uap-count
+  tier: core
+  basis: source-text
   claim_en: Bruehl and Villarroel report that, on days with at least one transient, the number of transients
     rises with the number of independent UAP reports (p = 0.015); each extra UAP report goes with an 8.5%
     increase in the number of transients identified.
@@ -23286,6 +23324,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0103
 - id: f-uap-publications-corpus-bruehl-nuclear-uap-count
+  tier: core
+  basis: source-text
   claim_en: Bruehl and Villarroel report a small but significant association (p = .008) between nuclear
     testing and the number of UAP reports per date.
   claim_ru: Брюль и Вильярроэль сообщают малую, но значимую связь (p = 0,008) между ядерными испытаниями
@@ -23983,6 +24023,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0103
 - id: f-uap-publications-corpus-medina-light-pollution-fewer-reports
+  tier: core
+  basis: source-text
   claim_en: 'Medina, Brewer and Kirkpatrick report that more light pollution goes with fewer NUFORC reports:
     one standard deviation more light pollution gives a 7.7% decrease in the report rate (coefficient
     0.923, 95% credible range 0.899-0.947).'
@@ -24049,6 +24091,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0103
 - id: f-uap-publications-corpus-medina-air-traffic-military-more-reports
+  tier: core
+  basis: source-text
   claim_en: Medina, Brewer and Kirkpatrick report that more air traffic per square kilometre goes with
     more reports (coefficient 1.099, credibility 100%) and a larger share of military area goes with slightly
     more reports (1.013, credibility 92%, interval including 1).
@@ -24115,6 +24159,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0103
 - id: f-uap-publications-corpus-medina-cloud-cover-no-relationship
+  tier: core
+  basis: source-text
   claim_en: Medina, Brewer and Kirkpatrick find no credible relationship between cloud cover and the number
     of reports (coefficient 0.998; credibility 48% positive, 52% negative).
   claim_ru: Медина, Брюер и Киркпатрик не находят достоверной связи между облачностью и числом сообщений

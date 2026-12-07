@@ -15,6 +15,73 @@ thesis:
     по его собственной оценке результаты описательные, а не валидирующие: нет предрегистрации, патента,
     лабораторного анализа, а архивные треки фиксируют утверждения, но не валидируют их.'
   source_locator: README.md:39
+  context:
+    for:
+    - title: The preregistration revolution
+      doi: 10.1073/pnas.1708274114
+      year: 2018
+      relation: supports
+      note_en: Separates postdiction from prediction; supports reading post-hoc scoring of ten parameters as hypothesis generation only (abstract read).
+      note_ru: Разделяет постдикцию и предсказание; поддерживает чтение оценки десяти параметров постфактум как лишь генерации гипотез (читалась аннотация).
+    - title: An environmental analysis of public UAP sightings and sky view potential
+      doi: 10.1038/s41598-023-49527-x
+      year: 2023
+      relation: supports
+      note_en: Reports track opportunity to see and human air traffic, so unaided reports are weak evidence of anomaly (full text read).
+      note_ru: Сообщения следуют за возможностью видеть и за воздушным движением, поэтому сообщения без приборов — слабое свидетельство аномалии (читался полный текст).
+    - title: The Scientific Investigation of Unidentified Aerial Phenomena (UAP) Using Multimodal Ground-Based Observatories
+      doi: 10.1142/s2251171723400068
+      year: 2023
+      relation: supports
+      note_en: Argues for instrumented multimodal data rather than testimony, in line with the study listing lab analysis and controls as missing (abstract read).
+      note_ru: 'Выступает за приборные мультимодальные данные вместо свидетельств, что согласуется с перечнем отсутствующего в исследовании: лабораторный анализ и контроли (читалась аннотация).'
+    - title: 'Failing the Future: Three Unsuccessful Attempts to Replicate Bem''s ''Retroactive Facilitation of Recall'' Effect'
+      doi: 10.1371/journal.pone.0033423
+      year: 2012
+      relation: supports
+      note_en: Three preregistered replications of a psi result failed; supports caution toward unblinded, unregistered percipient matches (abstract read).
+      note_ru: Три предрегистрированных повтора психологического результата не удались; поддерживает осторожность к матчам перципиентов без ослепления и регистрации (читалась аннотация).
+    - title: 'Correcting the past: Failures to replicate psi'
+      doi: 10.1037/a0029709
+      year: 2012
+      relation: meta-analysis
+      note_en: Seven replication experiments (N = 3,289) and a meta-analysis of replications with mean d = 0.04 (abstract read).
+      note_ru: Семь повторных экспериментов (N = 3 289) и метаанализ повторов, средний d = 0,04 (читалась аннотация).
+    against:
+    - title: 'Remote Viewing: A 1974-2022 Systematic Review and Meta-Analysis'
+      doi: 10.31275/20232931
+      year: 2023
+      relation: meta-analysis
+      note_en: Reports average effect size 0.34 (CI 0.22-0.45) over 36 studies, against reading remote-viewing hits as chance (abstract read; authors are researchers of the field).
+      note_ru: Средний размер эффекта 0,34 (ДИ 0,22–0,45) по 36 исследованиям, что противоречит чтению попаданий как случайных (читалась аннотация; авторы работают в этой области).
+    - title: 'Anomalous Cognition: An Umbrella Review of the Meta-Analytic Evidence'
+      doi: 10.31156/jaex.23206
+      year: 2021
+      relation: meta-analysis
+      note_en: Umbrella review of 11 meta-analyses concluding that anomalous cognition seems possible (abstract read).
+      note_ru: Зонтичный обзор 11 метаанализов с выводом, что аномальное познание, по-видимому, возможно (читалась аннотация).
+    - title: 'Feeling the future: A meta-analysis of 90 experiments on the anomalous anticipation of random future events'
+      doi: 10.12688/f1000research.7177.2
+      year: 2015
+      relation: meta-analysis
+      note_en: Meta-analysis of 90 psi experiments by the original author and colleagues; counter-weight to the failed replications (abstract read; not independent of the original claim).
+      note_ru: Метаанализ 90 экспериментов по пси, выполненный автором оригинала и коллегами; противовес неудачным повторам (читалась аннотация; не независим от исходного утверждения).
+    - title: An Assessment of the Evidence for Psychic Functioning
+      doi: 10.30891/jopar.2018.03.10
+      year: 2019
+      relation: critiques
+      note_en: Argues the government-funded remote-viewing work established the phenomenon, which challenges a purely descriptive reading of ECP matches (abstract read).
+      note_ru: Утверждает, что финансируемые государством работы по дистанционному видению установили феномен, что оспаривает чисто описательное чтение совпадений КП (читалась аннотация).
+    - title: Follow-up on the U.S. Central Intelligence Agency's (CIA) remote viewing experiments
+      doi: 10.1002/brb3.3026
+      year: 2023
+      relation: critiques
+      note_en: Quasi-experiment with 347 and 287 participants; the first group was non-significant and the second reported significant hit rates (abstract read); mixed, so a weak counterpoint.
+      note_ru: Квазиэксперимент с 347 и 287 участниками; первая группа незначима, во второй сообщено о значимой доле попаданий (читалась аннотация); смешанный результат, слабый контраргумент.
+    summary_en: 'Independent literature on the study''s narrow, self-limiting thesis is thin: the supporting works are general methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science), and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by researchers of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.'
+    summary_ru: 'Независимой литературы по узкому самоограничивающему тезису исследования мало: поддерживающие работы — общие работы по методам и повторам (предрегистрация, неудачные повторы пси, анализ сообщений о наблюдениях, приборная наука о НАЯ), и ни одна не проверяет этот объект. Противоположные работы — метаанализы дистанционного видения и пси, в основном авторов из самой области, которые придали бы совпадениям КП больший вес, чем исследование. Независимых работ об UAP-FRAG-001, об оценке КП по поздно раскрытому референсу или о SigLIP2 на этом объекте не найдено.'
+    checked_by: agent:sonnet:run-uap-reverse-engineering-0801
+    checked_at: '2026-12-07'
 premises:
 - id: p-ecp-matches-descriptive
   claim_en: 'The single ECP session shows 7 of 10 reference parameters matching exactly, but this count
