@@ -157,7 +157,8 @@ def build(lang):
                   if en else
                   "Каждый рисунок, который отслеживает репозиторий, достижим со страниц: схемы, нарисованные для этих страниц, встроены в руководство, все остальные перечислены здесь, по одной строке на рисунок, по папкам-владельцам. "
                   "Рендеры одной и той же диаграммы в зеркальной папке (`mermaid/`) собраны в одну строку. Исходные фотографии в `data/raw/control-images/` это входные данные, а не рисунки, и здесь не перечислены."),
-        "cols": ("| Figure | What it shows | Files | Where shown |\n|---|---|---|---|" if en else "| Рисунок | Что показывает | Файлы | Где показан |\n|---|---|---|---|"),
+        # one entry per figure as a short list item, not a four-column table: it fits a phone screen
+        "cols": (("What it shows", "Files", "Where shown") if en else ("Что показывает", "Файлы", "Где показан")),
         "withheld": "withheld: names of private persons (privacy)" if en else "скрыто: имена частных лиц (конфиденциальность)",
     }
     H["withheld"] = "withheld: names of private persons" if en else "скрыто: имена частных лиц"
@@ -166,6 +167,10 @@ def build(lang):
     else:
         L += ["**[English](FIGURES.md) | Русский**", "", "[← Исследование по реверс-инжинирингу НАЯ](../README.ru.md) · [Индекс руководства](README.ru.md)", ""]
     L += ["# " + H["title"], "", H["intro"], ""]
+
+    def entry(name, shows, files, where):
+        c = H["cols"]
+        return "- **%s**<br>*%s:* %s<br>*%s:*<br>%s<br>*%s:* %s" % (name, c[0], shows, c[1], files, c[2], where)
     n_rows = 0
     n_withheld = 0
     for key, folders, t_en, t_ru in AREAS:
@@ -179,18 +184,18 @@ def build(lang):
                     groups.setdefault(stem, []).append(f)
         if not groups:
             continue
-        L += ["## " + (t_en if en else t_ru), "", H["cols"]]
+        L += ["## " + (t_en if en else t_ru), ""]
         for stem in sorted(groups, key=lambda k: str(k)):
             fl = sorted(groups[stem])
             links = ", ".join("[`%s`](%s)" % (f, rel(f)) for f in fl if not f.endswith(".mmd")) if False else None
             if isinstance(stem, tuple):
                 name = stem[1]
-                L.append("| `%s` | %s | `%s` | %s |" % (name, H["withheld"], fl[0], ("matrices redrawn anonymously: ECP agreement and validation figures" if en else "матрицы перерисованы анонимно: рисунки согласованности и валидации ECP")))
+                L.append(entry("`%s`" % name, H["withheld"], "`%s`" % fl[0], ("matrices redrawn anonymously: ECP agreement and validation figures" if en else "матрицы перерисованы анонимно: рисунки согласованности и валидации ECP")))
                 n_withheld += 1
                 n_rows += 1
                 continue
             if stem in WITHHELD_STEMS:
-                L.append("| `%s` | %s | %s | %s |" % (stem, H["withheld"], "<br>".join("`%s`" % f for f in fl), ("redrawn without names: Session Blinding Sequence, `blinding-sequence` figure" if en else "перерисовано без имён: рисунок «Кто что слышал перед ответом» (`blinding-sequence`)")))
+                L.append(entry("`%s`" % stem, H["withheld"], "<br>".join("`%s`" % f for f in fl), ("redrawn without names: Session Blinding Sequence, `blinding-sequence` figure" if en else "перерисовано без имён: рисунок «Кто что слышал перед ответом» (`blinding-sequence`)")))
                 n_withheld += 1
                 n_rows += 1
                 continue
@@ -213,7 +218,7 @@ def build(lang):
                 where = "[%s](%s.%s)" % (SHOWN_LINK[stem], SHOWN_LINK[stem], "md" if en else "ru.md")
             elif stem == "protocol_ai_1" or stem == "protocol_ai_retry_1":
                 where = "-"
-            L.append("| `%s` | %s | %s | %s |" % (stem, desc.replace("|", "/"), "<br>".join(links), where))
+            L.append(entry("`%s`" % stem, desc.replace("|", "/"), "<br>".join(links), where))
             n_rows += 1
         L.append("")
     L += ["## " + ("Not listed" if en else "Не перечислено"), "",

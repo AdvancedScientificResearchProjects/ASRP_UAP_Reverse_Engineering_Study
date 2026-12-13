@@ -59,13 +59,11 @@
 
 ### Связанные исследовательские репозитории
 
-| Репозиторий | Направление | Ссылка |
-|---|---|---|
-| **Исследование плазмы крови** (Hyperbolic Field Blood Plasma Study) | Свёртываемость плазмы | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **Сельскохозяйственное исследование** (Hyperbolic Field Agricultural Study) | Рост растений и семян | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Исследование кристаллов DAAT** (Hyperbolic Field DAAT Crystal Study) | Взаимодействие кристалл-человек | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) |
-| **Исследование дрожжей Saccharomyces** (Hyperbolic Field Saccharomyces Study) | Ферментация дрожжей | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study) |
-| **ASRP.art** | Искусство и сознание | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
+- *Репозиторий:* ****Исследование плазмы крови** (Hyperbolic Field Blood Plasma Study)**<br>*Направление:* Свёртываемость плазмы<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
+- *Репозиторий:* ****Сельскохозяйственное исследование** (Hyperbolic Field Agricultural Study)**<br>*Направление:* Рост растений и семян<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
+- *Репозиторий:* ****Исследование кристаллов DAAT** (Hyperbolic Field DAAT Crystal Study)**<br>*Направление:* Взаимодействие кристалл-человек<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)
+- *Репозиторий:* ****Исследование дрожжей Saccharomyces** (Hyperbolic Field Saccharomyces Study)**<br>*Направление:* Ферментация дрожжей<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study)
+- *Репозиторий:* **ASRP.art**<br>*Направление:* Искусство и сознание<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)
 
 ### Патентный портфель (родственные исследования, ссылки)
 

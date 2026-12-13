@@ -71,6 +71,17 @@ class MobileTest(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout[-1500:] + r.stderr[-1500:])
         self.assertEqual(before, {p: read(p) for p in twins}, "phone twins are stale: run tools/build_visuals.py and tools/build_diagrams.py")
 
+    def test_no_wide_tables_on_reader_pages(self):
+        """Tables of four or more columns do not fit a 390 px screen; they are lists of short entries
+        (tools/mobile_audit.py measures the rest in a browser at phone width)."""
+        for page in mobile_pictures.pages():
+            in_code = False
+            for n, line in enumerate(read(page).split("\n"), 1):
+                if line.startswith("```"):
+                    in_code = not in_code
+                if not in_code and re.match(r"^\|[\s:|-]+\|$", line):
+                    self.assertLessEqual(line.count("|") - 1, 3, "%s:%d: table wider than three columns" % (page, n))
+
     def test_markup_is_idempotent_and_keeps_alt(self):
         page = os.path.join(ROOT, "guide", "TRACKS.md")
         line = '<a href="assets/diagrams/tracks-map.en.svg"><img src="assets/diagrams/tracks-map.en.svg" width="100%" alt="a &quot;b&quot;"></a>'

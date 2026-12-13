@@ -59,13 +59,11 @@ No registration ID is recorded anywhere in the repository.
 
 ### Related Research Repositories
 
-| Repository | Direction | Link |
-|---|---|---|
-| **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **Hyperbolic Field Agricultural Study** | Plant & seed growth | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Hyperbolic Field DAAT Crystal Study** | Crystal-human interaction | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) |
-| **Hyperbolic Field Saccharomyces Study** | Yeast fermentation | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study) |
-| **ASRP.art** | Art & consciousness | [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
+- *Repository:* **Hyperbolic Field Blood Plasma Study**<br>*Direction:* Blood plasma coagulation<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
+- *Repository:* **Hyperbolic Field Agricultural Study**<br>*Direction:* Plant & seed growth<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
+- *Repository:* **Hyperbolic Field DAAT Crystal Study**<br>*Direction:* Crystal-human interaction<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)
+- *Repository:* **Hyperbolic Field Saccharomyces Study**<br>*Direction:* Yeast fermentation<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study)
+- *Repository:* **ASRP.art**<br>*Direction:* Art & consciousness<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)
 
 ### Patent Portfolio (sibling studies, listed as references)
 

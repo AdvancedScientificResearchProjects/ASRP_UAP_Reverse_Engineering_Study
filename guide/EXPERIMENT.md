@@ -12,18 +12,16 @@
 
 One object (`UAP-FRAG-001`), one percipient session, a <!--n:pipeline_stages-->10<!--/n-->-stage computer-vision pipeline and a control test. The numbers below are the previous README's table; the right-hand column says what kind of number each is.
 
-| Parameter | Value | Status |
-|---|---|---|
-| **Artifact ID** | `UAP-FRAG-001` | Active case |
-| **Primary ECP session** | `ECP-2026-04-04` | Completed |
-| **Recorded percipient reports** | 3 | Available |
-| **Verifiable reference parameters** | 10 | Validated (the Russian text says "compared") |
-| **Exact matches** | 7/10 | Descriptive |
-| **Partial or indirect matches** | 2/10 | Descriptive |
-| **Complete misses** | 1/10 | Descriptive |
-| **Repeated themes across all 3 responses** | 4 | Descriptive |
-| **Known methodological limitation** | Compromised blinding for 2 later percipients | Critical |
-| **Protocol version** | 2.0 | Synchronized |
+- *Parameter:* **Artifact ID**<br>*Value:* `UAP-FRAG-001`<br>*Status:* Active case
+- *Parameter:* **Primary ECP session**<br>*Value:* `ECP-2026-04-04`<br>*Status:* Completed
+- *Parameter:* **Recorded percipient reports**<br>*Value:* 3<br>*Status:* Available
+- *Parameter:* **Verifiable reference parameters**<br>*Value:* 10<br>*Status:* Validated (the Russian text says "compared")
+- *Parameter:* **Exact matches**<br>*Value:* 7/10<br>*Status:* Descriptive
+- *Parameter:* **Partial or indirect matches**<br>*Value:* 2/10<br>*Status:* Descriptive
+- *Parameter:* **Complete misses**<br>*Value:* 1/10<br>*Status:* Descriptive
+- *Parameter:* **Repeated themes across all 3 responses**<br>*Value:* 4<br>*Status:* Descriptive
+- *Parameter:* **Known methodological limitation**<br>*Value:* Compromised blinding for 2 later percipients<br>*Status:* Critical
+- *Parameter:* **Protocol version**<br>*Value:* 2.0<br>*Status:* Synchronized
 
 <div align="center">
 <a href="assets/diagrams/ecp-validation.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ecp-validation-mobile.en.svg"><img src="assets/diagrams/ecp-validation.en.svg" width="100%" alt="Ten reference parameters in rows against three percipients P1 to P3: exact, partial, incorrect or no data, with a summary per row. Seven of ten parameters have an exact match, two partial, one miss (variable radioactivity, not detected). Descriptive only because blinding was compromised for P2 and P3."></picture></a>
@@ -37,14 +35,12 @@ Ten reference parameters in rows, three percipient columns P1 to P3 (exact, part
 
 **Key metrics.**
 
-| Metric | Value | Interpretation |
-|---|---|---|
-| **Percipient count** | 3 | Small exploratory session |
-| **All-response repeated themes** | 4 | Beacon-like function, larger system, no consciousness, non-terrestrial origin |
-| **Exact-or-partial coverage** | 9/10 | Broad descriptive overlap with disclosed reference |
-| **Direct contradiction count** | 1 | Flight vs stationary placement |
-| **Undetected reference property** | 1 | Variable radioactivity |
-| **Later percipients with compromised blinding** | 2/3 | Limits independent interpretation |
+- *Metric:* **Percipient count**<br>*Value:* 3<br>*Interpretation:* Small exploratory session
+- *Metric:* **All-response repeated themes**<br>*Value:* 4<br>*Interpretation:* Beacon-like function, larger system, no consciousness, non-terrestrial origin
+- *Metric:* **Exact-or-partial coverage**<br>*Value:* 9/10<br>*Interpretation:* Broad descriptive overlap with disclosed reference
+- *Metric:* **Direct contradiction count**<br>*Value:* 1<br>*Interpretation:* Flight vs stationary placement
+- *Metric:* **Undetected reference property**<br>*Value:* 1<br>*Interpretation:* Variable radioactivity
+- *Metric:* **Later percipients with compromised blinding**<br>*Value:* 2/3<br>*Interpretation:* Limits independent interpretation
 
 The current Track 1 material is strongest where it separates raw percipient records, descriptive overlap analysis, and later validation against disclosed reference data.
 
@@ -86,15 +82,13 @@ The two matrices of the previous README (`charts/ecp_response_agreement_matrix.s
 
 **Working hypotheses.** The previous README labels each hypothesis; the last column says how to read it.
 
-| Hypothesis | Status in the previous README | Basis | Reading here |
-|---|---|---|---|
-| **Artifact functions as a signal or navigation component** | Supported | Repeated in all 3 responses; exact or partial match to reference | Overlap only; blinding was compromised for 2 of 3, so "supported" is not independent support |
-| **Artifact is part of a larger system** | Repeated in all responses | Exact match in all 3 responses | Repeated theme, descriptive |
-| **Artifact is a non-autonomous tool** | Repeated in all responses | Exact match in all 3 responses | Repeated theme, descriptive |
-| **Artifact origin is non-terrestrial** | Repeated theme | Present in all 3 responses, but with divergent details | Details diverge; no independent evidence |
-| **Material is non-standard and mineral-like** | Partial support | Broad overlap only; precise "biometal" identification absent | Partial; the AI result points to a fossil-like look |
-| **Artifact relates to temporal navigation** | Weak indirect support | Present only in one percipient's wording | One wording; the origin category rests on a single phrase |
-| **Artifact has detectable radioactivity via ECP** | Not supported | No percipient detected it | Not supported |
+- *Hypothesis:* **Artifact functions as a signal or navigation component**<br>*Status in the previous README:* Supported<br>*Basis:* Repeated in all 3 responses; exact or partial match to reference<br>*Reading here:* Overlap only; blinding was compromised for 2 of 3, so "supported" is not independent support
+- *Hypothesis:* **Artifact is part of a larger system**<br>*Status in the previous README:* Repeated in all responses<br>*Basis:* Exact match in all 3 responses<br>*Reading here:* Repeated theme, descriptive
+- *Hypothesis:* **Artifact is a non-autonomous tool**<br>*Status in the previous README:* Repeated in all responses<br>*Basis:* Exact match in all 3 responses<br>*Reading here:* Repeated theme, descriptive
+- *Hypothesis:* **Artifact origin is non-terrestrial**<br>*Status in the previous README:* Repeated theme<br>*Basis:* Present in all 3 responses, but with divergent details<br>*Reading here:* Details diverge; no independent evidence
+- *Hypothesis:* **Material is non-standard and mineral-like**<br>*Status in the previous README:* Partial support<br>*Basis:* Broad overlap only; precise "biometal" identification absent<br>*Reading here:* Partial; the AI result points to a fossil-like look
+- *Hypothesis:* **Artifact relates to temporal navigation**<br>*Status in the previous README:* Weak indirect support<br>*Basis:* Present only in one percipient's wording<br>*Reading here:* One wording; the origin category rests on a single phrase
+- *Hypothesis:* **Artifact has detectable radioactivity via ECP**<br>*Status in the previous README:* Not supported<br>*Basis:* No percipient detected it<br>*Reading here:* Not supported
 
 The report calls ECP "a structured hypothesis-generation tool within the ASRP research framework, not standalone validation".
 
@@ -104,12 +98,10 @@ A <!--n:pipeline_stages-->10<!--/n-->-stage pipeline (`pipeline/`) runs on one p
 
 **Key AI findings.**
 
-| Finding | Confidence | Method | Report |
-|---|---|---|---|
-| Biological/coral material family | 0.98 sigmoid (cropped image) | SigLIP2 | [AI-2026-04-07-001](../reports/ai_reports/AI-2026-04-07-001.md) |
-| Sea urchin fossil (Cidaridae) visual match | High | LLM visual | [AI-2026-04-07-001-llm](../reports/ai_reports/AI-2026-04-07-001-llm-visual.md) |
-| No surface anomalies detected | Expected | EfficientAD + CLIP | [AI-2026-04-07-001](../reports/ai_reports/AI-2026-04-07-001.md) |
-| Converges with ECP data ("coral-like") | Cross-method | AI + ECP | [Cross-comparison](../analysis/cross_comparison.md) |
+- *Finding:* **Biological/coral material family**<br>*Confidence:* 0.98 sigmoid (cropped image)<br>*Method:* SigLIP2<br>*Report:* [AI-2026-04-07-001](../reports/ai_reports/AI-2026-04-07-001.md)
+- *Finding:* **Sea urchin fossil (Cidaridae) visual match**<br>*Confidence:* High<br>*Method:* LLM visual<br>*Report:* [AI-2026-04-07-001-llm](../reports/ai_reports/AI-2026-04-07-001-llm-visual.md)
+- *Finding:* **No surface anomalies detected**<br>*Confidence:* Expected<br>*Method:* EfficientAD + CLIP<br>*Report:* [AI-2026-04-07-001](../reports/ai_reports/AI-2026-04-07-001.md)
+- *Finding:* **Converges with ECP data ("coral-like")**<br>*Confidence:* Cross-method<br>*Method:* AI + ECP<br>*Report:* [Cross-comparison](../analysis/cross_comparison.md)
 
 > **Limitation:** RGB analysis cannot determine chemical composition, alloy type, or radioactivity. See [AI Protocol v3.1](../experiments/protocol_ai.md#limitations--ограничения).
 
