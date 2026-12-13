@@ -2,7 +2,13 @@
 
 <div align="center">
 
-<img src="guide/assets/banner/hero-banner.en.svg" width="100%" alt="UAP Reverse Engineering Study: a hub of eleven numbered tracks around one centre, gold for the one experiment, teal for archives, violet for analysis layers, blue for the catalog; three computed figures: tracks and files, one session with three percipients, blinding compromised for two of three (generated illustration)">
+<picture><source media="(max-width: 600px)" srcset="guide/assets/banner/hero-banner-mobile.en.svg"><img src="guide/assets/banner/hero-banner.en.svg" width="100%" alt="UAP Reverse Engineering Study: a hub of eleven numbered tracks around one centre, gold for the one experiment, teal for archives, violet for analysis layers, blue for the catalog; three computed figures: tracks and files, one session with three percipients, blinding compromised for two of three (generated illustration)"></picture>
+
+<details><summary>Figure description</summary>
+
+Generated illustration, not a screenshot. A central hub with 11 numbered dots for the 11 tracks: gold for the one experiment (Track 1), teal for archives of external material, violet for analysis layers, blue for the literature catalog. Title, and three figures computed from the repository: 11 tracks and 1517 files, one percipient session with 3 percipients, blinding compromised for 2 of 3.
+
+</details>
 
 # UAP REVERSE ENGINEERING STUDY
 
@@ -94,7 +100,13 @@ Full page: [The study](guide/STUDY.md)
 
 <!-- excerpt TRACKS 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/tracks-map.en.svg"><img src="guide/assets/diagrams/tracks-map.en.svg" width="100%" alt="Eleven track cards in four kinds. Experiment: Track 1, the artifact UAP-FRAG-001 with one session of three percipients. Archives of external material: Tracks 2, 3, 4, 10 and 11. Analysis layers: Tracks 5, 6, 7 and 8. Catalog: Track 9. Each card carries a state word."></a>
+<a href="guide/assets/diagrams/tracks-map.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/tracks-map-mobile.en.svg"><img src="guide/assets/diagrams/tracks-map.en.svg" width="100%" alt="Eleven track cards in four kinds. Experiment: Track 1, the artifact UAP-FRAG-001 with one session of three percipients. Archives of external material: Tracks 2, 3, 4, 10 and 11. Analysis layers: Tracks 5, 6, 7 and 8. Catalog: Track 9. Each card carries a state word."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Eleven track cards in four kinds. Experiment (gold): Track 1, the artifact UAP-FRAG-001 with one percipient session of 3 percipients, 3 AI reports and a 10-stage vision pipeline. Archives of external material (teal): Track 2 Lazar (26 transcripts), Track 3 Chernobrov (22), Track 4 Dubna, Track 10 Gershtein (62), Track 11 PURSUE (225 records, 284 transcripts). Analysis layers (violet): Track 5 OSINT method, Track 6 people, Track 7 corporate, Track 8 synthesis. Catalog (blue): Track 9 literature. Every card ends with a state word.
+
+</details>
 </div>
 
 | Track | Subject | Status | Lead file |
@@ -138,7 +150,13 @@ One object (`UAP-FRAG-001`), one percipient session, a <!--n:pipeline_stages-->1
 | **Protocol version** | 2.0 | Synchronized |
 
 <div align="center">
-<a href="guide/assets/diagrams/ecp-validation.en.svg"><img src="guide/assets/diagrams/ecp-validation.en.svg" width="100%" alt="Ten reference parameters in rows against three percipients P1 to P3: exact, partial, incorrect or no data, with a summary per row. Seven of ten parameters have an exact match, two partial, one miss (variable radioactivity, not detected). Descriptive only because blinding was compromised for P2 and P3."></a>
+<a href="guide/assets/diagrams/ecp-validation.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/ecp-validation-mobile.en.svg"><img src="guide/assets/diagrams/ecp-validation.en.svg" width="100%" alt="Ten reference parameters in rows against three percipients P1 to P3: exact, partial, incorrect or no data, with a summary per row. Seven of ten parameters have an exact match, two partial, one miss (variable radioactivity, not detected). Descriptive only because blinding was compromised for P2 and P3."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Ten reference parameters in rows, three percipient columns P1 to P3 (exact, partial, incorrect, no data) and a summary. Beacon: 2 exact, 1 partial. System: 3 exact. No consciousness: 3 exact. Terrain: 1 exact. Non-terrestrial: 3 exact. Stationary: 1 incorrect. Temporal navigation: 1 indirect. Biometal: 3 partial. Variable radioactivity: not detected. Courier: 2 exact. Totals: 7 of 10 with an exact match, 2 partial, 1 miss. Descriptive only because blinding was compromised.
+
+</details>
 </div>
 
 **Key metrics.**
@@ -181,7 +199,13 @@ A <!--n:pipeline_stages-->10<!--/n-->-stage pipeline (`pipeline/`) runs on one p
 **The 0.98 is a crop score; the full photograph scores 0.89.** The 0.98 belongs to the cropped artifact image at pipeline stage 5. The control test of 2026-04-09 (`reports/ai_reports/AI-2026-04-09-control-test.md`) re-scored the full photograph: <!--n:score_full4-->0.8912<!--/n-->. It compared the artifact with <!--n:control_images-->13<!--/n--> control images in three groups (similar echinoid fossils, dissimilar biological specimens, non-biological objects). Against the <!--n:control_n_similar-->5<!--/n--> similar fossils (mean <!--n:fossil_mean-->0.7320<!--/n-->, standard deviation <!--n:fossil_std-->0.1738<!--/n-->) the artifact has Z = <!--n:fossil_z-->0.916<!--/n-->, the <!--n:fossil_pct-->80<!--/n-->th percentile, so it is not statistically distinguishable from them; the nearest dark fossil scores <!--n:score_nearest_fossil-->0.9870<!--/n-->, above the artifact. It lies far above the negative controls (maximum <!--n:score_max_negative-->0.023<!--/n-->). The test lists five limitations (small sample, mixed image sources, no identical-condition controls, one model, RGB only) and ends: "The control test neither confirms nor excludes anomalous origin." Laboratory analysis (SEM-EDS, XRF, gamma spectroscopy) is recommended and not in the repository.
 
 <div align="center">
-<a href="guide/assets/diagrams/ai-control.en.svg"><img src="guide/assets/diagrams/ai-control.en.svg" width="100%" alt="Dot plot of the SigLIP2 bio/organic score from 0 to 1: the artifact's cropped image at 0.98, a different input, and its full photograph at 0.89 inside the band of the mean of five similar fossils plus or minus one standard deviation; similar fossils A1 to A6, dissimilar biological B1 to B5 and non-biological C1 and C2 below."></a>
+<a href="guide/assets/diagrams/ai-control.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/ai-control-mobile.en.svg"><img src="guide/assets/diagrams/ai-control.en.svg" width="100%" alt="Dot plot of the SigLIP2 bio/organic score from 0 to 1: the artifact's cropped image at 0.98, a different input, and its full photograph at 0.89 inside the band of the mean of five similar fossils plus or minus one standard deviation; similar fossils A1 to A6, dissimilar biological B1 to B5 and non-biological C1 and C2 below."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Dot plot of the SigLIP2 bio/organic score from 0 to 1 in five lanes. Artifact, cropped photo from pipeline stage 5: 0.98, a different input. Artifact, full photograph from the control test: 0.89. Similar fossils A1 to A6 range from 0.44 to 0.996, the nearest dark fossil scores 0.9870. Dissimilar biological specimens score up to 0.209; non-biological controls up to 0.0226. A band marks the mean of the five similar fossils, 0.7320, plus or minus one standard deviation, 0.1738; the full photo lies inside it (Z=0.916). The test neither confirms nor excludes anomalous origin.
+
+</details>
 </div>
 
 The previous README states the visual finding as "Biological/coral material family" with confidence 0.98 and says the AI result "converges" with the percipients' "coral-like"; given the blinding and the control test, read both as description of appearance, not as evidence of origin or composition.
@@ -195,7 +219,13 @@ Full page: [Track 1: the experiment](guide/EXPERIMENT.md)
 
 <!-- excerpt EVIDENCE 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/claimed-vs-shown.en.svg"><img src="guide/assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Eight rows: ECP session (claimed: function, system, material identified; shown: 7 of 10 parameters match, descriptive only, blinding compromised for 2 of 3; partly), reference object (claimed only), AI visual result (0.98 is a crop score, the full photo scores 0.89; partly), lab analysis (absent), archives 2, 3 and 10 (claims recorded), outreach nodes (claimed only, graph JSON), patent (absent), course (not live)."></a>
+<a href="guide/assets/diagrams/claimed-vs-shown.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/claimed-vs-shown-mobile.en.svg"><img src="guide/assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Eight rows: ECP session (claimed: function, system, material identified; shown: 7 of 10 parameters match, descriptive only, blinding compromised for 2 of 3; partly), reference object (claimed only), AI visual result (0.98 is a crop score, the full photo scores 0.89; partly), lab analysis (absent), archives 2, 3 and 10 (claims recorded), outreach nodes (claimed only, graph JSON), patent (absent), course (not live)."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Eight rows, left to right: topic, what is claimed, what the repository shows, a state word. ECP session: 7 of 10 reference parameters match, descriptive only; blinding compromised for 2 of 3; no chance baseline; Reference object: Reference statements of the Program Director; no SEM, XRF or gamma report is committed; AI visual result: 0.98 is a crop score; the full photo scores 0.89, inside the fossil range; neither confirms nor excludes anomalous origin; Lab analysis: Recommended in the control-test report; no laboratory result in the repository; Archives 2, 3, 10: Testimony and interviews recorded as claims; no physical material in public hands; Outreach nodes: Only in the graph JSON; no letter, reply or date in the corpus; Patent: README: no patent filing; the oncology text is a book speculation; Course: Described as in development, pending course-page confirmation; no date, no credential
+
+</details>
 </div>
 
 The one experiment in this study gives a **descriptive overlap**, not a validation: <!--n:ref_exact-->7<!--/n--> of <!--n:ref_params-->10<!--/n--> reference parameters match, <!--n:ref_partial-->2<!--/n--> partly and <!--n:ref_miss-->1<!--/n--> not at all, while blinding was compromised for <!--n:blinded_compromised_n-->2<!--/n--> of <!--n:percipient_reports-->3<!--/n--> percipients and there is no chance baseline. The AI pipeline classifies the artifact photo as looking like a fossil: the headline 0.98 is a crop score, the full photo scores 0.89 and sits inside the range of real echinoid fossils. The ten other tracks record claims and public records; none of that is validated here. The repository's own words for the limit: the control test "neither confirms nor excludes anomalous origin"; the ECP is "a structured hypothesis-generation tool", not validation.
@@ -212,7 +242,13 @@ Full page: [Evidence](guide/EVIDENCE.md)
 
 <!-- excerpt ECOSYSTEM 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/ecosystem-claims.en.svg"><img src="guide/assets/diagrams/ecosystem-claims.en.svg" width="100%" alt="Top: the stated loop in five boxes, research, repository, UAP course in development, engineering-education license, patron and investment income; the repository does not claim the course is live (it states: in development, pending course-page confirmation). Bottom left: sibling studies and patents listed as references, no patent filing for this study. Bottom right, dashed: claims found only in the graph JSON (DoE and Los Alamos first reader, Stanford, NCI SBIR, Cortical Labs, Boeing, labelled illustrative) with no letter, reply or date in the corpus."></a>
+<a href="guide/assets/diagrams/ecosystem-claims.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/ecosystem-claims-mobile.en.svg"><img src="guide/assets/diagrams/ecosystem-claims.en.svg" width="100%" alt="Top: the stated loop in five boxes, research, repository, UAP course in development, engineering-education license, patron and investment income; the repository does not claim the course is live (it states: in development, pending course-page confirmation). Bottom left: sibling studies and patents listed as references, no patent filing for this study. Bottom right, dashed: claims found only in the graph JSON (DoE and Los Alamos first reader, Stanford, NCI SBIR, Cortical Labs, Boeing, labelled illustrative) with no letter, reply or date in the corpus."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Three blocks. Top: the stated commercialization loop in the README as five connected boxes: research, repository, UAP course in development, engineering-education license, patron and investment income; the repository does not claim the course is live (it states: in development, pending course-page confirmation). Bottom left: sibling studies and patents listed as ecosystem references, with no patent filing for this study. Bottom right, dashed: claims that exist only in the graph JSON (DoE and Los Alamos first reader, Stanford admin handoff, NCI SBIR submission, Cortical Labs negotiations, Boeing about 40 million dollars a year, labelled illustrative) with no letter, reply or date in the corpus.
+
+</details>
 </div>
 
 ASRP's UAP-reverse-engineering research is paired with an **educational program** at the **Arcanum-12 platform** ([`https://arcanum12th.education`](https://arcanum12th.education)). A dedicated **UAP reverse-engineering course** is in development — status: pending course-page confirmation. The educational program is **part of the project commercialization model**: research → repository → course → engineering-education license → bundled microelectronics + embedded-systems courses → advanced UAP reverse-engineering materials. Patron and investment income closes the loop, sustaining the research-and-publication pipeline.

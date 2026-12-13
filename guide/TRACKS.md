@@ -11,7 +11,13 @@
 ## Eleven tracks
 
 <div align="center">
-<a href="assets/diagrams/tracks-map.en.svg"><img src="assets/diagrams/tracks-map.en.svg" width="100%" alt="Eleven track cards in four kinds. Experiment: Track 1, the artifact UAP-FRAG-001 with one session of three percipients. Archives of external material: Tracks 2, 3, 4, 10 and 11. Analysis layers: Tracks 5, 6, 7 and 8. Catalog: Track 9. Each card carries a state word."></a>
+<a href="assets/diagrams/tracks-map.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/tracks-map-mobile.en.svg"><img src="assets/diagrams/tracks-map.en.svg" width="100%" alt="Eleven track cards in four kinds. Experiment: Track 1, the artifact UAP-FRAG-001 with one session of three percipients. Archives of external material: Tracks 2, 3, 4, 10 and 11. Analysis layers: Tracks 5, 6, 7 and 8. Catalog: Track 9. Each card carries a state word."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Eleven track cards in four kinds. Experiment (gold): Track 1, the artifact UAP-FRAG-001 with one percipient session of 3 percipients, 3 AI reports and a 10-stage vision pipeline. Archives of external material (teal): Track 2 Lazar (26 transcripts), Track 3 Chernobrov (22), Track 4 Dubna, Track 10 Gershtein (62), Track 11 PURSUE (225 records, 284 transcripts). Analysis layers (violet): Track 5 OSINT method, Track 6 people, Track 7 corporate, Track 8 synthesis. Catalog (blue): Track 9 literature. Every card ends with a state word.
+
+</details>
 </div>
 
 | Track | Subject | Status | Lead file |
@@ -66,7 +72,13 @@ Research corpus of **Vadim Chernobrov** (Kosmopoisk) on **time-machine experimen
 ASRP.media interview with an anonymised high-ranking representative of the **Joint Institute for Nuclear Research (JINR)**, recorded **28 September 2021** and published **9 December 2025**. The track contains the raw audio transcript, verbatim EN/RU published text, a master claims table, fact-checked JINR history, the **Russia + USA equal-partner collaboration line (JINR Dubna ↔ LLNL, *Phys. Rev. C* 69, 021601(R) 2004)**, Superheavy Elements Factory (2020) data, the BN-800 / MOX analogy, the Kazakhstan-geology hypothesis framing, the Soviet-era UAP-research context (SETKA-AN / SETKA-MO), and **9 visual diagrams** (role split, detective board, synthesis flow, USA timeline, claim vs. reality, Kazakhstan hotspots, connection graph, 1989–2026 timeline, USSR aerospace map).
 
 <div align="center">
-<img src="assets/diagrams/detective-board.en.svg" width="100%" alt="Element 115 detective board preview">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/detective-board-mobile.en.svg"><img src="assets/diagrams/detective-board.en.svg" width="100%" alt="Element 115 detective board preview"></picture>
+
+<details><summary>Figure description</summary>
+
+Board of people, places, evidence and red flags. Lazar alleges S-4 and claims in 1989 that element 115 is stable fuel; that claim fails against reality because no stable isotope was observed and only single atoms with sub-second life exist. LLNL ships an americium-243 target to JINR Dubna, which supplies a calcium-48 beam; both feed the Phys. Rev. C 69, 021601(R) paper of 2 February 2004 and the result moscovium, Z = 115, named by IUPAC on 28 November 2016. GSI and Lund confirmed it independently in August 2013. A second thread links Banchenko, ASRP.media, the 2021 interview published in December 2025, and a LinkedIn engagement by Cardillo in April 2026.
+
+</details>
 <br><sub>Original figure: <a href="../dubna-element-115-analysis/diagrams/rendered/detective_board.png"><code>dubna-element-115-analysis/diagrams/rendered/detective_board.png</code></a></sub>
 </div>
 
@@ -113,7 +125,13 @@ US Department of War **PURSUE Release 01** (8 May 2026, war.gov/UFO) — 161 dec
 **Lead file:** [`osint-intelligence-analysis/README.md`](../osint-intelligence-analysis/README.md)
 
 <div align="center">
-<img src="assets/diagrams/validation-pipeline.en.svg" width="100%" alt="OSINT validation pipeline">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/validation-pipeline-mobile.en.svg"><img src="assets/diagrams/validation-pipeline.en.svg" width="100%" alt="OSINT validation pipeline"></picture>
+
+<details><summary>Figure description</summary>
+
+Method scheme, top to bottom. Seven steps in a chain: parameter isolation, threshold search, temporal structure, multi-channel verification, scaling, modelling, hypothesis crash-test. They lead to a gate of five acceptance criteria: reproducible, has threshold, has signature, scales, does not fit the existing model. If all five hold the outcome is a new physical regime. The gate also rejects three failure modes: a single strange signal, ignored noise and artifacts, mixed processes.
+
+</details>
 <br><sub>Original figure: <a href="../osint-intelligence-analysis/diagrams/rendered/validation_pipeline.png"><code>osint-intelligence-analysis/diagrams/rendered/validation_pipeline.png</code></a></sub>
 </div>
 
@@ -133,7 +151,13 @@ Cluster of **eleven (11) US scientists** at top national laboratories — nuclea
 **Lead file:** [`people-analysis/README.md`](../people-analysis/README.md). The per-person files are not summarised on these pages (private-person content). The FBI date comes from a single-author YouTube recap; the track's own README grades that provenance and attributes none of the cases to UAP-related activity.
 
 <div align="center">
-<img src="assets/diagrams/cluster-map.en.svg" width="100%" alt="People analysis, institutional cluster map">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/cluster-map-mobile.en.svg"><img src="assets/diagrams/cluster-map.en.svg" width="100%" alt="People analysis, institutional cluster map"></picture>
+
+<details><summary>Figure description</summary>
+
+Eight institutions on the left, eleven numbered cases on the right, persons not named. Los Alamos: cases 1 (disappeared June 2025) and 2 (disappeared May 2025). NASA JPL: case 3 (disappeared 2025), cases 4 and 5 (died, unclear). AFRL: case 6 (disappeared February 2026). MIT Plasma Science and Fusion Center: case 7 (killed, suspect, December 2025). Caltech: case 8 (shot at home, February 2026). Kansas City National Security Campus: case 9 (disappeared 2025). Institute For Exotic Sciences, Alabama: case 10 (died, unclear, 2022). Novarti, Massachusetts: case 11 (found dead in a lake).
+
+</details>
 <br><sub>Original figure: <a href="../people-analysis/diagrams/rendered/institutional_cluster_map.png"><code>people-analysis/diagrams/rendered/institutional_cluster_map.png</code></a></sub>
 </div>
 
@@ -146,7 +170,13 @@ Public-source corporate-economic analysis of the defense-prime contractor conste
 **Lead file:** [`corporate-economic-analysis/README.md`](../corporate-economic-analysis/README.md)
 
 <div align="center">
-<img src="assets/diagrams/s4-contractor-bridge.en.svg" width="100%" alt="Lazar S-4 contractor bridge">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/s4-contractor-bridge-mobile.en.svg"><img src="assets/diagrams/s4-contractor-bridge.en.svg" width="100%" alt="Lazar S-4 contractor bridge"></picture>
+
+<details><summary>Figure description</summary>
+
+Graph. Three testimony sources of Track 2 (KLAS-TV 1989, Lazar Tape 1991, JRE 2019 and 2025) name EG&amp;G Special Projects as Lazar's employer. EG&amp;G was acquired by URS (2002), URS by AECOM (2014), and Amentum was spun off from AECOM (2020). Two hypotheses are linked to the graph: EG&amp;G as S-4 contractor (single source, Lazar) and Amentum as EG&amp;G successor (documented). Track 7 groups Amentum and EG&amp;G.
+
+</details>
 <br><sub>Original figure: <a href="../corporate-economic-analysis/diagrams/rendered/lazar_s4_contractor_bridge.png"><code>corporate-economic-analysis/diagrams/rendered/lazar_s4_contractor_bridge.png</code></a></sub>
 </div>
 
@@ -157,7 +187,13 @@ The track does not assert that any named company performed UAP reverse engineeri
 v4 introduces an explicit cross-archive **closed-loop reading** — Lazar (Track 2) → Element 115 fuel claim → JINR-LLNL synthesis (Track 4) → LLNL operator-consortium → Amentum (Track 7) → EG&G (Lazar's stated employer). The reading is a hypothesis-space mapping, not an institutional-pipeline claim. See [`corporate-economic-analysis/analysis/fuel-supply-chain-hypothesis.md`](../corporate-economic-analysis/analysis/fuel-supply-chain-hypothesis.md).
 
 <div align="center">
-<img src="assets/diagrams/fuel-loop.en.svg" width="100%" alt="Fuel-supply-chain closed loop">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/fuel-loop-mobile.en.svg"><img src="assets/diagrams/fuel-loop.en.svg" width="100%" alt="Fuel-supply-chain closed loop"></picture>
+
+<details><summary>Figure description</summary>
+
+Graph around one hypothesis. Lazar names EG&amp;G as employer and element 115 as the S-4 reactor fuel. Element 115 (moscovium) was synthesised in 2003 and 2004 by JINR Dubna with an americium-243 target from LLNL, documented in Phys. Rev. C 69 (2004). LLNS LLC operates LLNL and Amentum is a consortium member. EG&amp;G (1947) became URS (2002), AECOM (2014) and Amentum, which closes the loop back to EG&amp;G. Confidence grades are the original figure's.
+
+</details>
 <br><sub>Original figure: <a href="../corporate-economic-analysis/diagrams/rendered/dubna_lazar_amentum_llnl_fuel_loop.png"><code>corporate-economic-analysis/diagrams/rendered/dubna_lazar_amentum_llnl_fuel_loop.png</code></a></sub>
 </div>
 
@@ -168,14 +204,26 @@ Subjects that span more than one track are kept at the **root-repository level**
 - **[Cross-archive synthesis](../analysis/cross-archive-synthesis.md)**: documented and contested overlaps between Lazar / Chernobrov / Dubna on three themes: element 115 / Moscovium, gravity-and-space-time, and Soviet aerospace lineage. Visual: redrawn below.
 
 <div align="center">
-<img src="assets/diagrams/cross-archive-links.en.svg" width="100%" alt="cross archive links">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/cross-archive-links-mobile.en.svg"><img src="assets/diagrams/cross-archive-links.en.svg" width="100%" alt="cross archive links"></picture>
+
+<details><summary>Figure description</summary>
+
+Graph of five archives (Lazar, Chernobrov, Dubna, PURSUE R01 and R02, Gershtein) and five themes: element 115 and moscovium, time and space-time, Soviet aerospace lineage, US federal disclosure lineage, plasma phenomena in the US, UK and USSR. Solid thick edges link items inside one archive; labelled dashed edges link archive items to themes and to items of other archives. The links are the synthesis page's own thematic readings.
+
+</details>
 <br><sub>Original figure: <a href="../charts/mermaid/cross_archive_links.png"><code>charts/mermaid/cross_archive_links.png</code></a></sub>
 </div>
 
 - **[UAP origin taxonomy](../analysis/uap-taxonomy.md)**: Denis Banchenko's 3-category origin framework (interstellar / parallel-reality / temporal) and how each archive maps onto it; the ECP artifact under study (Track 1) is tentatively placed in the temporal category as a working hypothesis. Visual: redrawn below. The taxonomy calls itself a vocabulary, not a research finding.
 
 <div align="center">
-<img src="assets/diagrams/uap-taxonomy.en.svg" width="100%" alt="uap taxonomy">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/uap-taxonomy-mobile.en.svg"><img src="assets/diagrams/uap-taxonomy.en.svg" width="100%" alt="uap taxonomy"></picture>
+
+<details><summary>Figure description</summary>
+
+Tree. The base term UAP, with the AIT framing, splits into three origin categories: interstellar, parallel-reality and temporal. Interstellar maps to the Lazar archive and partially to the Dubna archive (element-115 narrative only). Parallel-reality maps to Chernobrov anomalous-zone field work. Temporal maps to Chernobrov time-machine experiments and to the ECP artifact as a working hypothesis.
+
+</details>
 <br><sub>Original figure: <a href="../charts/mermaid/uap_taxonomy.png"><code>charts/mermaid/uap_taxonomy.png</code></a></sub>
 </div>
 

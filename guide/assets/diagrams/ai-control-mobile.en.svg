@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 872" width="420" height="872" role="img" aria-labelledby="t d">
+<title id="t">SigLIP2: the 0.98 is a crop score, the full photo scores 0.89</title>
+<desc id="d">Dot plot of the SigLIP2 bio/organic score from 0 to 1 in five lanes. Artifact, cropped photo from pipeline stage 5: 0.98, a different input. Artifact, full photograph from the control test: 0.89. Similar fossils A1 to A6 range from 0.44 to 0.996, the nearest dark fossil scores 0.9870. Dissimilar biological specimens score up to 0.209; non-biological controls up to 0.0226. A band marks the mean of the five similar fossils, 0.7320, plus or minus one standard deviation, 0.1738; the full photo lies inside it (Z=0.916). The test neither confirms nor excludes anomalous origin.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='872' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>AI CONTROL TEST</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>SigLIP2: the 0.98 is a crop</text>
+<text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>score, the full photo scores</text>
+<text x='16' y='120' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>0.89</text>
+<text x='16' y='144' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Bio/organic score, 0 to 1; 13 control images, three</text>
+<text x='16' y='164' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>groups</text>
+<text x='16' y='213.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='600'>fossil mean ± 1 SD, n=5 (A6 thumbnail excluded)</text>
+<rect x='230.3' y='227.0' width='127.2' height='500' fill='#252834' stroke='#ffcf5c' stroke-opacity='0.6'/>
+<text x='16' y='245.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Artifact, cropped (stage 5)</text>
+<line x1='26.0' y1='279.0' x2='392.0' y2='279.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.7'/>
+<text x='16' y='345.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Artifact, full photo (control test)</text>
+<line x1='26.0' y1='379.0' x2='392.0' y2='379.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.7'/>
+<text x='16' y='445.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Similar fossils A1-A6</text>
+<line x1='26.0' y1='479.0' x2='392.0' y2='479.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.7'/>
+<text x='16' y='545.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Dissimilar biological B1-B5</text>
+<line x1='26.0' y1='579.0' x2='392.0' y2='579.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.7'/>
+<text x='16' y='645.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Non-biological C1-C2</text>
+<line x1='26.0' y1='679.0' x2='392.0' y2='679.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.7'/>
+<circle cx='26.0' cy='679.0' r='6' fill='#070b18' stroke='#8ea0d6' stroke-width='2'/>
+<text x='27.5' y='666.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>C1</text>
+<circle cx='34.3' cy='679.0' r='6' fill='#070b18' stroke='#8ea0d6' stroke-width='2'/>
+<text x='34.3' y='703.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>C2</text>
+<circle cx='39.0' cy='579.0' r='6' fill='#070b18' stroke='#a78bfa' stroke-width='2'/>
+<text x='39.0' y='566.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>B5</text>
+<circle cx='49.7' cy='579.0' r='6' fill='#070b18' stroke='#a78bfa' stroke-width='2'/>
+<text x='49.7' y='603.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>B4</text>
+<circle cx='77.5' cy='579.0' r='6' fill='#070b18' stroke='#a78bfa' stroke-width='2'/>
+<text x='77.5' y='566.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>B2</text>
+<circle cx='91.0' cy='579.0' r='6' fill='#070b18' stroke='#a78bfa' stroke-width='2'/>
+<text x='91.0' y='603.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>B3</text>
+<circle cx='102.6' cy='579.0' r='6' fill='#070b18' stroke='#a78bfa' stroke-width='2'/>
+<text x='102.6' y='566.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>B1</text>
+<circle cx='188.5' cy='479.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='188.5' y='466.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A5</text>
+<circle cx='284.7' cy='479.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='284.7' y='466.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A4</text>
+<circle cx='297.6' cy='479.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='297.6' y='503.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A3</text>
+<circle cx='311.5' cy='479.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='311.5' y='466.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A2</text>
+<circle cx='387.2' cy='479.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='387.2' y='466.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A1</text>
+<circle cx='390.6' cy='479.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='390.6' y='503.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A6</text>
+<path d='M384.7 271.0 l8 8 l-8 8 l-8 -8 z' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='404' y='305.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='end' font-weight='700'>0.98: a different input, the cropped photo</text>
+<path d='M352.2 371.0 l8 8 l-8 8 l-8 -8 z' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='404' y='405.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='end' font-weight='700'>0.89: Z=0.916, 80th percentile of fossils</text>
+<line x1='26.0' y1='727.0' x2='26.0' y2='733.0' stroke='#8ea0d6' stroke-opacity='0.6'/>
+<text x='26.0' y='749.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0</text>
+<line x1='117.5' y1='727.0' x2='117.5' y2='733.0' stroke='#8ea0d6' stroke-opacity='0.6'/>
+<text x='117.5' y='749.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0.25</text>
+<line x1='209.0' y1='727.0' x2='209.0' y2='733.0' stroke='#8ea0d6' stroke-opacity='0.6'/>
+<text x='209.0' y='749.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0.5</text>
+<line x1='300.5' y1='727.0' x2='300.5' y2='733.0' stroke='#8ea0d6' stroke-opacity='0.6'/>
+<text x='300.5' y='749.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0.75</text>
+<line x1='392.0' y1='727.0' x2='392.0' y2='733.0' stroke='#8ea0d6' stroke-opacity='0.6'/>
+<text x='392.0' y='749.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1</text>
+<text x='16' y='776.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Control test verdict: it neither confirms nor excludes</text>
+<text x='16' y='795.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>anomalous origin; laboratory analysis is required.</text>
+<text x='16' y='814.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source:</text>
+<text x='16' y='833.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>reports/ai_reports/AI-2026-04-09-control-test.md;</text>
+<text x='16' y='852.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>data/processed/material_hypothesis.json.</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 789" width="420" height="789" role="img" aria-labelledby="t d">
+<title id="t">AI pipeline summary</title>
+<desc id="d">Flow diagram, left to right. The input photo is segmented (IoU 0.977). The segment goes to three methods: SigLIP2 (coral or sea urchin fossil, 0.98 sigmoid), EfficientAD (no surface anomalies) and Depth Anything (relative depth map). SigLIP2 feeds the LLM visual step (Cidaridae match), which leads to the box cross-method convergence, AI plus ECP: coral-like.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='789' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ORIGINAL FIGURE 4</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>AI pipeline summary</text>
+<text x='16' y='88' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Methods run on the UAP-FRAG-001 photo</text>
+<defs><marker id='m6f9bff' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<path d='M210.0,170.0 C210.0,185.0 210.0,185.0 210.0,200.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M146.0,251.0 C146.0,266.0 78.0,266.0 78.0,281.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M210.0,251.0 C210.0,270.8 210.0,270.8 210.0,290.5' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M274.0,251.0 C274.0,270.8 342.0,270.8 342.0,290.5' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M78.0,368.0 C78.0,383.0 78.0,383.0 78.0,398.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M78.0,447.0 C78.0,462.0 210.0,462.0 210.0,477.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<rect x='82.0' y='122.0' width='256.0' height='47.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='87.0' y='144.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>UAP-FRAG-001</text>
+<text x='87.0' y='163.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Input photo</text>
+<rect x='82.0' y='203.0' width='256.0' height='47.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='87.0' y='225.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Segmentation</text>
+<text x='87.0' y='244.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>IoU 0.977</text>
+<rect x='16.0' y='284.0' width='124.0' height='83.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='21.0' y='304.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>SigLIP2</text>
+<text x='21.0' y='323.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>coral/sea urchin</text>
+<text x='21.0' y='342.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>fossil</text>
+<text x='21.0' y='361.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>0.98 sigmoid</text>
+<rect x='148.0' y='293.5' width='124.0' height='64.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='153.0' y='313.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>EfficientAD</text>
+<text x='153.0' y='332.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>No surface</text>
+<text x='153.0' y='351.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>anomalies</text>
+<rect x='280.0' y='293.5' width='124.0' height='64.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='285.0' y='313.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Depth Anything</text>
+<text x='285.0' y='332.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Relative depth</text>
+<text x='285.0' y='351.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>map</text>
+<rect x='16.0' y='401.0' width='124.0' height='45.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='21.0' y='421.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>LLM Visual</text>
+<text x='21.0' y='440.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Cidaridae match</text>
+<rect x='16.0' y='480.0' width='388.0' height='70.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='21.0' y='502.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Cross-method convergence</text>
+<text x='21.0' y='521.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>AI + ECP: coral-like</text>
+<path d='M26.0 534.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='35.0' y='544.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>CLAIMED CONVERGENCE</text>
+<circle cx='22' cy='575.5' r='5' fill='#4ecdc4'/>
+<text x='36' y='580.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>input</text>
+<circle cx='22' cy='599.5' r='5' fill='#6f9bff'/>
+<text x='36' y='604.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>method and its output</text>
+<circle cx='22' cy='623.5' r='5' fill='#a78bfa'/>
+<text x='36' y='628.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>claim of the original figure</text>
+<text x='16' y='655.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Redrawn from the Mermaid source</text>
+<text x='16' y='674.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>charts/mermaid/root_4.mmd; the previous PNG render</text>
+<text x='16' y='693.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>stays in the repository.</text>
+<text x='16' y='712.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>The 0.98 is a score on the cropped photo; the full photo</text>
+<text x='16' y='731.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>scores 0.89 in the control test (see the AI control</text>
+<text x='16' y='750.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>figure). The convergence box is the original figure's claim;</text>
+<text x='16' y='769.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>blinding was compromised for 2 of 3 percipients.</text>
+</svg>

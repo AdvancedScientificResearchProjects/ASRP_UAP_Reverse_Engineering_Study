@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1461" width="420" height="1461" role="img" aria-labelledby="t d">
+<title id="t">Мост Лазар - подрядчик S-4</title>
+<desc id="d">Граф. Три источника показаний из трека 2 (KLAS-TV 1989, Lazar Tape 1991, JRE 2019 и 2025) называют EG&amp;G Special Projects работодателем Лазара. EG&amp;G поглощена URS (2002), URS поглощена AECOM (2014), Amentum выделена из AECOM (2020). К графу привязаны две гипотезы: EG&amp;G как подрядчик S-4 (один источник, Лазар) и Amentum как преемник EG&amp;G (задокументировано). Трек 7 объединяет Amentum и EG&amp;G.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='1461' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ДИАГРАММА ТРЕКА 7</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Мост Лазар - подрядчик S-4</text>
+<text x='16' y='88' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>От показаний к EG&amp;G и Amentum, две гипотезы</text>
+<text x='16' y='108' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>графа</text>
+<path d='M146.0,213.0 C146.0,237.8 78.0,237.8 78.0,262.5' fill='none' stroke='#8ea0d6' stroke-width='1.6' stroke-opacity='0.9'></path>
+<path d='M210.0,213.0 C210.0,232.8 210.0,232.8 210.0,252.5' fill='none' stroke='#8ea0d6' stroke-width='1.6' stroke-opacity='0.9'></path>
+<path d='M274.0,213.0 C274.0,228.0 342.0,228.0 342.0,243.0' fill='none' stroke='#8ea0d6' stroke-width='1.6' stroke-opacity='0.9'></path>
+<defs><marker id='m6f9bff' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<path d='M78.0,353.5 C78.0,385.8 80.0,385.8 80.0,418.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M210.0,363.5 C210.0,390.8 144.0,390.8 144.0,418.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M342.0,373.0 C342.0,395.5 208.0,395.5 208.0,418.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<defs><marker id='ma78bfa' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a78bfa'/></marker></defs>
+<defs><marker id='ma78bfas' viewBox='0 0 10 10' refX='1' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M10,0 L0,5 L10,10z' fill='#a78bfa'/></marker></defs>
+<path d='M144.0,537.0 C144.0,552.0 210.0,552.0 210.0,567.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)' marker-start='url(#ma78bfas)' stroke-opacity='0.9'></path>
+<path d='M144.0,814.5 C144.0,871.8 144.0,871.8 144.0,929.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M144.0,984.0 C144.0,1006.5 78.0,1006.5 78.0,1029.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M141.0,1115.0 L145.0,1115.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)' marker-start='url(#ma78bfas)' stroke-opacity='0.9'></path>
+<path d='M404.0,788.0 L411.0,788.0 L411.0,478.5 L275.0,478.5' fill='none' stroke='#8ea0d6' stroke-width='1.6' stroke-opacity='0.9'></path>
+<rect x='37.5' y='375.2' width='82.9' height='23' rx='6' fill='#0d1530'/>
+<text x='79.0' y='391.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>называет</text>
+<rect x='135.5' y='380.2' width='82.9' height='23' rx='6' fill='#0d1530'/>
+<text x='177.0' y='396.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>называет</text>
+<rect x='231.4' y='385.0' width='87.1' height='23' rx='6' fill='#0d1530'/>
+<text x='275.0' y='401.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>повторяет</text>
+<rect x='98.4' y='861.2' width='91.3' height='23' rx='6' fill='#0d1530'/>
+<text x='144.0' y='877.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>поглощена</text>
+<rect x='79.5' y='996.0' width='62.9' height='23' rx='6' fill='#0d1530'/>
+<text x='111.0' y='1012.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>spinoff</text>
+<rect x='16.0' y='265.5' width='124.0' height='87.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='21.0' y='285.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>KLAS-TV 1989</text>
+<text x='21.0' y='304.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>интервью Боба</text>
+<text x='21.0' y='323.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Лазара</text>
+<path d='M26.0 336.5 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='35.0' y='346.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ПОКАЗАНИЯ</text>
+<rect x='148.0' y='255.5' width='124.0' height='107.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='153.0' y='275.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Lazar Tape</text>
+<text x='153.0' y='295.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>1991</text>
+<text x='153.0' y='314.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>назван EG&amp;G</text>
+<text x='153.0' y='333.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Special Projects</text>
+<path d='M158.0 346.5 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='167.0' y='356.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ПОКАЗАНИЯ</text>
+<rect x='280.0' y='246.0' width='124.0' height='126.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='285.0' y='266.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>JRE 1315 /</text>
+<text x='285.0' y='286.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>2479</text>
+<text x='285.0' y='305.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>повтор</text>
+<text x='285.0' y='324.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>показаний 2019</text>
+<text x='285.0' y='343.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>/ 2025</text>
+<path d='M290.0 356.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='299.0' y='366.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ПОКАЗАНИЯ</text>
+<rect x='16.0' y='421.0' width='256.0' height='115.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='21.0' y='443.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>EG&amp;G Special Projects (Las</text>
+<text x='21.0' y='465.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Vegas)</text>
+<text x='21.0' y='484.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Названный работодатель</text>
+<path d='M26.0 497.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#ffa657' stroke-width='1.6'/>
+<text x='35.0' y='507.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>РАБОТОДАТЕЛЬ ПО ЛАЗАРУ</text>
+<line x1='21.0' y1='525.5' x2='37.0' y2='525.5' stroke='#6f9bff' stroke-width='2'/><path d='M36.0 521.0 l7 4.5 l-7 4.5 z' fill='#6f9bff'/>
+<text x='51.0' y='530.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>поглощена: URS Corp (2002)</text>
+<rect x='16.0' y='762.5' width='256.0' height='51.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='21.0' y='784.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>URS Corp (2002)</text>
+<rect x='22.5' y='799.0' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='35.0' y='807.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>КОРПОРАТИВНАЯ ЛИНИЯ</text>
+<rect x='16.0' y='932.0' width='256.0' height='51.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='21.0' y='954.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>AECOM (2014)</text>
+<rect x='22.5' y='968.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='35.0' y='977.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>КОРПОРАТИВНАЯ ЛИНИЯ</text>
+<rect x='16.0' y='1032.0' width='124.0' height='166.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='21.0' y='1052.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Amentum</text>
+<text x='21.0' y='1072.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>(2020)</text>
+<text x='21.0' y='1091.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>NYSE: AMTM</text>
+<text x='21.0' y='1110.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(2024)</text>
+<text x='21.0' y='1129.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>правопреемник</text>
+<text x='21.0' y='1148.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>линии EG&amp;G</text>
+<rect x='22.5' y='1162.5' width='7' height='7' rx='1' fill='#34d399'/>
+<text x='35.0' y='1171.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>ПРЕЕМНИК</text>
+<text x='35.0' y='1192.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>ЛИНИИ</text>
+<rect x='16.0' y='570.0' width='388.0' height='89.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='21.0' y='592.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>hyp-egng-s4-contractor</text>
+<text x='21.0' y='611.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EG&amp;G — подрядчик S-4</text>
+<text x='21.0' y='630.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(один источник / Лазар)</text>
+<path d='M26.0 643.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='35.0' y='653.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ГИПОТЕЗА</text>
+<rect x='148.0' y='1070.5' width='256.0' height='89.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='153.0' y='1092.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>hyp-amentum-egng-legacy</text>
+<text x='153.0' y='1111.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Amentum — преемник EG&amp;G</text>
+<text x='153.0' y='1130.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(задокументировано)</text>
+<path d='M158.0 1143.5 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='167.0' y='1153.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ГИПОТЕЗА</text>
+<rect x='82.0' y='142.0' width='256.0' height='70.0' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='87.0' y='164.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Трек 2: архив Лазара</text>
+<text x='87.0' y='183.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>cluster-track2</text>
+<rect x='88.5' y='197.5' width='7' height='7' rx='1' fill='#8ea0d6'/>
+<text x='101.0' y='206.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>КЛАСТЕР ГРАФА</text>
+<rect x='280.0' y='693.0' width='124.0' height='190.0' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='285.0' y='713.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Трек 7:</text>
+<text x='285.0' y='733.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>корпоративный</text>
+<text x='285.0' y='753.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>анализ</text>
+<text x='285.0' y='772.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>cluster-track7-</text>
+<text x='285.0' y='791.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>corporate</text>
+<rect x='286.5' y='805.5' width='7' height='7' rx='1' fill='#8ea0d6'/>
+<text x='299.0' y='814.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>КЛАСТЕР</text>
+<text x='299.0' y='835.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>ГРАФА</text>
+<line x1='285.0' y1='853.5' x2='301.0' y2='853.5' stroke='#8ea0d6' stroke-width='2'/>
+<text x='315.0' y='858.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Amentum</text>
+<text x='315.0' y='877.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>(2020)</text>
+<line x1='16' y1='1223.5' x2='52' y2='1223.5' stroke='#6f9bff' stroke-width='2'/><path d='M50 1218.5 l9 5 l-9 5 z' fill='#6f9bff'/>
+<text x='66' y='1228.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>связь</text>
+<line x1='16' y1='1247.5' x2='52' y2='1247.5' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6'/><path d='M50 1242.5 l9 5 l-9 5 z' fill='#a78bfa'/>
+<text x='66' y='1252.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>связь с гипотезой</text>
+<line x1='16' y1='1271.5' x2='52' y2='1271.5' stroke='#8ea0d6' stroke-width='2'/>
+<text x='66' y='1276.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>принадлежность кластеру (без стрелки)</text>
+<line x1='16' y1='1295.5' x2='52' y2='1295.5' stroke='#e6ecff' stroke-width='2'/>
+<text x='66' y='1300.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>строка со стрелкой в карточке: связь с</text>
+<text x='66' y='1319.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>названной карточкой</text>
+<text x='16' y='1346.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Перерисовано из</text>
+<text x='16' y='1365.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>corporate-economic-analysis/diagrams/lazar_s4_</text>
+<text x='16' y='1384.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>contractor_bridge.mmd; прежний PNG остаётся в</text>
+<text x='16' y='1403.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>репозитории.</text>
+<text x='16' y='1422.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Утверждения о работодателе и S-4 опираются только</text>
+<text x='16' y='1441.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>на показания Лазара; репозиторий их не проверяет.</text>
+</svg>

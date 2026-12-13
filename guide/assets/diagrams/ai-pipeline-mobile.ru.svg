@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 827" width="420" height="827" role="img" aria-labelledby="t d">
+<title id="t">Сводка конвейера ИИ</title>
+<desc id="d">Схема слева направо. Входное фото сегментируется (IoU 0.977). Сегмент идёт в три метода: SigLIP2 (коралл или окаменелый морской ёж, 0.98 sigmoid), EfficientAD (аномалий поверхности нет) и Depth Anything (карта относительной глубины). SigLIP2 ведёт к шагу LLM Visual (совпадение Cidaridae), он ведёт к блоку межметодной конвергенции, AI + ECP: coral-like.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='827' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ИСХОДНАЯ СХЕМА 4</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Сводка конвейера ИИ</text>
+<text x='16' y='88' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Методы, применённые к фото UAP-FRAG-001</text>
+<defs><marker id='m6f9bff' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<path d='M210.0,170.0 C210.0,185.0 210.0,185.0 210.0,200.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M146.0,251.0 C146.0,266.0 78.0,266.0 78.0,281.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M210.0,251.0 C210.0,270.8 210.0,270.8 210.0,290.5' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M274.0,251.0 C274.0,275.5 342.0,275.5 342.0,300.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M78.0,368.0 C78.0,383.0 78.0,383.0 78.0,398.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M78.0,466.0 C78.0,481.0 210.0,481.0 210.0,496.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<rect x='82.0' y='122.0' width='256.0' height='47.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='87.0' y='144.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>UAP-FRAG-001</text>
+<text x='87.0' y='163.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Входное фото</text>
+<rect x='82.0' y='203.0' width='256.0' height='47.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='87.0' y='225.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Сегментация</text>
+<text x='87.0' y='244.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>IoU 0.977</text>
+<rect x='16.0' y='284.0' width='124.0' height='83.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='21.0' y='304.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>SigLIP2</text>
+<text x='21.0' y='323.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>коралл/</text>
+<text x='21.0' y='342.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>окаменелость</text>
+<text x='21.0' y='361.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>0.98 sigmoid</text>
+<rect x='148.0' y='293.5' width='124.0' height='64.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='153.0' y='313.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>EfficientAD</text>
+<text x='153.0' y='332.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Аномалий не</text>
+<text x='153.0' y='351.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>обнаружено</text>
+<rect x='280.0' y='303.0' width='124.0' height='45.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='285.0' y='323.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Depth Anything</text>
+<text x='285.0' y='342.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Карта глубины</text>
+<rect x='16.0' y='401.0' width='124.0' height='64.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='21.0' y='421.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>LLM Visual</text>
+<text x='21.0' y='440.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Совпадение</text>
+<text x='21.0' y='459.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Cidaridae</text>
+<rect x='16.0' y='499.0' width='388.0' height='70.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='21.0' y='521.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Межметодная конвергенция</text>
+<text x='21.0' y='540.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>AI + ECP: coral-like</text>
+<path d='M26.0 553.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='35.0' y='563.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ЗАЯВЛЕННАЯ КОНВЕРГЕНЦИЯ</text>
+<circle cx='22' cy='594.5' r='5' fill='#4ecdc4'/>
+<text x='36' y='599.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>вход</text>
+<circle cx='22' cy='618.5' r='5' fill='#6f9bff'/>
+<text x='36' y='623.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>метод и его результат</text>
+<circle cx='22' cy='642.5' r='5' fill='#a78bfa'/>
+<text x='36' y='647.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>утверждение исходной схемы</text>
+<text x='16' y='674.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Перерисовано из Mermaid-источника</text>
+<text x='16' y='693.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>charts/mermaid/root_4.mmd; прежний PNG остаётся в</text>
+<text x='16' y='712.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>репозитории.</text>
+<text x='16' y='731.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>0.98 это оценка на обрезанном фото; полное фото в</text>
+<text x='16' y='750.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>контрольном тесте получает 0.89 (см. рисунок</text>
+<text x='16' y='769.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>контрольного теста ИИ). Блок конвергенции это</text>
+<text x='16' y='788.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>утверждение исходной схемы; ослепление нарушено у 2</text>
+<text x='16' y='807.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>из 3 перципиентов.</text>
+</svg>

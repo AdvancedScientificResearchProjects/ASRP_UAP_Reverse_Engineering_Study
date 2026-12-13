@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 2168" width="420" height="2168" role="img" aria-labelledby="t d">
+<title id="t">Карта институциональных кластеров</title>
+<desc id="d">Восемь учреждений слева, одиннадцать пронумерованных случаев справа, люди не названы. Лос-Аламос: случаи 1 (исчез(ла) в июне 2025) и 2 (исчез(ла) в мае 2025). NASA JPL: случай 3 (исчез(ла) в 2025), случаи 4 и 5 (умерли, причина неясна). AFRL: случай 6 (исчез(ла) в феврале 2026). МТИ, Центр науки о плазме и термоядерного синтеза: случай 7 (убит(а), подозреваемый назван, декабрь 2025). Caltech: случай 8 (застрелен(а) дома, февраль 2026). Kansas City National Security Campus: случай 9 (исчез(ла) в 2025). Institute For Exotic Sciences, Алабама: случай 10 (умер(ла), причина неясна, 2022). Novarti, Массачусетс: случай 11 (тело найдено в озере).</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='2168' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ДИАГРАММА ТРЕКА 6</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Карта институциональных</text>
+<text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>кластеров</text>
+<text x='16' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Одиннадцать случаев по учреждению, с которым</text>
+<text x='16' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>связан человек</text>
+<defs><marker id='m6f9bff' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<path d='M120.0,232.0 C120.0,247.0 116.5,247.0 116.5,262.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M300.0,232.0 C300.0,247.0 303.5,247.0 303.5,262.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M120.0,440.0 C120.0,460.2 116.5,460.2 116.5,480.5' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M300.0,440.0 C300.0,455.0 303.5,455.0 303.5,470.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M30.0,399.0 L23.0,399.0 L23.0,628.5 L27.0,628.5' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M210.0,765.0 C210.0,780.0 116.5,780.0 116.5,795.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M210.0,954.0 C210.0,969.0 116.5,969.0 116.5,984.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M210.0,1143.0 C210.0,1158.0 116.5,1158.0 116.5,1173.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M210.0,1351.0 C210.0,1366.0 116.5,1366.0 116.5,1381.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M210.0,1540.0 C210.0,1555.0 116.5,1555.0 116.5,1570.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M210.0,1750.0 C210.0,1765.0 116.5,1765.0 116.5,1780.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<rect x='30.0' y='170.0' width='360.0' height='61.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='197.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Лос-Аламос (LANL)</text>
+<rect x='41.5' y='211.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='220.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>УЧРЕЖДЕНИЕ</text>
+<rect x='30.0' y='359.0' width='360.0' height='80.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='386.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>NASA JPL</text>
+<text x='40.0' y='405.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Jet Propulsion Lab</text>
+<rect x='41.5' y='419.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='428.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>УЧРЕЖДЕНИЕ</text>
+<rect x='30.0' y='892.0' width='360.0' height='61.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='919.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>МТИ Плазма</text>
+<rect x='41.5' y='933.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='942.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>УЧРЕЖДЕНИЕ</text>
+<rect x='30.0' y='703.0' width='360.0' height='61.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='730.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Air Force Research Lab (AFRL)</text>
+<rect x='41.5' y='744.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='753.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>УЧРЕЖДЕНИЕ</text>
+<rect x='30.0' y='1081.0' width='360.0' height='61.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='1108.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Калифорнийский ИТ (Caltech)</text>
+<rect x='41.5' y='1122.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='1131.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>УЧРЕЖДЕНИЕ</text>
+<rect x='30.0' y='1289.0' width='360.0' height='61.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='1316.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Kansas City National Security Campus</text>
+<rect x='41.5' y='1330.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='1339.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>УЧРЕЖДЕНИЕ</text>
+<rect x='30.0' y='1478.0' width='360.0' height='61.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='1505.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Institute For Exotic Sciences (Alabama)</text>
+<rect x='41.5' y='1519.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='1528.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>УЧРЕЖДЕНИЕ</text>
+<rect x='30.0' y='1688.0' width='360.0' height='61.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='1715.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Novarti (Massachusetts)</text>
+<rect x='41.5' y='1729.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='1738.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>УЧРЕЖДЕНИЕ</text>
+<rect x='30.0' y='265.0' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40.0' y='291.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Случай 1 · 06.2025</text>
+<circle cx='45.0' cy='309.0' r='4.5' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='2 2'/>
+<text x='54.0' y='314.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ИСЧЕЗ(ЛА)</text>
+<rect x='217.0' y='265.0' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='227.0' y='291.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Случай 2 · 05.2025</text>
+<circle cx='232.0' cy='309.0' r='4.5' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='2 2'/>
+<text x='241.0' y='314.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ИСЧЕЗ(ЛА)</text>
+<rect x='30.0' y='483.5' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40.0' y='509.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Случай 3 · 2025</text>
+<circle cx='45.0' cy='527.5' r='4.5' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='2 2'/>
+<text x='54.0' y='532.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ИСЧЕЗ(ЛА)</text>
+<rect x='217.0' y='473.0' width='173.0' height='81.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='227.0' y='499.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Случай 4</text>
+<rect x='227.5' y='512.5' width='9' height='9' rx='1.5' fill='none' stroke='#a78bfa' stroke-width='1.6'/><rect x='227.5' y='512.5' width='4.5' height='9' fill='#a78bfa'/>
+<text x='241.0' y='522.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>УМЕР(ЛА),</text>
+<text x='241.0' y='543.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ПРИЧИНА НЕЯСНА</text>
+<rect x='30.0' y='588.0' width='173.0' height='81.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='40.0' y='614.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Случай 5</text>
+<rect x='40.5' y='627.5' width='9' height='9' rx='1.5' fill='none' stroke='#a78bfa' stroke-width='1.6'/><rect x='40.5' y='627.5' width='4.5' height='9' fill='#a78bfa'/>
+<text x='54.0' y='637.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>УМЕР(ЛА),</text>
+<text x='54.0' y='658.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ПРИЧИНА НЕЯСНА</text>
+<rect x='30.0' y='798.0' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40.0' y='824.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Случай 6 · 02.2026</text>
+<circle cx='45.0' cy='842.0' r='4.5' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='2 2'/>
+<text x='54.0' y='847.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ИСЧЕЗ(ЛА)</text>
+<rect x='30.0' y='987.0' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='40.0' y='1013.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Случай 7 · 12.2025</text>
+<path d='M40.5 1026.5 l9 9 M49.5 1026.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='54.0' y='1036.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>УБИТ(А)</text>
+<rect x='30.0' y='1176.0' width='173.0' height='79.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='40.0' y='1202.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Случай 8 · 02.2026</text>
+<text x='40.0' y='1221.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>застрелен(а) дома</text>
+<path d='M40.5 1234.5 l9 9 M49.5 1234.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='54.0' y='1244.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>УБИТ(А)</text>
+<rect x='30.0' y='1384.0' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40.0' y='1410.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Случай 9 · 2025</text>
+<circle cx='45.0' cy='1428.0' r='4.5' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='2 2'/>
+<text x='54.0' y='1433.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ИСЧЕЗ(ЛА)</text>
+<rect x='30.0' y='1573.0' width='173.0' height='81.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='40.0' y='1599.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Случай 10 · 2022</text>
+<rect x='40.5' y='1612.5' width='9' height='9' rx='1.5' fill='none' stroke='#a78bfa' stroke-width='1.6'/><rect x='40.5' y='1612.5' width='4.5' height='9' fill='#a78bfa'/>
+<text x='54.0' y='1622.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>УМЕР(ЛА),</text>
+<text x='54.0' y='1643.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ПРИЧИНА НЕЯСНА</text>
+<rect x='30.0' y='1783.0' width='173.0' height='79.0' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='40.0' y='1809.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Случай 11</text>
+<text x='40.0' y='1828.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>тело в озере</text>
+<rect x='41.5' y='1842.5' width='7' height='7' rx='1' fill='#8ea0d6'/>
+<text x='54.0' y='1851.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>ТЕЛО НАЙДЕНО</text>
+<circle cx='22' cy='1887.5' r='5' fill='#6f9bff'/>
+<text x='36' y='1892.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>учреждение</text>
+<circle cx='22' cy='1911.5' r='5' fill='#ffcf5c'/>
+<text x='36' y='1916.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>исчез(ла)</text>
+<circle cx='22' cy='1935.5' r='5' fill='#ffa657'/>
+<text x='36' y='1940.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>убит(а) (назван подозреваемый)</text>
+<circle cx='22' cy='1959.5' r='5' fill='#a78bfa'/>
+<text x='36' y='1964.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>умер(ла), причина неясна</text>
+<circle cx='22' cy='1983.5' r='5' fill='#8ea0d6'/>
+<text x='36' y='1988.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>найден(а) мёртвым в озере</text>
+<text x='16' y='2015.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Перерисовано из</text>
+<text x='16' y='2034.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>people-analysis/diagrams/institutional_cluster_map.mmd;</text>
+<text x='16' y='2053.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>прежний PNG остаётся в репозитории.</text>
+<text x='16' y='2072.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Люди пронумерованы, а не названы (частные лица;</text>
+<text x='16' y='2091.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>имена есть в собственных файлах трека). Статусы</text>
+<text x='16' y='2110.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>приведены как записаны в треке, который не</text>
+<text x='16' y='2129.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>связывает ни один случай с деятельностью,</text>
+<text x='16' y='2148.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>относящейся к НЛО; здесь они не проверяются.</text>
+</svg>

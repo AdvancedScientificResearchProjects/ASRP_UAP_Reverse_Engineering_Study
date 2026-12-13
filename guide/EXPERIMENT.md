@@ -26,7 +26,13 @@ One object (`UAP-FRAG-001`), one percipient session, a <!--n:pipeline_stages-->1
 | **Protocol version** | 2.0 | Synchronized |
 
 <div align="center">
-<a href="assets/diagrams/ecp-validation.en.svg"><img src="assets/diagrams/ecp-validation.en.svg" width="100%" alt="Ten reference parameters in rows against three percipients P1 to P3: exact, partial, incorrect or no data, with a summary per row. Seven of ten parameters have an exact match, two partial, one miss (variable radioactivity, not detected). Descriptive only because blinding was compromised for P2 and P3."></a>
+<a href="assets/diagrams/ecp-validation.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ecp-validation-mobile.en.svg"><img src="assets/diagrams/ecp-validation.en.svg" width="100%" alt="Ten reference parameters in rows against three percipients P1 to P3: exact, partial, incorrect or no data, with a summary per row. Seven of ten parameters have an exact match, two partial, one miss (variable radioactivity, not detected). Descriptive only because blinding was compromised for P2 and P3."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Ten reference parameters in rows, three percipient columns P1 to P3 (exact, partial, incorrect, no data) and a summary. Beacon: 2 exact, 1 partial. System: 3 exact. No consciousness: 3 exact. Terrain: 1 exact. Non-terrestrial: 3 exact. Stationary: 1 incorrect. Temporal navigation: 1 indirect. Biometal: 3 partial. Variable radioactivity: not detected. Courier: 2 exact. Totals: 7 of 10 with an exact match, 2 partial, 1 miss. Descriptive only because blinding was compromised.
+
+</details>
 </div>
 
 **Key metrics.**
@@ -49,7 +55,13 @@ The study's own validation report states the limit in one sentence: "These count
 In session `ECP-2026-04-04` three percipients assessed the unidentified artifact `UAP-FRAG-001` under the ASRP ECP Protocol v2.0. After all assessments were collected, the Program Director disclosed reference data about the object, and the report compares the answers with it. The moderator is the Chief AI Engineer; the reference source is the Program Director.
 
 <div align="center">
-<a href="assets/diagrams/blinding-sequence.en.svg"><img src="assets/diagrams/blinding-sequence.en.svg" width="100%" alt="Sequence of one group call: the moderator prompts P1 first, then P2 after P1's answer, then P3 after both. P1 is partly blind (saw the object earlier without explanation); P2 and P3 are compromised because they heard earlier answers."></a>
+<a href="assets/diagrams/blinding-sequence.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/blinding-sequence-mobile.en.svg"><img src="assets/diagrams/blinding-sequence.en.svg" width="100%" alt="Sequence of one group call: the moderator prompts P1 first, then P2 after P1's answer, then P3 after both. P1 is partly blind (saw the object earlier without explanation); P2 and P3 are compromised because they heard earlier answers."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Sequence diagram of one group call with a moderator and three percipients P1, P2, P3, names withheld. The moderator prompts P1 first and receives a raw response; prompts P2 after P1's answer, so P2 heard P1; prompts P3 after both, so P3 heard both. P1 is partly blind (saw the object earlier without explanation); P2 and P3 are compromised. Future sessions must be individual.
+
+</details>
 </div>
 
 The percipients are P1, P2 and P3 in the order they answered; names are withheld here. The first one had seen the object earlier without explanation (partial blinding); the other two answered after hearing earlier responses in the same group call. The report concludes that later responses cannot be read as independent observations and that future sessions must be conducted individually, with control objects, exact timing and a recorded pre-session state.
@@ -61,7 +73,13 @@ Only this one session exists in the repository; no repeat or individually blinde
 The reference the Program Director disclosed after the session describes the object as a navigation beacon (an element of a triangulation navigation system for temporal navigation), part of a large stationary installation, made of a "biometal" with variable radioactivity, never flown. These are reference statements: no electron-microscope, XRF or gamma report is committed in the repository.
 
 <div align="center">
-<a href="assets/diagrams/ecp-agreement.en.svg"><img src="assets/diagrams/ecp-agreement.en.svg" width="100%" alt="Eight themes against three percipients P1 to P3: signal function, part of a larger system, no consciousness, non-terrestrial origin, mineral material, upward channel, no danger, dynamic movement; each cell present, partial, absent or contradictory, with an overlap level high, medium or low. Overlap of recorded responses only, not independent convergence."></a>
+<a href="assets/diagrams/ecp-agreement.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ecp-agreement-mobile.en.svg"><img src="assets/diagrams/ecp-agreement.en.svg" width="100%" alt="Eight themes against three percipients P1 to P3: signal function, part of a larger system, no consciousness, non-terrestrial origin, mineral material, upward channel, no danger, dynamic movement; each cell present, partial, absent or contradictory, with an overlap level high, medium or low. Overlap of recorded responses only, not independent convergence."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Eight rows (themes), three columns (P1, P2, P3) with the words present, partial, absent or contradictory, and an overlap level. Signal function: present, partial, present, medium. Part of a larger system: present three times, high. No autonomous consciousness: present three times, high. Non-terrestrial origin: partial, partial, present, medium. Non-standard mineral material: partial three times, medium. Channel upward: present three times, high. No danger: present three times, high. Dynamic movement: contradictory, partial, absent, low. Percipient names are withheld. Blinding was compromised for P2 and P3.
+
+</details>
 </div>
 
 The two matrices of the previous README (`charts/ecp_response_agreement_matrix.svg` and `charts/ecp_reference_validation_matrix.svg`) name the percipients in their column heads, so they are redrawn here with P1 to P3; the originals stay in `charts/`.
@@ -98,7 +116,13 @@ A <!--n:pipeline_stages-->10<!--/n-->-stage pipeline (`pipeline/`) runs on one p
 **The 0.98 is a crop score; the full photograph scores 0.89.** The 0.98 belongs to the cropped artifact image at pipeline stage 5. The control test of 2026-04-09 (`reports/ai_reports/AI-2026-04-09-control-test.md`) re-scored the full photograph: <!--n:score_full4-->0.8912<!--/n-->. It compared the artifact with <!--n:control_images-->13<!--/n--> control images in three groups (similar echinoid fossils, dissimilar biological specimens, non-biological objects). Against the <!--n:control_n_similar-->5<!--/n--> similar fossils (mean <!--n:fossil_mean-->0.7320<!--/n-->, standard deviation <!--n:fossil_std-->0.1738<!--/n-->) the artifact has Z = <!--n:fossil_z-->0.916<!--/n-->, the <!--n:fossil_pct-->80<!--/n-->th percentile, so it is not statistically distinguishable from them; the nearest dark fossil scores <!--n:score_nearest_fossil-->0.9870<!--/n-->, above the artifact. It lies far above the negative controls (maximum <!--n:score_max_negative-->0.023<!--/n-->). The test lists five limitations (small sample, mixed image sources, no identical-condition controls, one model, RGB only) and ends: "The control test neither confirms nor excludes anomalous origin." Laboratory analysis (SEM-EDS, XRF, gamma spectroscopy) is recommended and not in the repository.
 
 <div align="center">
-<a href="assets/diagrams/ai-control.en.svg"><img src="assets/diagrams/ai-control.en.svg" width="100%" alt="Dot plot of the SigLIP2 bio/organic score from 0 to 1: the artifact's cropped image at 0.98, a different input, and its full photograph at 0.89 inside the band of the mean of five similar fossils plus or minus one standard deviation; similar fossils A1 to A6, dissimilar biological B1 to B5 and non-biological C1 and C2 below."></a>
+<a href="assets/diagrams/ai-control.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ai-control-mobile.en.svg"><img src="assets/diagrams/ai-control.en.svg" width="100%" alt="Dot plot of the SigLIP2 bio/organic score from 0 to 1: the artifact's cropped image at 0.98, a different input, and its full photograph at 0.89 inside the band of the mean of five similar fossils plus or minus one standard deviation; similar fossils A1 to A6, dissimilar biological B1 to B5 and non-biological C1 and C2 below."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Dot plot of the SigLIP2 bio/organic score from 0 to 1 in five lanes. Artifact, cropped photo from pipeline stage 5: 0.98, a different input. Artifact, full photograph from the control test: 0.89. Similar fossils A1 to A6 range from 0.44 to 0.996, the nearest dark fossil scores 0.9870. Dissimilar biological specimens score up to 0.209; non-biological controls up to 0.0226. A band marks the mean of the five similar fossils, 0.7320, plus or minus one standard deviation, 0.1738; the full photo lies inside it (Z=0.916). The test neither confirms nor excludes anomalous origin.
+
+</details>
 </div>
 
 The previous README states the visual finding as "Biological/coral material family" with confidence 0.98 and says the AI result "converges" with the percipients' "coral-like"; given the blinding and the control test, read both as description of appearance, not as evidence of origin or composition.
@@ -106,7 +130,13 @@ The previous README states the visual finding as "Biological/coral material fami
 ## Timeline
 
 <div align="center">
-<a href="assets/diagrams/timeline.en.svg"><img src="assets/diagrams/timeline.en.svg" width="100%" alt="Timeline in two lanes. Upper lane to scale, April to July 2026: first commit 2026-04-01, ECP session 2026-04-04, validation report 2026-04-06, AI report 2026-04-07, control test 2026-04-09, FBI claim 2026-04-19, PURSUE releases 2026-05-08 and 2026-05-22, last commit before the showcase 2026-07-18. Lower lane, dates the archives record: 1989, 2004, 2021-09-28, 2025-12-09."></a>
+<a href="assets/diagrams/timeline.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/timeline-mobile.en.svg"><img src="assets/diagrams/timeline.en.svg" width="100%" alt="Timeline in two lanes. Upper lane to scale, April to July 2026: first commit 2026-04-01, ECP session 2026-04-04, validation report 2026-04-06, AI report 2026-04-07, control test 2026-04-09, FBI claim 2026-04-19, PURSUE releases 2026-05-08 and 2026-05-22, last commit before the showcase 2026-07-18. Lower lane, dates the archives record: 1989, 2004, 2021-09-28, 2025-12-09."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Two lanes. Upper lane to scale, 2026-04-01 to 2026-07-18: 2026-04-01 First commit of the repository; 2026-04-04 ECP session ECP-2026-04-04, three percipients; 2026-04-06 Validation report: reference compared with responses; 2026-04-07 AI report: segmentation, SigLIP2, anomaly, depth; 2026-04-09 AI control test: full photo, 13 controls; 2026-04-19 FBI consolidation claim (recap; unverified); 2026-05-08 PURSUE Release 01: 161 records; 2026-05-22 PURSUE Release 02: 64 records; 2026-07-18 Last commit before the showcase. Lower lane not to scale, dates the archives record: 1989 Lazar appearances begin (corpus 1989-2026); 2004 JINR+LLNL element 115 synthesis published (Phys. Rev. C); 2021-09-28 Dubna interview recorded; 2025-12-09 Dubna interview published.
+
+</details>
 </div>
 
 ## Original diagrams
@@ -115,25 +145,49 @@ The previous README drew four Mermaid diagrams for Track 1; each is redrawn belo
 
 **Research overview** (end-to-end pipeline map):
 
-<img src="assets/diagrams/overview-pipeline.en.svg" width="100%" alt="overview pipeline">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/overview-pipeline-mobile.en.svg"><img src="assets/diagrams/overview-pipeline.en.svg" width="100%" alt="overview pipeline"></picture>
+
+<details><summary>Figure description</summary>
+
+Flow diagram. UAP-FRAG-001 artifact imagery feeds three branches: AI visual and material analysis leading to material and structure hypotheses; archival and comparative analysis leading to context and provenance hypotheses; and ECP percipient sessions leading to three recorded percipient reports, cross-response comparison and reference validation. All three branches meet in the cross-pipeline synthesis.
+
+</details>
 
 Original figure: [`charts/mermaid/root_1.png`](../charts/mermaid/root_1.png) (Mermaid: [`root_1.mmd`](../charts/mermaid/root_1.mmd))
 
 **Evidence synthesis flow:**
 
-<img src="assets/diagrams/evidence-flow.en.svg" width="100%" alt="evidence flow">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/evidence-flow-mobile.en.svg"><img src="assets/diagrams/evidence-flow.en.svg" width="100%" alt="evidence flow"></picture>
+
+<details><summary>Figure description</summary>
+
+Flow diagram, left to right. Raw percipient statements become normalized themes, then cross-response agreement, then reference validation, then repository-level hypotheses. A second path runs from the raw statements through the primary reports into the cross-response agreement.
+
+</details>
 
 Original figure: [`charts/mermaid/root_3.png`](../charts/mermaid/root_3.png) (Mermaid: [`root_3.mmd`](../charts/mermaid/root_3.mmd))
 
 **AI pipeline summary:**
 
-<img src="assets/diagrams/ai-pipeline.en.svg" width="100%" alt="ai pipeline">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/ai-pipeline-mobile.en.svg"><img src="assets/diagrams/ai-pipeline.en.svg" width="100%" alt="ai pipeline"></picture>
+
+<details><summary>Figure description</summary>
+
+Flow diagram, left to right. The input photo is segmented (IoU 0.977). The segment goes to three methods: SigLIP2 (coral or sea urchin fossil, 0.98 sigmoid), EfficientAD (no surface anomalies) and Depth Anything (relative depth map). SigLIP2 feeds the LLM visual step (Cidaridae match), which leads to the box cross-method convergence, AI plus ECP: coral-like.
+
+</details>
 
 Original figure: [`charts/mermaid/root_4.png`](../charts/mermaid/root_4.png) (Mermaid: [`root_4.mmd`](../charts/mermaid/root_4.mmd))
 
 **Timeline:**
 
-<img src="assets/diagrams/timeline-flow.en.svg" width="100%" alt="timeline flow">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/timeline-flow-mobile.en.svg"><img src="assets/diagrams/timeline-flow.en.svg" width="100%" alt="timeline flow"></picture>
+
+<details><summary>Figure description</summary>
+
+Chain of six steps, left to right: ECP session 2026-04-04, cross-comparison 2026-04-06, validation 2026-04-06, AI pipeline 2026-04-07, LLM analysis 2026-04-07, report published 2026-04-07. The first and the last are marked.
+
+</details>
 
 Original figure: [`charts/mermaid/root_5.png`](../charts/mermaid/root_5.png) (Mermaid: [`root_5.mmd`](../charts/mermaid/root_5.mmd))
 

@@ -11,7 +11,13 @@
 ## Одиннадцать треков
 
 <div align="center">
-<a href="assets/diagrams/tracks-map.ru.svg"><img src="assets/diagrams/tracks-map.ru.svg" width="100%" alt="Одиннадцать карточек треков четырёх видов. Эксперимент: трек 1, артефакт UAP-FRAG-001 и один сеанс с тремя перципиентами. Архивы внешнего материала: треки 2, 3, 4, 10 и 11. Слои анализа: треки 5, 6, 7 и 8. Каталог: трек 9. Каждая карточка несёт слово-состояние."></a>
+<a href="assets/diagrams/tracks-map.ru.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/tracks-map-mobile.ru.svg"><img src="assets/diagrams/tracks-map.ru.svg" width="100%" alt="Одиннадцать карточек треков четырёх видов. Эксперимент: трек 1, артефакт UAP-FRAG-001 и один сеанс с тремя перципиентами. Архивы внешнего материала: треки 2, 3, 4, 10 и 11. Слои анализа: треки 5, 6, 7 и 8. Каталог: трек 9. Каждая карточка несёт слово-состояние."></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+Одиннадцать карточек треков четырёх видов. Эксперимент (золото): трек 1, артефакт UAP-FRAG-001, один сеанс с 3 перципиентами, 3 ИИ-отчёта и конвейер из 10 стадий зрения. Архивы внешнего материала (бирюза): трек 2 Лазар (26 транскриптов), трек 3 Чернобров (22), трек 4 Дубна, трек 10 Герштейн (62), трек 11 PURSUE (225 записей, 284 транскриптов). Слои анализа (фиолет): трек 5 метод OSINT, трек 6 люди, трек 7 корпорации, трек 8 синтез. Каталог (синий): трек 9 литература. Каждая карточка кончается словом-состоянием.
+
+</details>
 </div>
 
 | Трек | Предмет | Статус | Главный файл |
@@ -66,7 +72,13 @@
 Интервью ASRP.media с неразглашённым высокопоставленным представителем **Объединённого института ядерных исследований (ОИЯИ)**, записанное **28 сентября 2021** и опубликованное **9 декабря 2025**. Трек включает сырой транскрипт аудио, дословный EN/RU опубликованный текст, мастер-таблицу утверждений, проверенную историю ОИЯИ, **связку равноправных партнёров Россия + США (ОИЯИ Дубна ↔ LLNL, *Phys. Rev. C* 69, 021601(R) 2004)**, данные Фабрики сверхтяжёлых элементов (2020), аналогию БН-800 / МОКС, гипотезную рамку геологии Казахстана, контекст советских UAP-исследований (SETKA-AN / SETKA-MO) и **9 визуальных схем** (разделение ролей, детективная доска, поток синтеза, хронология США, заявление vs. реальность, hotspots Казахстана, граф связей, хронология 1989–2026, карта аэрокосмоса СССР).
 
 <div align="center">
-<img src="assets/diagrams/detective-board.ru.svg" width="100%" alt="Превью детективной доски по 115 элементу">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/detective-board-mobile.ru.svg"><img src="assets/diagrams/detective-board.ru.svg" width="100%" alt="Превью детективной доски по 115 элементу"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Доска людей, мест, доказательств и красных флагов. Лазар утверждает S-4 и в 1989 году заявляет, что элемент 115 это стабильное топливо; утверждение не выдерживает проверки: стабильный изотоп не наблюдался, есть только единичные атомы с жизнью менее секунды. LLNL отправляет мишень америций-243 в ОИЯИ (Дубна), который даёт пучок кальция-48; оба ведут к статье Phys. Rev. C 69, 021601(R) от 2 февраля 2004 и к результату московий, Z = 115, названный IUPAC 28 ноября 2016. GSI и Lund независимо подтвердили его в августе 2013. Вторая нить связывает Банченко, ASRP.media, интервью 2021 года, опубликованное в декабре 2025, и взаимодействие Cardillo в LinkedIn в апреле 2026.
+
+</details>
 <br><sub>Исходная схема: <a href="../dubna-element-115-analysis/diagrams/rendered/detective_board.png"><code>dubna-element-115-analysis/diagrams/rendered/detective_board.png</code></a></sub>
 </div>
 
@@ -113,7 +125,13 @@
 **Главный файл:** [`osint-intelligence-analysis/README.md`](../osint-intelligence-analysis/README.md)
 
 <div align="center">
-<img src="assets/diagrams/validation-pipeline.ru.svg" width="100%" alt="Конвейер валидации OSINT">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/validation-pipeline-mobile.ru.svg"><img src="assets/diagrams/validation-pipeline.ru.svg" width="100%" alt="Конвейер валидации OSINT"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Схема метода сверху вниз. Семь шагов в цепочке: изоляция параметров, поиск порога, временная структура, мультиканальная проверка, масштабирование, моделирование, краш-тест гипотезы. Они ведут к проверке по пяти критериям приёмки: воспроизводится, имеет порог, имеет сигнатуру, масштабируется, не укладывается в существующую модель. Если выполнены все пять, итог: новый физический режим. Проверка также отсеивает три типа ошибок: одиночный странный сигнал, неучтённые шум и артефакты, смешение процессов.
+
+</details>
 <br><sub>Исходная схема: <a href="../osint-intelligence-analysis/diagrams/rendered/validation_pipeline.png"><code>osint-intelligence-analysis/diagrams/rendered/validation_pipeline.png</code></a></sub>
 </div>
 
@@ -133,7 +151,13 @@
 **Главный файл:** [`people-analysis/README.md`](../people-analysis/README.md). Файлы по отдельным людям на этих страницах не пересказываются (содержание о частных лицах). Дата ФБР взята из пересказа одного автора на YouTube; README самого трека оценивает уровень этого провенанса и не относит ни один из случаев к UAP-деятельности.
 
 <div align="center">
-<img src="assets/diagrams/cluster-map.ru.svg" width="100%" alt="Анализ людей, карта институциональных кластеров">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/cluster-map-mobile.ru.svg"><img src="assets/diagrams/cluster-map.ru.svg" width="100%" alt="Анализ людей, карта институциональных кластеров"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Восемь учреждений слева, одиннадцать пронумерованных случаев справа, люди не названы. Лос-Аламос: случаи 1 (исчез(ла) в июне 2025) и 2 (исчез(ла) в мае 2025). NASA JPL: случай 3 (исчез(ла) в 2025), случаи 4 и 5 (умерли, причина неясна). AFRL: случай 6 (исчез(ла) в феврале 2026). МТИ, Центр науки о плазме и термоядерного синтеза: случай 7 (убит(а), подозреваемый назван, декабрь 2025). Caltech: случай 8 (застрелен(а) дома, февраль 2026). Kansas City National Security Campus: случай 9 (исчез(ла) в 2025). Institute For Exotic Sciences, Алабама: случай 10 (умер(ла), причина неясна, 2022). Novarti, Массачусетс: случай 11 (тело найдено в озере).
+
+</details>
 <br><sub>Исходная схема: <a href="../people-analysis/diagrams/rendered/institutional_cluster_map.png"><code>people-analysis/diagrams/rendered/institutional_cluster_map.png</code></a></sub>
 </div>
 
@@ -146,7 +170,13 @@
 **Главный файл:** [`corporate-economic-analysis/README.md`](../corporate-economic-analysis/README.md)
 
 <div align="center">
-<img src="assets/diagrams/s4-contractor-bridge.ru.svg" width="100%" alt="Мост подрядчика Lazar S-4">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/s4-contractor-bridge-mobile.ru.svg"><img src="assets/diagrams/s4-contractor-bridge.ru.svg" width="100%" alt="Мост подрядчика Lazar S-4"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Граф. Три источника показаний из трека 2 (KLAS-TV 1989, Lazar Tape 1991, JRE 2019 и 2025) называют EG&amp;G Special Projects работодателем Лазара. EG&amp;G поглощена URS (2002), URS поглощена AECOM (2014), Amentum выделена из AECOM (2020). К графу привязаны две гипотезы: EG&amp;G как подрядчик S-4 (один источник, Лазар) и Amentum как преемник EG&amp;G (задокументировано). Трек 7 объединяет Amentum и EG&amp;G.
+
+</details>
 <br><sub>Исходная схема: <a href="../corporate-economic-analysis/diagrams/rendered/lazar_s4_contractor_bridge.png"><code>corporate-economic-analysis/diagrams/rendered/lazar_s4_contractor_bridge.png</code></a></sub>
 </div>
 
@@ -157,7 +187,13 @@
 v4 вводит явное кросс-архивное **замкнутое прочтение** — Лазар (Трек 2) → утверждение про Элемент 115 как топливо → синтез JINR-LLNL (Трек 4) → операторский консорциум LLNL → Amentum (Трек 7) → EG&G (заявленный работодатель Лазара). Прочтение — отображение пространства гипотез, а не утверждение об институциональном конвейере.
 
 <div align="center">
-<img src="assets/diagrams/fuel-loop.ru.svg" width="100%" alt="Замкнутый контур цепочки топливоснабжения">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/fuel-loop-mobile.ru.svg"><img src="assets/diagrams/fuel-loop.ru.svg" width="100%" alt="Замкнутый контур цепочки топливоснабжения"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Граф вокруг одной гипотезы. Лазар называет работодателем EG&amp;G, а топливом реактора S-4 элемент 115. Элемент 115 (московий) синтезирован в 2003 и 2004 в ОИЯИ (Дубна) с мишенью америций-243 от LLNL, что задокументировано в Phys. Rev. C 69 (2004). LLNS LLC управляет LLNL, Amentum входит в консорциум. EG&amp;G (1947) стала URS (2002), AECOM (2014) и Amentum, что замыкает контур к EG&amp;G. Оценки уверенности принадлежат исходной схеме.
+
+</details>
 <br><sub>Исходная схема: <a href="../corporate-economic-analysis/diagrams/rendered/dubna_lazar_amentum_llnl_fuel_loop.png"><code>corporate-economic-analysis/diagrams/rendered/dubna_lazar_amentum_llnl_fuel_loop.png</code></a></sub>
 </div>
 
@@ -168,14 +204,26 @@ v4 вводит явное кросс-архивное **замкнутое пр
 - **[Кросс-архивный синтез](../analysis/cross-archive-synthesis.md)**: задокументированные и оспариваемые пересечения Лазара / Черноброва / Дубны по трём темам: элемент 115 / Московий, гравитация и пространство-время, советская аэрокосмическая линия преемственности. Схема: перерисована ниже.
 
 <div align="center">
-<img src="assets/diagrams/cross-archive-links.ru.svg" width="100%" alt="cross archive links">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/cross-archive-links-mobile.ru.svg"><img src="assets/diagrams/cross-archive-links.ru.svg" width="100%" alt="cross archive links"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Граф пяти архивов (Лазар, Чернобров, Дубна, PURSUE R01 и R02, Герштейн) и пяти тем: элемент 115 и московий, время и пространство-время, советская аэрокосмическая линия, линия федерального раскрытия США, плазменные явления США, Великобритании и СССР. Толстые сплошные рёбра связывают элементы одного архива; подписанные пунктирные рёбра связывают элементы архивов с темами и с элементами других архивов. Связи это тематические прочтения страницы синтеза.
+
+</details>
 <br><sub>Исходная схема: <a href="../charts/mermaid/cross_archive_links.png"><code>charts/mermaid/cross_archive_links.png</code></a></sub>
 </div>
 
 - **[Таксономия происхождения UAP](../analysis/uap-taxonomy.md)**: трёхкатегорная классификация происхождения, предложенная Денисом Банченко (межзвёздные / параллельная реальность / темпоральные), и соответствие каждого архива одной или нескольким категориям; ECP-артефакт Трека 1 предварительно помещён в темпоральную категорию как рабочая гипотеза. Схема: перерисована ниже. Таксономия сама называет себя словарём, а не результатом исследования.
 
 <div align="center">
-<img src="assets/diagrams/uap-taxonomy.ru.svg" width="100%" alt="uap taxonomy">
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/uap-taxonomy-mobile.ru.svg"><img src="assets/diagrams/uap-taxonomy.ru.svg" width="100%" alt="uap taxonomy"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Дерево. Базовый термин ОАП с рамкой AIT делится на три категории происхождения: межзвёздные, параллельная реальность и темпоральные. Межзвёздные относятся к архиву Лазара и частично к архиву Дубны (только нарратив об элементе 115). Параллельная реальность относится к полевой работе Черноброва в аномальных зонах. Темпоральные относятся к экспериментам Черноброва с машиной времени и к ECP-артефакту как рабочей гипотезе.
+
+</details>
 <br><sub>Исходная схема: <a href="../charts/mermaid/uap_taxonomy.png"><code>charts/mermaid/uap_taxonomy.png</code></a></sub>
 </div>
 

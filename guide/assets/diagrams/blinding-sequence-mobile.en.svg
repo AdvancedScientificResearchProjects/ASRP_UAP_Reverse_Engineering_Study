@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 861" width="420" height="861" role="img" aria-labelledby="t d">
+<title id="t">Who heard what before answering</title>
+<desc id="d">Sequence diagram of one group call with a moderator and three percipients P1, P2, P3, names withheld. The moderator prompts P1 first and receives a raw response; prompts P2 after P1's answer, so P2 heard P1; prompts P3 after both, so P3 heard both. P1 is partly blind (saw the object earlier without explanation); P2 and P3 are compromised. Future sessions must be individual.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='861' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>BLINDING</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Who heard what before</text>
+<text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>answering</text>
+<text x='16' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>One group call, questions in sequence; names withheld</text>
+<rect x='16.0' y='146.0' width='104' height='36' rx='10' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='68' y='169.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Moderator</text>
+<rect x='134.0' y='146.0' width='76' height='36' rx='10' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='172' y='169.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>P1</text>
+<rect x='232.0' y='146.0' width='76' height='36' rx='10' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='270' y='169.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>P2</text>
+<rect x='326.0' y='146.0' width='76' height='36' rx='10' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='364' y='169.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>P3</text>
+<line x1='68' y1='184.0' x2='68' y2='512.0' stroke='#2a3b78' stroke-width='1.4' stroke-dasharray='3 6' stroke-opacity='0.8'/>
+<line x1='172' y1='184.0' x2='172' y2='512.0' stroke='#2a3b78' stroke-width='1.4' stroke-dasharray='3 6' stroke-opacity='0.8'/>
+<line x1='270' y1='184.0' x2='270' y2='512.0' stroke='#2a3b78' stroke-width='1.4' stroke-dasharray='3 6' stroke-opacity='0.8'/>
+<line x1='364' y1='184.0' x2='364' y2='512.0' stroke='#2a3b78' stroke-width='1.4' stroke-dasharray='3 6' stroke-opacity='0.8'/>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M72.0,222.0 L168.0,222.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)' stroke-opacity='0.9'></path>
+<text x='120.0' y='213.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Prompt first</text>
+<defs><marker id='mffcf5c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
+<path d='M168.0,274.0 L72.0,274.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)' stroke-opacity='0.9'></path>
+<text x='120.0' y='265.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Raw response</text>
+<path d='M72.0,326.0 L266.0,326.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)' stroke-opacity='0.9'></path>
+<text x='169.0' y='317.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Prompt after P1's answer</text>
+<path d='M266.0,378.0 L72.0,378.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)' stroke-opacity='0.9'></path>
+<text x='169.0' y='369.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Response, P1's answer heard</text>
+<path d='M72.0,430.0 L360.0,430.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)' stroke-opacity='0.9'></path>
+<text x='216.0' y='421.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Prompt after P1 and P2</text>
+<path d='M360.0,482.0 L72.0,482.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)' stroke-opacity='0.9'></path>
+<text x='216.0' y='473.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Response, both answers heard</text>
+<rect x='16.0' y='530.0' width='388.0' height='81.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='28.0' y='558.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>P1</text>
+<rect x='28.5' y='569.5' width='9' height='9' rx='1.5' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='28.5' y='569.5' width='4.5' height='9' fill='#ffcf5c'/>
+<text x='42.0' y='579.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>PARTLY BLIND</text>
+<text x='28.0' y='598.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>saw the object earlier, without explanation</text>
+<rect x='16.0' y='621.0' width='388.0' height='81.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='28.0' y='649.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>P2</text>
+<path d='M28.5 660.5 l9 9 M37.5 660.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='42.0' y='670.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>COMPROMISED</text>
+<text x='28.0' y='689.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>heard P1 before answering</text>
+<rect x='16.0' y='712.0' width='388.0' height='81.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='28.0' y='740.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>P3</text>
+<path d='M28.5 751.5 l9 9 M37.5 751.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='42.0' y='761.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>COMPROMISED</text>
+<text x='28.0' y='780.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>heard P1 and P2 before answering</text>
+<text x='16' y='822.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Future sessions must be conducted individually (validation</text>
+<text x='16' y='841.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>report, section 6).</text>
+</svg>
