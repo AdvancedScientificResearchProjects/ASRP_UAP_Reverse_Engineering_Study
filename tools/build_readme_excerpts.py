@@ -64,7 +64,7 @@ def rebase(line, page_file):
         return "guide/" + target
 
     line = re.sub(r"\]\(([^)\s]+)\)", lambda m: "](" + fix(m.group(1)) + ")", line)
-    return re.sub(r"(src|href)=\"([^\"]+)\"", lambda m: '%s="%s"' % (m.group(1), fix(m.group(2))), line)
+    return re.sub(r"(src|href|srcset)=\"([^\"]+)\"", lambda m: '%s="%s"' % (m.group(1), fix(m.group(2))), line)
 
 
 def render(page, index, opts, ru):

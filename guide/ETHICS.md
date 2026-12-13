@@ -10,12 +10,10 @@
 
 ## Data classification and privacy
 
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| **PUBLIC** | Open | GREEN | General information |
-| **RESEARCH** | Team Only | YELLOW | Research data |
-| **RESTRICTED** | Core Team | RED | Sensitive analysis |
-| **INTERNAL** | Director Only | BLACK | Director-level review only |
+- *Level:* **PUBLIC**<br>*Access:* Open<br>*Marking:* GREEN<br>*Description:* General information
+- *Level:* **RESEARCH**<br>*Access:* Team Only<br>*Marking:* YELLOW<br>*Description:* Research data
+- *Level:* **RESTRICTED**<br>*Access:* Core Team<br>*Marking:* RED<br>*Description:* Sensitive analysis
+- *Level:* **INTERNAL**<br>*Access:* Director Only<br>*Marking:* BLACK<br>*Description:* Director-level review only
 
 **What is withheld on these pages.** The three percipients are not named and no per-person data is shown; their matrices are redrawn as P1 to P3. The primary percipient reports and the sketch inventory carry names and personal impressions and stay in the repository; the sketches may not be reproduced outside the ECP study without consent. The per-person files of Track 6 (private persons) and the HSP scan dossiers of Track 7 (public executives, described as subjective percipient observations) are not summarised. No personal e-mail addresses appear. The FBI consolidation date and similar claims are marked as unverified where they are repeated.
 

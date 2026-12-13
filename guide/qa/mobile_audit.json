@@ -1,0 +1,244 @@
+{
+ "summary": {
+  "schema": "asrp.mobile_audit.v1",
+  "viewport": [
+   390,
+   844
+  ],
+  "pages": 22,
+  "pages_with_issues": 4,
+  "issues_by_kind": {
+   "code_scroll": 4
+  },
+  "thresholds": {
+   "min_text_px": 9.0,
+   "max_table_screens": 1.0,
+   "tall_row_px": 400
+  },
+  "note": "Local approximation of GitHub Markdown rendering at phone width; not GitHub itself."
+ },
+ "pages": [
+  {
+   "page": "README.md",
+   "screens_tall": 29.7,
+   "screens_tall_open": 31.9,
+   "folded_blocks": 6,
+   "tables": 3,
+   "pictures": 24,
+   "issues": [
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 2.99
+    }
+   ]
+  },
+  {
+   "page": "README.ru.md",
+   "screens_tall": 32.4,
+   "screens_tall_open": 34.9,
+   "folded_blocks": 6,
+   "tables": 3,
+   "pictures": 24,
+   "issues": [
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 3.04
+    }
+   ]
+  },
+  {
+   "page": "guide/ECOSYSTEM.md",
+   "screens_tall": 5.5,
+   "screens_tall_open": 5.9,
+   "folded_blocks": 1,
+   "tables": 3,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "guide/ECOSYSTEM.ru.md",
+   "screens_tall": 6.3,
+   "screens_tall_open": 6.8,
+   "folded_blocks": 1,
+   "tables": 3,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "guide/ETHICS.md",
+   "screens_tall": 2.4,
+   "screens_tall_open": 2.4,
+   "folded_blocks": 0,
+   "tables": 2,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/ETHICS.ru.md",
+   "screens_tall": 2.7,
+   "screens_tall_open": 2.7,
+   "folded_blocks": 0,
+   "tables": 2,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/EVIDENCE.md",
+   "screens_tall": 10.7,
+   "screens_tall_open": 11.3,
+   "folded_blocks": 1,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "guide/EVIDENCE.ru.md",
+   "screens_tall": 11.8,
+   "screens_tall_open": 12.5,
+   "folded_blocks": 1,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "guide/EXPERIMENT.md",
+   "screens_tall": 19.1,
+   "screens_tall_open": 21.8,
+   "folded_blocks": 9,
+   "tables": 2,
+   "pictures": 9,
+   "issues": []
+  },
+  {
+   "page": "guide/EXPERIMENT.ru.md",
+   "screens_tall": 20.6,
+   "screens_tall_open": 23.6,
+   "folded_blocks": 9,
+   "tables": 2,
+   "pictures": 9,
+   "issues": []
+  },
+  {
+   "page": "guide/FIGURES.md",
+   "screens_tall": 37.1,
+   "screens_tall_open": 37.1,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/FIGURES.ru.md",
+   "screens_tall": 38.4,
+   "screens_tall_open": 38.4,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/NAVIGATION.md",
+   "screens_tall": 4.2,
+   "screens_tall_open": 4.2,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": [
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 2.99
+    }
+   ]
+  },
+  {
+   "page": "guide/NAVIGATION.ru.md",
+   "screens_tall": 4.4,
+   "screens_tall_open": 4.4,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": [
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 3.04
+    }
+   ]
+  },
+  {
+   "page": "guide/OPEN.md",
+   "screens_tall": 4.7,
+   "screens_tall_open": 4.7,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/OPEN.ru.md",
+   "screens_tall": 5.0,
+   "screens_tall_open": 5.0,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/README.md",
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
+   "folded_blocks": 0,
+   "tables": 2,
+   "pictures": 10,
+   "issues": []
+  },
+  {
+   "page": "guide/README.ru.md",
+   "screens_tall": 2.2,
+   "screens_tall_open": 2.2,
+   "folded_blocks": 0,
+   "tables": 2,
+   "pictures": 10,
+   "issues": []
+  },
+  {
+   "page": "guide/STUDY.md",
+   "screens_tall": 4.5,
+   "screens_tall_open": 4.5,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/STUDY.ru.md",
+   "screens_tall": 5.1,
+   "screens_tall_open": 5.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/TRACKS.md",
+   "screens_tall": 31.8,
+   "screens_tall_open": 34.4,
+   "folded_blocks": 8,
+   "tables": 0,
+   "pictures": 8,
+   "issues": []
+  },
+  {
+   "page": "guide/TRACKS.ru.md",
+   "screens_tall": 34.7,
+   "screens_tall_open": 37.6,
+   "folded_blocks": 8,
+   "tables": 0,
+   "pictures": 8,
+   "issues": []
+  }
+ ]
+}

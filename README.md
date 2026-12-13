@@ -2,7 +2,13 @@
 
 <div align="center">
 
-<img src="guide/assets/banner/hero-banner.en.svg" width="100%" alt="UAP Reverse Engineering Study: a hub of eleven numbered tracks around one centre, gold for the one experiment, teal for archives, violet for analysis layers, blue for the catalog; three computed figures: tracks and files, one session with three percipients, blinding compromised for two of three (generated illustration)">
+<picture><source media="(max-width: 600px)" srcset="guide/assets/banner/hero-banner-mobile.en.svg"><img src="guide/assets/banner/hero-banner.en.svg" width="100%" alt="UAP Reverse Engineering Study: a hub of eleven numbered tracks around one centre, gold for the one experiment, teal for archives, violet for analysis layers, blue for the catalog; three computed figures: tracks and files, one session with three percipients, blinding compromised for two of three (generated illustration)"></picture>
+
+<details><summary>Figure description</summary>
+
+Generated illustration, not a screenshot. A central hub with 11 numbered dots for the 11 tracks: gold for the one experiment (Track 1), teal for archives of external material, violet for analysis layers, blue for the literature catalog. Title, and three figures computed from the repository: 11 tracks and 1517 files, one percipient session with 3 percipients, blinding compromised for 2 of 3.
+
+</details>
 
 # UAP REVERSE ENGINEERING STUDY
 
@@ -50,17 +56,15 @@
 
 ## Quick navigation
 
-| &nbsp;&nbsp;Icon&nbsp;&nbsp; | Section | What is inside |
-|:---:|---|---|
-| <img src="guide/assets/icons/study.svg" width="44" alt="study icon"> | **[The study](guide/STUDY.md)** | what the hub is, what it is not, the team, version and status |
-| <img src="guide/assets/icons/tracks.svg" width="44" alt="tracks icon"> | **[Tracks](guide/TRACKS.md)** | the <!--n:tracks-->11<!--/n--> tracks: archives of external material, analysis layers, literature catalog |
-| <img src="guide/assets/icons/experiment.svg" width="44" alt="experiment icon"> | **[Track 1: the experiment](guide/EXPERIMENT.md)** | the ECP session, blinding, responses against the reference, AI results |
-| <img src="guide/assets/icons/evidence.svg" width="44" alt="evidence icon"> | **[Evidence](guide/EVIDENCE.md)** | what is shown, claimed, not yet done; claims found only in the graph |
-| <img src="guide/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[ASRP ecosystem, IP and course](guide/ECOSYSTEM.md)** | the stated loop, patent connection, OSF, sibling repositories and patents |
-| <img src="guide/assets/icons/navigation.svg" width="44" alt="navigation icon"> | **[Navigation and structure](guide/NAVIGATION.md)** | where things are, reading routes, archive branches, the folder tree |
-| <img src="guide/assets/icons/open.svg" width="44" alt="open icon"> | **[Open questions](guide/OPEN.md)** | inconsistencies and what would settle the main questions |
-| <img src="guide/assets/icons/archive.svg" width="44" alt="figures icon"> | **[Figure gallery](guide/FIGURES.md)** | every figure the repository tracks, one row each, with the redrawn diagrams |
-| <img src="guide/assets/icons/ethics.svg" width="44" alt="ethics icon"> | **[Ethics, IP and security](guide/ETHICS.md)** | classification, what is withheld, contact, disclaimer |
+- <img src="guide/assets/icons/study.svg" width="28" alt="study icon"> **[The study](guide/STUDY.md)**: what the hub is, what it is not, the team, version and status
+- <img src="guide/assets/icons/tracks.svg" width="28" alt="tracks icon"> **[Tracks](guide/TRACKS.md)**: the <!--n:tracks-->11<!--/n--> tracks: archives of external material, analysis layers, literature catalog
+- <img src="guide/assets/icons/experiment.svg" width="28" alt="experiment icon"> **[Track 1: the experiment](guide/EXPERIMENT.md)**: the ECP session, blinding, responses against the reference, AI results
+- <img src="guide/assets/icons/evidence.svg" width="28" alt="evidence icon"> **[Evidence](guide/EVIDENCE.md)**: what is shown, claimed, not yet done; claims found only in the graph
+- <img src="guide/assets/icons/ecosystem.svg" width="28" alt="ecosystem icon"> **[ASRP ecosystem, IP and course](guide/ECOSYSTEM.md)**: the stated loop, patent connection, OSF, sibling repositories and patents
+- <img src="guide/assets/icons/navigation.svg" width="28" alt="navigation icon"> **[Navigation and structure](guide/NAVIGATION.md)**: where things are, reading routes, archive branches, the folder tree
+- <img src="guide/assets/icons/open.svg" width="28" alt="open icon"> **[Open questions](guide/OPEN.md)**: inconsistencies and what would settle the main questions
+- <img src="guide/assets/icons/archive.svg" width="28" alt="figures icon"> **[Figure gallery](guide/FIGURES.md)**: every figure the repository tracks, one row each, with the redrawn diagrams
+- <img src="guide/assets/icons/ethics.svg" width="28" alt="ethics icon"> **[Ethics, IP and security](guide/ETHICS.md)**: classification, what is withheld, contact, disclaimer
 
 Full list: [guide index](guide/README.md).
 
@@ -94,22 +98,26 @@ Full page: [The study](guide/STUDY.md)
 
 <!-- excerpt TRACKS 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/tracks-map.en.svg"><img src="guide/assets/diagrams/tracks-map.en.svg" width="100%" alt="Eleven track cards in four kinds. Experiment: Track 1, the artifact UAP-FRAG-001 with one session of three percipients. Archives of external material: Tracks 2, 3, 4, 10 and 11. Analysis layers: Tracks 5, 6, 7 and 8. Catalog: Track 9. Each card carries a state word."></a>
+<a href="guide/assets/diagrams/tracks-map.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/tracks-map-mobile.en.svg"><img src="guide/assets/diagrams/tracks-map.en.svg" width="100%" alt="Eleven track cards in four kinds. Experiment: Track 1, the artifact UAP-FRAG-001 with one session of three percipients. Archives of external material: Tracks 2, 3, 4, 10 and 11. Analysis layers: Tracks 5, 6, 7 and 8. Catalog: Track 9. Each card carries a state word."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Eleven track cards in four kinds. Experiment (gold): Track 1, the artifact UAP-FRAG-001 with one percipient session of 3 percipients, 3 AI reports and a 10-stage vision pipeline. Archives of external material (teal): Track 2 Lazar (26 transcripts), Track 3 Chernobrov (22), Track 4 Dubna, Track 10 Gershtein (62), Track 11 PURSUE (225 records, 284 transcripts). Analysis layers (violet): Track 5 OSINT method, Track 6 people, Track 7 corporate, Track 8 synthesis. Catalog (blue): Track 9 literature. Every card ends with a state word.
+
+</details>
 </div>
 
-| Track | Subject | Status | Lead file |
-|---|---|---|---|
-| **1. Artifact investigation** | UAP-FRAG-001 ECP+AI multi-pipeline | Available | [Track 1](guide/EXPERIMENT.md) |
-| **2. Bob Lazar archive** | Lazar interview corpus 1989–2026 (S-4, element 115, gravity propulsion) | Available | [`bob-lazar-archive/README.md`](bob-lazar-archive/README.md) |
-| **3. Vadim Chernobrov archive** | Kosmopoisk Russian field research 1988–2017 (time-machine, anomalous zones) | Available | [`chernobrov-archive/README.md`](chernobrov-archive/README.md) |
-| **4. Dubna / Element 115** | ASRP.media JINR+LLNL interview, moscovium synthesis 2003 | Available | [`dubna-element-115-analysis/README.md`](dubna-element-115-analysis/README.md) |
-| **5. OSINT + Intelligence Analysis** | Methodology layer — signature analysis, anomaly classification, validation pipeline | Available | [`osint-intelligence-analysis/README.md`](osint-intelligence-analysis/README.md) |
-| **6. People analysis** | 11 scientist deaths/disappearances cluster (FBI 2026-04-19 announcement) | Available | [`people-analysis/README.md`](people-analysis/README.md) |
-| **7. Corporate / economic analysis** | EG&G → Amentum corporate genealogy + 4 engineering primes + 2 HSP-scanned Amentum executives + Honeywell + EG&G historical sub-units + 11-inventor patents inventory + theoretical-foundations sub-archive (Morgan / Frolov / scalar-vortex literature) | Available | [`corporate-economic-analysis/README.md`](corporate-economic-analysis/README.md) |
-| **8. Cross-archive synthesis** | Themes spanning multiple tracks | Available | [`analysis/cross-archive-synthesis.md`](analysis/cross-archive-synthesis.md) |
-| **9. UAP scientific publications corpus** | Public-source literature catalog: peer-reviewed UAP physics + social-science + government reports + observation-program technical outputs | Available | [`uap-scientific-publications/README.md`](uap-scientific-publications/README.md) |
-| **10. Gershtein archive** | Mikhail Gershtein interview corpus (~62 interviews), Soviet UAP research programs, plasma phenomena, NDE/UAP cross-references | Available | [`gershtein-archive/README.md`](gershtein-archive/README.md) |
-| **11. PURSUE Declassification** | DoW/FBI/NASA/State/**CIA/DOE/ODNI** UAP records — Release 01 (161 records, 2026-05-08) + **Release 02 (64 records, 2026-05-22)** = **225 total**: 127 PDFs + 79 mp4/aud + 14 jpg; 164 per-doc cards, 8 topical syntheses, MASTER extended (§§12–14 for R02); 0 source-code overlap between releases; new agencies **CIA / DOE / ODNI** introduced in R02 | Available | [`war-gov-pursue-archive/README.md`](war-gov-pursue-archive/README.md) |
+- *Track:* **1. Artifact investigation**<br>*Subject:* UAP-FRAG-001 ECP+AI multi-pipeline<br>*Status:* Available<br>*Lead file:* [Track 1](guide/EXPERIMENT.md)
+- *Track:* **2. Bob Lazar archive**<br>*Subject:* Lazar interview corpus 1989–2026 (S-4, element 115, gravity propulsion)<br>*Status:* Available<br>*Lead file:* [`bob-lazar-archive/README.md`](bob-lazar-archive/README.md)
+- *Track:* **3. Vadim Chernobrov archive**<br>*Subject:* Kosmopoisk Russian field research 1988–2017 (time-machine, anomalous zones)<br>*Status:* Available<br>*Lead file:* [`chernobrov-archive/README.md`](chernobrov-archive/README.md)
+- *Track:* **4. Dubna / Element 115**<br>*Subject:* ASRP.media JINR+LLNL interview, moscovium synthesis 2003<br>*Status:* Available<br>*Lead file:* [`dubna-element-115-analysis/README.md`](dubna-element-115-analysis/README.md)
+- *Track:* **5. OSINT + Intelligence Analysis**<br>*Subject:* Methodology layer — signature analysis, anomaly classification, validation pipeline<br>*Status:* Available<br>*Lead file:* [`osint-intelligence-analysis/README.md`](osint-intelligence-analysis/README.md)
+- *Track:* **6. People analysis**<br>*Subject:* 11 scientist deaths/disappearances cluster (FBI 2026-04-19 announcement)<br>*Status:* Available<br>*Lead file:* [`people-analysis/README.md`](people-analysis/README.md)
+- *Track:* **7. Corporate / economic analysis**<br>*Subject:* EG&G → Amentum corporate genealogy + 4 engineering primes + 2 HSP-scanned Amentum executives + Honeywell + EG&G historical sub-units + 11-inventor patents inventory + theoretical-foundations sub-archive (Morgan / Frolov / scalar-vortex literature)<br>*Status:* Available<br>*Lead file:* [`corporate-economic-analysis/README.md`](corporate-economic-analysis/README.md)
+- *Track:* **8. Cross-archive synthesis**<br>*Subject:* Themes spanning multiple tracks<br>*Status:* Available<br>*Lead file:* [`analysis/cross-archive-synthesis.md`](analysis/cross-archive-synthesis.md)
+- *Track:* **9. UAP scientific publications corpus**<br>*Subject:* Public-source literature catalog: peer-reviewed UAP physics + social-science + government reports + observation-program technical outputs<br>*Status:* Available<br>*Lead file:* [`uap-scientific-publications/README.md`](uap-scientific-publications/README.md)
+- *Track:* **10. Gershtein archive**<br>*Subject:* Mikhail Gershtein interview corpus (~62 interviews), Soviet UAP research programs, plasma phenomena, NDE/UAP cross-references<br>*Status:* Available<br>*Lead file:* [`gershtein-archive/README.md`](gershtein-archive/README.md)
+- *Track:* **11. PURSUE Declassification**<br>*Subject:* DoW/FBI/NASA/State/**CIA/DOE/ODNI** UAP records — Release 01 (161 records, 2026-05-08) + **Release 02 (64 records, 2026-05-22)** = **225 total**: 127 PDFs + 79 mp4/aud + 14 jpg; 164 per-doc cards, 8 topical syntheses, MASTER extended (§§12–14 for R02); 0 source-code overlap between releases; new agencies **CIA / DOE / ODNI** introduced in R02<br>*Status:* Available<br>*Lead file:* [`war-gov-pursue-archive/README.md`](war-gov-pursue-archive/README.md)
 
 The tracks index above is the central navigation. Each track is independent: open the lead file to enter that track's primary material. All eleven tracks are now available, each with content in the repository; Track 1 and Track 8 live in root folders (`analysis/`, `reports/`, `experiments/`, `pipeline/`, `data/`, `charts/`), the other nine have their own folder. Only Track 1 is an experiment.
 <!-- /excerpt -->
@@ -124,33 +132,35 @@ Full page: [Tracks](guide/TRACKS.md)
 <!-- excerpt EXPERIMENT 0 -->
 One object (`UAP-FRAG-001`), one percipient session, a <!--n:pipeline_stages-->10<!--/n-->-stage computer-vision pipeline and a control test. The numbers below are the previous README's table; the right-hand column says what kind of number each is.
 
-| Parameter | Value | Status |
-|---|---|---|
-| **Artifact ID** | `UAP-FRAG-001` | Active case |
-| **Primary ECP session** | `ECP-2026-04-04` | Completed |
-| **Recorded percipient reports** | 3 | Available |
-| **Verifiable reference parameters** | 10 | Validated (the Russian text says "compared") |
-| **Exact matches** | 7/10 | Descriptive |
-| **Partial or indirect matches** | 2/10 | Descriptive |
-| **Complete misses** | 1/10 | Descriptive |
-| **Repeated themes across all 3 responses** | 4 | Descriptive |
-| **Known methodological limitation** | Compromised blinding for 2 later percipients | Critical |
-| **Protocol version** | 2.0 | Synchronized |
+- *Parameter:* **Artifact ID**<br>*Value:* `UAP-FRAG-001`<br>*Status:* Active case
+- *Parameter:* **Primary ECP session**<br>*Value:* `ECP-2026-04-04`<br>*Status:* Completed
+- *Parameter:* **Recorded percipient reports**<br>*Value:* 3<br>*Status:* Available
+- *Parameter:* **Verifiable reference parameters**<br>*Value:* 10<br>*Status:* Validated (the Russian text says "compared")
+- *Parameter:* **Exact matches**<br>*Value:* 7/10<br>*Status:* Descriptive
+- *Parameter:* **Partial or indirect matches**<br>*Value:* 2/10<br>*Status:* Descriptive
+- *Parameter:* **Complete misses**<br>*Value:* 1/10<br>*Status:* Descriptive
+- *Parameter:* **Repeated themes across all 3 responses**<br>*Value:* 4<br>*Status:* Descriptive
+- *Parameter:* **Known methodological limitation**<br>*Value:* Compromised blinding for 2 later percipients<br>*Status:* Critical
+- *Parameter:* **Protocol version**<br>*Value:* 2.0<br>*Status:* Synchronized
 
 <div align="center">
-<a href="guide/assets/diagrams/ecp-validation.en.svg"><img src="guide/assets/diagrams/ecp-validation.en.svg" width="100%" alt="Ten reference parameters in rows against three percipients P1 to P3: exact, partial, incorrect or no data, with a summary per row. Seven of ten parameters have an exact match, two partial, one miss (variable radioactivity, not detected). Descriptive only because blinding was compromised for P2 and P3."></a>
+<a href="guide/assets/diagrams/ecp-validation.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/ecp-validation-mobile.en.svg"><img src="guide/assets/diagrams/ecp-validation.en.svg" width="100%" alt="Ten reference parameters in rows against three percipients P1 to P3: exact, partial, incorrect or no data, with a summary per row. Seven of ten parameters have an exact match, two partial, one miss (variable radioactivity, not detected). Descriptive only because blinding was compromised for P2 and P3."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Ten reference parameters in rows, three percipient columns P1 to P3 (exact, partial, incorrect, no data) and a summary. Beacon: 2 exact, 1 partial. System: 3 exact. No consciousness: 3 exact. Terrain: 1 exact. Non-terrestrial: 3 exact. Stationary: 1 incorrect. Temporal navigation: 1 indirect. Biometal: 3 partial. Variable radioactivity: not detected. Courier: 2 exact. Totals: 7 of 10 with an exact match, 2 partial, 1 miss. Descriptive only because blinding was compromised.
+
+</details>
 </div>
 
 **Key metrics.**
 
-| Metric | Value | Interpretation |
-|---|---|---|
-| **Percipient count** | 3 | Small exploratory session |
-| **All-response repeated themes** | 4 | Beacon-like function, larger system, no consciousness, non-terrestrial origin |
-| **Exact-or-partial coverage** | 9/10 | Broad descriptive overlap with disclosed reference |
-| **Direct contradiction count** | 1 | Flight vs stationary placement |
-| **Undetected reference property** | 1 | Variable radioactivity |
-| **Later percipients with compromised blinding** | 2/3 | Limits independent interpretation |
+- *Metric:* **Percipient count**<br>*Value:* 3<br>*Interpretation:* Small exploratory session
+- *Metric:* **All-response repeated themes**<br>*Value:* 4<br>*Interpretation:* Beacon-like function, larger system, no consciousness, non-terrestrial origin
+- *Metric:* **Exact-or-partial coverage**<br>*Value:* 9/10<br>*Interpretation:* Broad descriptive overlap with disclosed reference
+- *Metric:* **Direct contradiction count**<br>*Value:* 1<br>*Interpretation:* Flight vs stationary placement
+- *Metric:* **Undetected reference property**<br>*Value:* 1<br>*Interpretation:* Variable radioactivity
+- *Metric:* **Later percipients with compromised blinding**<br>*Value:* 2/3<br>*Interpretation:* Limits independent interpretation
 
 The current Track 1 material is strongest where it separates raw percipient records, descriptive overlap analysis, and later validation against disclosed reference data.
 
@@ -169,19 +179,23 @@ A <!--n:pipeline_stages-->10<!--/n-->-stage pipeline (`pipeline/`) runs on one p
 
 **Key AI findings.**
 
-| Finding | Confidence | Method | Report |
-|---|---|---|---|
-| Biological/coral material family | 0.98 sigmoid (cropped image) | SigLIP2 | [AI-2026-04-07-001](reports/ai_reports/AI-2026-04-07-001.md) |
-| Sea urchin fossil (Cidaridae) visual match | High | LLM visual | [AI-2026-04-07-001-llm](reports/ai_reports/AI-2026-04-07-001-llm-visual.md) |
-| No surface anomalies detected | Expected | EfficientAD + CLIP | [AI-2026-04-07-001](reports/ai_reports/AI-2026-04-07-001.md) |
-| Converges with ECP data ("coral-like") | Cross-method | AI + ECP | [Cross-comparison](analysis/cross_comparison.md) |
+- *Finding:* **Biological/coral material family**<br>*Confidence:* 0.98 sigmoid (cropped image)<br>*Method:* SigLIP2<br>*Report:* [AI-2026-04-07-001](reports/ai_reports/AI-2026-04-07-001.md)
+- *Finding:* **Sea urchin fossil (Cidaridae) visual match**<br>*Confidence:* High<br>*Method:* LLM visual<br>*Report:* [AI-2026-04-07-001-llm](reports/ai_reports/AI-2026-04-07-001-llm-visual.md)
+- *Finding:* **No surface anomalies detected**<br>*Confidence:* Expected<br>*Method:* EfficientAD + CLIP<br>*Report:* [AI-2026-04-07-001](reports/ai_reports/AI-2026-04-07-001.md)
+- *Finding:* **Converges with ECP data ("coral-like")**<br>*Confidence:* Cross-method<br>*Method:* AI + ECP<br>*Report:* [Cross-comparison](analysis/cross_comparison.md)
 
 > **Limitation:** RGB analysis cannot determine chemical composition, alloy type, or radioactivity. See [AI Protocol v3.1](experiments/protocol_ai.md#limitations--ограничения).
 
 **The 0.98 is a crop score; the full photograph scores 0.89.** The 0.98 belongs to the cropped artifact image at pipeline stage 5. The control test of 2026-04-09 (`reports/ai_reports/AI-2026-04-09-control-test.md`) re-scored the full photograph: <!--n:score_full4-->0.8912<!--/n-->. It compared the artifact with <!--n:control_images-->13<!--/n--> control images in three groups (similar echinoid fossils, dissimilar biological specimens, non-biological objects). Against the <!--n:control_n_similar-->5<!--/n--> similar fossils (mean <!--n:fossil_mean-->0.7320<!--/n-->, standard deviation <!--n:fossil_std-->0.1738<!--/n-->) the artifact has Z = <!--n:fossil_z-->0.916<!--/n-->, the <!--n:fossil_pct-->80<!--/n-->th percentile, so it is not statistically distinguishable from them; the nearest dark fossil scores <!--n:score_nearest_fossil-->0.9870<!--/n-->, above the artifact. It lies far above the negative controls (maximum <!--n:score_max_negative-->0.023<!--/n-->). The test lists five limitations (small sample, mixed image sources, no identical-condition controls, one model, RGB only) and ends: "The control test neither confirms nor excludes anomalous origin." Laboratory analysis (SEM-EDS, XRF, gamma spectroscopy) is recommended and not in the repository.
 
 <div align="center">
-<a href="guide/assets/diagrams/ai-control.en.svg"><img src="guide/assets/diagrams/ai-control.en.svg" width="100%" alt="Dot plot of the SigLIP2 bio/organic score from 0 to 1: the artifact's cropped image at 0.98, a different input, and its full photograph at 0.89 inside the band of the mean of five similar fossils plus or minus one standard deviation; similar fossils A1 to A6, dissimilar biological B1 to B5 and non-biological C1 and C2 below."></a>
+<a href="guide/assets/diagrams/ai-control.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/ai-control-mobile.en.svg"><img src="guide/assets/diagrams/ai-control.en.svg" width="100%" alt="Dot plot of the SigLIP2 bio/organic score from 0 to 1: the artifact's cropped image at 0.98, a different input, and its full photograph at 0.89 inside the band of the mean of five similar fossils plus or minus one standard deviation; similar fossils A1 to A6, dissimilar biological B1 to B5 and non-biological C1 and C2 below."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Dot plot of the SigLIP2 bio/organic score from 0 to 1 in five lanes. Artifact, cropped photo from pipeline stage 5: 0.98, a different input. Artifact, full photograph from the control test: 0.89. Similar fossils A1 to A6 range from 0.44 to 0.996, the nearest dark fossil scores 0.9870. Dissimilar biological specimens score up to 0.209; non-biological controls up to 0.0226. A band marks the mean of the five similar fossils, 0.7320, plus or minus one standard deviation, 0.1738; the full photo lies inside it (Z=0.916). The test neither confirms nor excludes anomalous origin.
+
+</details>
 </div>
 
 The previous README states the visual finding as "Biological/coral material family" with confidence 0.98 and says the AI result "converges" with the percipients' "coral-like"; given the blinding and the control test, read both as description of appearance, not as evidence of origin or composition.
@@ -195,7 +209,13 @@ Full page: [Track 1: the experiment](guide/EXPERIMENT.md)
 
 <!-- excerpt EVIDENCE 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/claimed-vs-shown.en.svg"><img src="guide/assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Eight rows: ECP session (claimed: function, system, material identified; shown: 7 of 10 parameters match, descriptive only, blinding compromised for 2 of 3; partly), reference object (claimed only), AI visual result (0.98 is a crop score, the full photo scores 0.89; partly), lab analysis (absent), archives 2, 3 and 10 (claims recorded), outreach nodes (claimed only, graph JSON), patent (absent), course (not live)."></a>
+<a href="guide/assets/diagrams/claimed-vs-shown.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/claimed-vs-shown-mobile.en.svg"><img src="guide/assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Eight rows: ECP session (claimed: function, system, material identified; shown: 7 of 10 parameters match, descriptive only, blinding compromised for 2 of 3; partly), reference object (claimed only), AI visual result (0.98 is a crop score, the full photo scores 0.89; partly), lab analysis (absent), archives 2, 3 and 10 (claims recorded), outreach nodes (claimed only, graph JSON), patent (absent), course (not live)."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Eight rows, left to right: topic, what is claimed, what the repository shows, a state word. ECP session: 7 of 10 reference parameters match, descriptive only; blinding compromised for 2 of 3; no chance baseline; Reference object: Reference statements of the Program Director; no SEM, XRF or gamma report is committed; AI visual result: 0.98 is a crop score; the full photo scores 0.89, inside the fossil range; neither confirms nor excludes anomalous origin; Lab analysis: Recommended in the control-test report; no laboratory result in the repository; Archives 2, 3, 10: Testimony and interviews recorded as claims; no physical material in public hands; Outreach nodes: Only in the graph JSON; no letter, reply or date in the corpus; Patent: README: no patent filing; the oncology text is a book speculation; Course: Described as in development, pending course-page confirmation; no date, no credential
+
+</details>
 </div>
 
 The one experiment in this study gives a **descriptive overlap**, not a validation: <!--n:ref_exact-->7<!--/n--> of <!--n:ref_params-->10<!--/n--> reference parameters match, <!--n:ref_partial-->2<!--/n--> partly and <!--n:ref_miss-->1<!--/n--> not at all, while blinding was compromised for <!--n:blinded_compromised_n-->2<!--/n--> of <!--n:percipient_reports-->3<!--/n--> percipients and there is no chance baseline. The AI pipeline classifies the artifact photo as looking like a fossil: the headline 0.98 is a crop score, the full photo scores 0.89 and sits inside the range of real echinoid fossils. The ten other tracks record claims and public records; none of that is validated here. The repository's own words for the limit: the control test "neither confirms nor excludes anomalous origin"; the ECP is "a structured hypothesis-generation tool", not validation.
@@ -212,7 +232,13 @@ Full page: [Evidence](guide/EVIDENCE.md)
 
 <!-- excerpt ECOSYSTEM 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/ecosystem-claims.en.svg"><img src="guide/assets/diagrams/ecosystem-claims.en.svg" width="100%" alt="Top: the stated loop in five boxes, research, repository, UAP course in development, engineering-education license, patron and investment income; the repository does not claim the course is live (it states: in development, pending course-page confirmation). Bottom left: sibling studies and patents listed as references, no patent filing for this study. Bottom right, dashed: claims found only in the graph JSON (DoE and Los Alamos first reader, Stanford, NCI SBIR, Cortical Labs, Boeing, labelled illustrative) with no letter, reply or date in the corpus."></a>
+<a href="guide/assets/diagrams/ecosystem-claims.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/ecosystem-claims-mobile.en.svg"><img src="guide/assets/diagrams/ecosystem-claims.en.svg" width="100%" alt="Top: the stated loop in five boxes, research, repository, UAP course in development, engineering-education license, patron and investment income; the repository does not claim the course is live (it states: in development, pending course-page confirmation). Bottom left: sibling studies and patents listed as references, no patent filing for this study. Bottom right, dashed: claims found only in the graph JSON (DoE and Los Alamos first reader, Stanford, NCI SBIR, Cortical Labs, Boeing, labelled illustrative) with no letter, reply or date in the corpus."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Three blocks. Top: the stated commercialization loop in the README as five connected boxes: research, repository, UAP course in development, engineering-education license, patron and investment income; the repository does not claim the course is live (it states: in development, pending course-page confirmation). Bottom left: sibling studies and patents listed as ecosystem references, with no patent filing for this study. Bottom right, dashed: claims that exist only in the graph JSON (DoE and Los Alamos first reader, Stanford admin handoff, NCI SBIR submission, Cortical Labs negotiations, Boeing about 40 million dollars a year, labelled illustrative) with no letter, reply or date in the corpus.
+
+</details>
 </div>
 
 ASRP's UAP-reverse-engineering research is paired with an **educational program** at the **Arcanum-12 platform** ([`https://arcanum12th.education`](https://arcanum12th.education)). A dedicated **UAP reverse-engineering course** is in development — status: pending course-page confirmation. The educational program is **part of the project commercialization model**: research → repository → course → engineering-education license → bundled microelectronics + embedded-systems courses → advanced UAP reverse-engineering materials. Patron and investment income closes the loop, sustaining the research-and-publication pipeline.
@@ -239,14 +265,12 @@ Full page: [Ecosystem, IP and course](guide/ECOSYSTEM.md)
 <!-- excerpt STUDY 2 -->
 The README names six team members; roles and responsibilities are as the previous README gave them.
 
-| Name | Role | Responsibilities |
-|---|---|---|
-| **Ovsyannikova Valeria** | Director of Biomedical Research Department | Reverse engineering, partial reproduction of individual device functions, subject control |
-| **Savelyev Ivan** | Science Director & Editor-in-Chief of ASRP.science | Scientific methodology, peer review |
-| **Kapustin Mykhailo** | CTO & Director of AI and IT Department | AI infrastructure, IT systems |
-| **Zmiienko Kyryl** | Chief AI Engineer | AI analysis, data validation, ECP protocol design |
-| **Ovsyannikov Alexandr** | IT Specialist | IT support |
-| **Banchenko Denis** | Program Director, Author of Research Methodology & Technology | Project coordination, methodology design |
+- *Name:* **Ovsyannikova Valeria**<br>*Role:* Director of Biomedical Research Department<br>*Responsibilities:* Reverse engineering, partial reproduction of individual device functions, subject control
+- *Name:* **Savelyev Ivan**<br>*Role:* Science Director & Editor-in-Chief of ASRP.science<br>*Responsibilities:* Scientific methodology, peer review
+- *Name:* **Kapustin Mykhailo**<br>*Role:* CTO & Director of AI and IT Department<br>*Responsibilities:* AI infrastructure, IT systems
+- *Name:* **Zmiienko Kyryl**<br>*Role:* Chief AI Engineer<br>*Responsibilities:* AI analysis, data validation, ECP protocol design
+- *Name:* **Ovsyannikov Alexandr**<br>*Role:* IT Specialist<br>*Responsibilities:* IT support
+- *Name:* **Banchenko Denis**<br>*Role:* Program Director, Author of Research Methodology & Technology<br>*Responsibilities:* Project coordination, methodology design
 
 ### HSP group
 
@@ -315,16 +339,14 @@ Notes. `mermaid/` (<!--n:mermaid_folders-->9<!--/n--> sub-folders, <!--n:mermaid
 
 **Folders as the previous README described them** (its own wording and counts; the tree above has the counts computed from the files).
 
-| Folder | Described as |
-|---|---|
-| `analysis/` | Cross-archive synthesis (Track 8); the Track 1 cross comparison and ECP validation report also live here |
-| `dubna-element-115-analysis/` | Track 4; 9 rendered diagrams |
-| `osint-intelligence-analysis/` | Track 5 (methodology); 4 analysis files; 4 diagrams |
-| `people-analysis/` | Track 6 (11 scientists cluster); 3 analysis files (Cardillo / FBI / cluster summary); 11 per-person files; 5 diagrams; raw: YouTube transcript (public) |
-| `corporate-economic-analysis/` | Track 7 (defense-prime constellation); 8 analysis files + `adversarial-osint-runs/`; 8 company profiles + index (incl. Honeywell); 2 HSP scan dossiers (depersonalized) + public scanning roster (27 entries); `theoretical-foundations/` v3 sub-archive (Morgan / Frolov / scalar-vortex literature catalog); 9 diagrams (3 v1 + 4 v3 + 2 v4) |
-| `uap-scientific-publications/` | Track 9 (v4); 6 analysis files (taxonomy / peer-reviewed physics / peer-reviewed social / grey lit / govt reports / observation programs); 13 source-provenance files (Kean, Pasulka, Eghigian, Wendt-Duvall, NASA, ODNI, AARO, Hessdalen, Nimitz, Galileo, SCU + 2 cross-refs); raw Perplexity research dumps (tool output) |
-| `experiments/` | Track 1 + Track 7 protocols: ECP protocol v2.0, AI protocol v3.1, corporate HSP scan protocol v1.2 |
-| `data/` | Track 1 research data: raw input data and pipeline output |
+- *Folder:* **`analysis/`**<br>*Described as:* Cross-archive synthesis (Track 8); the Track 1 cross comparison and ECP validation report also live here
+- *Folder:* **`dubna-element-115-analysis/`**<br>*Described as:* Track 4; 9 rendered diagrams
+- *Folder:* **`osint-intelligence-analysis/`**<br>*Described as:* Track 5 (methodology); 4 analysis files; 4 diagrams
+- *Folder:* **`people-analysis/`**<br>*Described as:* Track 6 (11 scientists cluster); 3 analysis files (Cardillo / FBI / cluster summary); 11 per-person files; 5 diagrams; raw: YouTube transcript (public)
+- *Folder:* **`corporate-economic-analysis/`**<br>*Described as:* Track 7 (defense-prime constellation); 8 analysis files + `adversarial-osint-runs/`; 8 company profiles + index (incl. Honeywell); 2 HSP scan dossiers (depersonalized) + public scanning roster (27 entries); `theoretical-foundations/` v3 sub-archive (Morgan / Frolov / scalar-vortex literature catalog); 9 diagrams (3 v1 + 4 v3 + 2 v4)
+- *Folder:* **`uap-scientific-publications/`**<br>*Described as:* Track 9 (v4); 6 analysis files (taxonomy / peer-reviewed physics / peer-reviewed social / grey lit / govt reports / observation programs); 13 source-provenance files (Kean, Pasulka, Eghigian, Wendt-Duvall, NASA, ODNI, AARO, Hessdalen, Nimitz, Galileo, SCU + 2 cross-refs); raw Perplexity research dumps (tool output)
+- *Folder:* **`experiments/`**<br>*Described as:* Track 1 + Track 7 protocols: ECP protocol v2.0, AI protocol v3.1, corporate HSP scan protocol v1.2
+- *Folder:* **`data/`**<br>*Described as:* Track 1 research data: raw input data and pipeline output
 <!-- /excerpt -->
 
 Full page: [Navigation and structure](guide/NAVIGATION.md)
@@ -333,16 +355,14 @@ Full page: [Navigation and structure](guide/NAVIGATION.md)
 
 ## Open questions
 
-<!-- excerpt OPEN 0 stop=^\|.6.\| -->
+<!-- excerpt OPEN 0 stop=^-.\*\*6\. -->
 Inconsistencies inside the repository are listed here and not corrected: the source files are unchanged. "Not verified" marks items that rest on a source outside this repository.
 
-| # | Item | What the files say | Where |
-|---|---|---|---|
-| 1 | Graph statistics | `graph/README.md` says 275 entities, 447 links, 64 facts; the JSON has <!--n:graph_nodes-->499<!--/n--> elements, <!--n:graph_edges-->896<!--/n--> connections, <!--n:graph_facts-->83<!--/n--> facts. Its tracks table also still calls Track 7 a placeholder while the README lists it as available | `graph/README.md`, `graph/uap_kumu.json` |
-| 2 | PURSUE counts | Previous README: 164 per-document cards, 8 topical syntheses, 6362 lines in MASTER; the track README mixes Release 01 only (158 cards, 7 topicals, 161 records) with both releases (225); files on disk: <!--n:pursue_cards-->222<!--/n--> per-document, <!--n:pursue_topical-->10<!--/n--> topical, MASTER <!--n:pursue_master_lines-->9306<!--/n--> lines | `war-gov-pursue-archive/README.md`, `archive/README_2026-11-19_pre-showcase.md` |
-| 3 | Lazar counts | "Unique appearances: 24" against "25 main + 1 external" transcript files; <!--n:lazar_transcripts-->26<!--/n--> transcript files on disk | `bob-lazar-archive/` |
-| 4 | Stale Russian sentence | The Russian text of the previous README says all ten active tracks are available and Track 10 is reserved; the table lists eleven, and Track 10 has <!--n:gershtein_transcripts-->62<!--/n--> transcripts | `archive/README_2026-11-19_pre-showcase.md` |
-| 5 | Blinding is worse than "2 of 3" | The validation report also records the first percipient as only partly blind (saw the object earlier without explanation) | `analysis/ecp_validation_report.md` |
+- **1. Graph statistics**<br>*What the files say:* `graph/README.md` says 275 entities, 447 links, 64 facts; the JSON has <!--n:graph_nodes-->499<!--/n--> elements, <!--n:graph_edges-->896<!--/n--> connections, <!--n:graph_facts-->83<!--/n--> facts. Its tracks table also still calls Track 7 a placeholder while the README lists it as available<br>*Where:* `graph/README.md`, `graph/uap_kumu.json`
+- **2. PURSUE counts**<br>*What the files say:* Previous README: 164 per-document cards, 8 topical syntheses, 6362 lines in MASTER; the track README mixes Release 01 only (158 cards, 7 topicals, 161 records) with both releases (225); files on disk: <!--n:pursue_cards-->222<!--/n--> per-document, <!--n:pursue_topical-->10<!--/n--> topical, MASTER <!--n:pursue_master_lines-->9306<!--/n--> lines<br>*Where:* `war-gov-pursue-archive/README.md`, `archive/README_2026-11-19_pre-showcase.md`
+- **3. Lazar counts**<br>*What the files say:* "Unique appearances: 24" against "25 main + 1 external" transcript files; <!--n:lazar_transcripts-->26<!--/n--> transcript files on disk<br>*Where:* `bob-lazar-archive/`
+- **4. Stale Russian sentence**<br>*What the files say:* The Russian text of the previous README says all ten active tracks are available and Track 10 is reserved; the table lists eleven, and Track 10 has <!--n:gershtein_transcripts-->62<!--/n--> transcripts<br>*Where:* `archive/README_2026-11-19_pre-showcase.md`
+- **5. Blinding is worse than "2 of 3"**<br>*What the files say:* The validation report also records the first percipient as only partly blind (saw the object earlier without explanation)<br>*Where:* `analysis/ecp_validation_report.md`
 <!-- /excerpt -->
 
 Full page: [Open questions](guide/OPEN.md)
@@ -353,12 +373,10 @@ Full page: [Open questions](guide/OPEN.md)
 ## Ethics, IP and security
 
 <!-- excerpt ETHICS 0 -->
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| **PUBLIC** | Open | GREEN | General information |
-| **RESEARCH** | Team Only | YELLOW | Research data |
-| **RESTRICTED** | Core Team | RED | Sensitive analysis |
-| **INTERNAL** | Director Only | BLACK | Director-level review only |
+- *Level:* **PUBLIC**<br>*Access:* Open<br>*Marking:* GREEN<br>*Description:* General information
+- *Level:* **RESEARCH**<br>*Access:* Team Only<br>*Marking:* YELLOW<br>*Description:* Research data
+- *Level:* **RESTRICTED**<br>*Access:* Core Team<br>*Marking:* RED<br>*Description:* Sensitive analysis
+- *Level:* **INTERNAL**<br>*Access:* Director Only<br>*Marking:* BLACK<br>*Description:* Director-level review only
 
 **What is withheld on these pages.** The three percipients are not named and no per-person data is shown; their matrices are redrawn as P1 to P3. The primary percipient reports and the sketch inventory carry names and personal impressions and stay in the repository; the sketches may not be reproduced outside the ECP study without consent. The per-person files of Track 6 (private persons) and the HSP scan dossiers of Track 7 (public executives, described as subjective percipient observations) are not summarised. No personal e-mail addresses appear. The FBI consolidation date and similar claims are marked as unverified where they are repeated.
 <!-- /excerpt -->
