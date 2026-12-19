@@ -21,8 +21,8 @@ sources:
   retracted: 'no'
   access: open
   license: unknown
-  file: knowledge/files/oganessian-2004/paper.txt
-  sha256: 8238beb13d2c13f617d494b7cb2b40ecacf38ab2201622b04970ca6d2406872e
+  file: null
+  sha256: null
   cited_in:
   - dubna-element-115-analysis/analysis/lazar-dubna-connection.md:23
   - dubna-element-115-analysis/analysis/jinr-facts-and-history.md:93
@@ -313,8 +313,8 @@ sources:
   retracted: 'no'
   access: open
   license: other-oa
-  file: knowledge/files/rudolph-2013/paper.txt
-  sha256: 03a1b796190238e8ca18db71733186c98e7418578a323bbc4c7675593d7827e9
+  file: null
+  sha256: null
   cited_in:
   - dubna-element-115-analysis/analysis/lazar-dubna-connection.md:25
   - dubna-element-115-analysis/analysis/lazar-dubna-connection.md:138
@@ -380,8 +380,8 @@ sources:
   retracted: 'no'
   access: open
   license: unknown
-  file: knowledge/files/gates-2015/paper.txt
-  sha256: c72419851d4ebc532fb574b699a3aadfd5083f02166790655ad483bf0cc7bcce
+  file: null
+  sha256: null
   cited_in:
   - references/notes/gates2015.md:1
   - references/sources.json:1
@@ -445,8 +445,8 @@ sources:
   retracted: 'no'
   access: open
   license: unknown
-  file: knowledge/files/gates-2018/paper.txt
-  sha256: 608b14ce018cce1acc749184d26e99cbf2dc1b381debb4452e7aa3a19cf4a3c3
+  file: null
+  sha256: null
   cited_in:
   - references/notes/gates2018.md:1
   - references/sources.json:1
@@ -640,8 +640,8 @@ sources:
   retracted: 'no'
   access: open
   license: cc-by-nc-nd
-  file: knowledge/files/ohrstrom-2016/paper.txt
-  sha256: 3c43fe7ec5fabee3d7928e04bb4a617ce4e7b470e24a20875ada1ad38f8ea1c4
+  file: null
+  sha256: null
   cited_in:
   - dubna-element-115-analysis/catalog/sources.md:91
   - dubna-element-115-analysis/analysis/jinr-facts-and-history.md:157
@@ -1524,8 +1524,8 @@ sources:
   retracted: 'no'
   access: open
   license: cc-by-nc-nd
-  file: knowledge/files/watters-2023/paper.txt
-  sha256: e068ee7b5960584ae9e6e69305c97c0423c06d19eaba9ae0f78d5721f192333a
+  file: null
+  sha256: null
   cited_in:
   - uap-scientific-publications/sources/watters-loeb-2023-multimodal-observatories.md:22
   - references/notes/watters2023.md:1
@@ -2016,8 +2016,8 @@ sources:
   retracted: 'no'
   access: open
   license: cc-by-nc-nd
-  file: knowledge/files/grosvenor-2025/paper.txt
-  sha256: 6256f926e871af23afbfdb9981a5649fa29f0d88619b233b2d35946882e935fc
+  file: null
+  sha256: null
   cited_in:
   - uap-scientific-publications/sources/grosvenor-hancock-porritt-2025-atomic-complex.md:15
   - uap-scientific-publications/sources/grosvenor-hancock-porritt-2025-atomic-complex.md:43
@@ -2172,8 +2172,8 @@ sources:
   retracted: 'no'
   access: open
   license: cc-by-nc
-  file: knowledge/files/powell-2022/paper.txt
-  sha256: a8d4f9315f8ed56c4d8154df44a662a84bc30724af89d5df54b070ba5b23d732
+  file: null
+  sha256: null
   cited_in:
   - uap-scientific-publications/sources/powell-2022-ubatuba-isotope.md:17
   - uap-scientific-publications/sources/powell-2022-ubatuba-isotope.md:18
@@ -2355,8 +2355,8 @@ sources:
   retracted: 'no'
   access: open
   license: cc-by-nc-nd
-  file: knowledge/files/meija-2016/paper.txt
-  sha256: de44de8fbe7cb74953ffa63cac1d5ac41c154704ec72dbb54ed0bec0be3ebedf
+  file: null
+  sha256: null
   cited_in:
   - references/sources.json:1
   as_of: 2026-12-07
