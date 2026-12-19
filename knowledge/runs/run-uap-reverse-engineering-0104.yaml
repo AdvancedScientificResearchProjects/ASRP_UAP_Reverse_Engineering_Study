@@ -1,0 +1,44 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0104
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: bob-lazar-archive/README.md
+  sha256: 6526de9ba43230d32343f89e448059f2d6964f85e0876a09d440645e99eab850
+- path: bob-lazar-archive/catalog/interviews.md
+  sha256: 4a0e53d4c0a76d3ea3ae8131d955be292418a1367b106c99159faa1bc8fd82d7
+- path: bob-lazar-archive/catalog/asrp_media_115_interview.md
+  sha256: e0ce58ee6dcc666e242213e3d58573831f43d71b084ebea50bab1befae233815
+- path: bob-lazar-archive/analysis/MASTER_technical_claims.md
+  sha256: f72969f65d41bfb5f8cfb4bd605599f2b43d0db1be4db3bd4c4a5363b0cd11ec
+- path: bob-lazar-archive/analysis/FINAL_REVIEW.md
+  sha256: 8a60ebd02a673c3750b7133fabbd4499d5e40e9b838f7970a41725717558889d
+- path: bob-lazar-archive/analysis/topical/2016-2018_docs_topical.md
+  sha256: edb66936172a5222dc6055f35a49a45b3166a9e8b8bc13cacc0771aa9f074b2d
+- path: bob-lazar-archive/analysis/topical/2026_s4_doc_topical.md
+  sha256: b7a529f710cf0e11a59486dbb561d90f90b7a570eb6fc0ffc108c56420c6c091
+- path: chernobrov-archive/README.md
+  sha256: 83247174ba8ee6db731c6adc054055b6764571c55619579bee11686f9100ef2c
+- path: chernobrov-archive/analysis/MASTER_chernobrov_claims.md
+  sha256: effe33b885aa82ff73957859e1bbfe69ca22275c68d973050d52b33ecc1dd903
+- path: chernobrov-archive/analysis/FINAL_REVIEW.md
+  sha256: c29b9cfbc823bec85c278af6af24f8af0e4693066094f7507e3f6f2cc2007a39
+- path: chernobrov-archive/analysis/cases/06_chernobrov_case_catalog.md
+  sha256: ec344b4732544486362ec0afbed08a853bf093f191b42c82dac532063c9d9a4f
+- path: chernobrov-archive/analysis/cases/16_pictograms_case_catalog.md
+  sha256: c648bc485e8ee0466cb0c895fa6de5ea5e19b02e0bd4437753e7dc34842df161
+outputs:
+- path: knowledge/_parts/lazar-chernobrov-core.yaml
+  sha256: f51d488863b14e3da2b6e130488325c79795e5882eff2f0946056ddad65e052b
+counts:
+  sources: 0
+  findings: 58
+notes: 'Part lazar-chernobrov-core. Read in full: both READMEs, both MASTER files
+  (targeted sections: Lazar 1, 6, 8, 10, 12; Chernobrov 4, 8, 11, 12), ASRP media
+  interview, FINAL_REVIEW files, two case catalogs, two Lazar topical files. Other
+  topical files and catalogs sampled by grep only. Quotes self-checked by script (0
+  failures). No commits.'

@@ -1,0 +1,41 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0901
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic-strict/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 1fba7a436936812c082d7857871f5a153287cb38aecb8e338ee9bb527066bb71
+- path: knowledge/argument.yaml
+  sha256: 1db0cb766f84961d23b646926750ad8fbc19e78fc302e7f9c82bbcc39bee05e1
+outputs:
+- path: knowledge/findings.yaml
+  sha256: d2c920a44d9bcda78d24da2d851cacc9d3abe751173c75012485cf12a16bfcb8
+counts:
+  findings_total: 534
+  priority_set: 128
+  checked: 128
+  passed: 120
+  failed: 8
+  checker_errors: 0
+  failed_ids:
+  - id: f-dubna-element115-refs-refs-base-counts
+    reason: "agent recount (19 notes begin with full text) not in any quote; only README count quoted"
+  - id: f-dubna-element115-refs-refs-verdict-totals
+    reason: "agent recount of 15/2/8/3/8 across notes not in any quote"
+  - id: f-gershtein-osint-people-corporate-osint-element115-independent-repro-flag
+    reason: "JINR+LLNL being the original discovery collaboration (so not independent) is not in any quote; quote shows only the file wording"
+  - id: f-track1-experiment-ecp-radioactivity-not-detected
+    reason: "claim says radioactivity is the one complete miss; study's own cross-comparison also lists stationarity as a miss (line 97), so exclusivity is unsupported"
+  - id: f-track1-experiment-ecp-divergent-details
+    reason: "owner-type values (cold reptilian, crab/octopus-like 2-2.5 m) are not in any quote or adjacent row; claim exceeds the quoted rows"
+  - id: f-track1-experiment-ecp-protocol-thresholds
+    reason: "L1-L4 levels and the absence of a blinding rule are not in any quoted line (quotes cover thresholds only)"
+  - id: f-uap-publications-corpus-bruehl-bonferroni-critique-not-computed
+    reason: "agent cross-check (Bonferroni 0.0167 passed by all three, no correction shown) not in any quote; third p-value not quoted"
+  - id: f-uap-publications-corpus-limina-publisher-scu-vs-suaps
+    reason: "authors affiliated with SCU not in any quote; only the two publisher statements are quoted"
+notes: "Default-reject check of non-core findings under premises (rests_on) or in hub claims, excluding those already checked by runs 0601 and 0802. Pass sets verified_by to this run; fail sets semantic fail, record_status open, external no. record_status proven only when all quotes come from stored source text (1 upgrade)."

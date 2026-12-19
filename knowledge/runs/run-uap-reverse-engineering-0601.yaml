@@ -1,0 +1,69 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0601
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic-strict/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 70207d16ba06c070c0a10c140c9f2fe4846c17fb382dad123a1fc3270af13eac
+- path: knowledge/argument.yaml
+  sha256: 425125713b3e66afcdb700b21d85bb19c037c9342772cf5b2d5d1dfcacfb155d
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 32970c3d72af187bb556fe8aa61ff5c1a53c1cb7b57ef955b329010e70280604
+counts:
+  findings_total: 534
+  core: 24
+  sample: 25
+  checked: 49
+  core_fail: 1
+  sample_fail: 3
+  checker_errors: 0
+  k8_rewritten: 24
+  locators_fixed: 0
+  non_core_population: 510
+  sample_error_rate: 0.12
+  failed_ids:
+  - id: f-pursue-archive-r01-no-sensor-data-no-hardware
+    set: core
+    reason: 'Overstated scope: quote says sensor data and imagery are ''systematically marked not provided''
+      and section 8.5 says ''a substantial fraction'' of MISREPs carry the boilerplate; the claim says
+      categorically ''no sensor data or imagery''. The release also contains imagery (FBI photo set, NASA
+      thumbnail).'
+  - id: f-lazar-chernobrov-core-chernobrov-ufo-latency-2002-medveditskaya
+    set: sample
+    reason: 'Ambiguous time attribution: claim puts ''02:10'' next to the first test; in the source table
+      02:10 is the UFO appearance (test at about 01:58), as shown by the second row (test at 00:00, UFO
+      01:54 = 114 min). Reading as test time is wrong.'
+  - id: f-pursue-archive-western-us-2023-aaro-compelling
+    set: sample
+    reason: '''Only'' classification not supported by the cited locators (line 59 and 6757 do not say
+      ''only''); the uniqueness statement sits at an uncited line (263) and line 3148 calls NASA-VM6 a
+      similarly elevated framing.'
+  - id: f-dubna-element115-refs-shef-nov2020-corroboration
+    set: sample
+    reason: Second evidence item ('commissioned for operations in 2019') supports no element of the claim
+      (November 2020 launch, ~70 atoms, partial status); mis-attached evidence marked 'supports'.
+notes: 'Default-reject. CORE = findings under a critical premise (18) plus E2+ or external != no (24 in
+  total). SAMPLE = every 20th id of the remaining 510 sorted ids. Each quote was opened at its locator
+  and read in context; claim, type, polarity, scope and evidence level compared with the source text.
+  Verifier is not the writer (origin runs 0101-0106, earlier checks 0201-0206). Failed findings were set
+  to semantic: fail, record_status: open, evidence_level at most E1, external: no. None were deleted.
+  The core failure f-pursue-archive-r01-no-sensor-data-no-hardware rests under a critical premise (p-archives-record-not-validate)
+  in argument.yaml; the premise text was not changed in this run and needs an owner decision. Six E2 findings
+  kept E2 (published, peer-reviewed analyses with stated methods; raw data on request only, so reproducibility
+  is by public sources in principle). Three findings moved to record_status proven because the supporting
+  quote is in the stored full text (bruehl-transients-nuclear, bruehl-transients-uap-count, medina-opportunity-null-model).
+  All 24 core findings had falsifiable_by, alternatives and assumptions (EN and RU) rewritten to be specific.
+  No locator of the form "p. N" exists in findings.yaml, so locators_fixed is 0.'
+spot_check:
+  sample_size: 25
+  sample_fail: 3
+  sample_error_rate: 0.12
+  population: 510
+  note: 3 of 25 systematic-sample (every 20th sorted id of the 510 non-core findings) failed = 12 percent;
+    95 percent Wilson interval about 4 to 30 percent. Estimates the error rate of the 485 unchecked non-core
+    findings (about 58 expected faulty).

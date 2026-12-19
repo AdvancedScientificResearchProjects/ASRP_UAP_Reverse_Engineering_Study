@@ -1,0 +1,44 @@
+standard: asrp-knowledge/1.1
+run_id: run-uap-reverse-engineering-1001
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-source-appraisal/1.1
+inputs:
+- path: knowledge/sources.yaml
+  sha256: e1cd4594ef2d46c03a332eadcbf0f474277cda9ef31dc99524081b04a076b267
+- path: knowledge/findings.yaml
+  sha256: d2c920a44d9bcda78d24da2d851cacc9d3abe751173c75012485cf12a16bfcb8
+outputs:
+- path: knowledge/sources.yaml
+  sha256: 7c3cb95578209ca29d503593e1fbc10419cc13af011e016e3f8ff24ccdc77229
+- path: knowledge/findings.yaml
+  sha256: 2d0a8f3347c02c2a587be310ca0f8d8eb27be7eeaf0ce073468b9b1e959f6680
+- path: knowledge/files/gates-2015/paper.txt
+  sha256: c72419851d4ebc532fb574b699a3aadfd5083f02166790655ad483bf0cc7bcce
+- path: knowledge/files/gates-2018/paper.txt
+  sha256: 608b14ce018cce1acc749184d26e99cbf2dc1b381debb4452e7aa3a19cf4a3c3
+- path: knowledge/files/oganessian-2004/paper.txt
+  sha256: 8238beb13d2c13f617d494b7cb2b40ecacf38ab2201622b04970ca6d2406872e
+- path: knowledge/files/rudolph-2013/paper.txt
+  sha256: 03a1b796190238e8ca18db71733186c98e7418578a323bbc4c7675593d7827e9
+counts:
+  priority_sources: 25
+  new_full_texts_stored: 4
+  sources_appraised: 26
+  reappraised_full_text: 1
+  newly_appraised: 25
+  full_text: 12
+  abstract: 0
+  metadata_only: 14
+  followups: 2
+  findings_upgraded_to_source_text: 5
+  evidence_items_added: 8
+  pdf_stored: 0
+  citation_fidelity_matches: 12
+  citation_fidelity_overstated: 0
+  citation_fidelity_misreported: 0
+  citation_fidelity_not_checked: 14
+notes: 'Four new full texts stored as text only (gates-2015 and gates-2018 are accepted-manuscript copies, oganessian-2004 is the JINR preprint E7-2003-178 not the Physical Review C version, rudolph-2013 is the open PSI copy); one e-mail address replaced in each of three files. Eight already stored papers (domine-2025, grosvenor-2025, knuth-2019, knuth-2025, nubase-2020, ohrstrom-2016, powell-2022, watters-2023) appraised from full text; their citing quotes were checked against the stored text. Fourteen priority sources with no stored text were appraised on metadata only (level at most E1, fidelity not-checked). The OpenAlex quota was exhausted (HTTP 429, retry after about 4.5 hours); no workaround was tried. Crossref and Europe PMC were used for fallback abstract and title searches; they gave no abstracts for chatt-1979, nolan-2022, vallee-1998 or hessdalen-papers. Follow-up for ecp-ai-processed-data and pursue-release-01 is status unknown with an explanatory note and no items, because no abstract could be read. Five non-core findings got a verbatim source-text evidence item and basis source-text; record_status was not changed. The core finding on no anti-gravity keeps basis study-text because absence in a full text cannot be quoted. Powell-2022 DOI in the source record (20222415) differs from the DOI printed in the paper (20222413). Network: api.openalex.org, api.crossref.org, www.ebi.ac.uk/europepmc, plain curl, 0.3 s pauses; one Crossref request for the Hessdalen query returned a non-JSON reply and was not repeated.'

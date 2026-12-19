@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0005
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: spot-check
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-spot-check/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 70207d16ba06c070c0a10c140c9f2fe4846c17fb382dad123a1fc3270af13eac
+outputs:
+- path: knowledge/spot-check.md
+  sha256: 83037b848331b5ff1b827af07737324aff965d729fd18743620370f27bc315e6
+- path: knowledge/signoff-queue.md
+  sha256: 0c2740bfe22688c7180c658f2e84f1187c5a15874bebb75282f357f36649207b
+counts:
+  sampled: 53
+  signoff_candidates: 0
+notes: Checker 0 errors, 0 warnings. Random sample, no sign-off candidates.

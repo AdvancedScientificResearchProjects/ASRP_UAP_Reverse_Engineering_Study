@@ -1,0 +1,14 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0202
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/_parts/dubna-element115-refs.yaml
+  sha256: 83b9fa9227fc12e05289316f2f9a268b37a6f3a8a87467ee13bd8e2f34b5ec04
+outputs:
+- path: knowledge/_parts/dubna-element115-refs.yaml
+  sha256: e374f8f940c7bb9f14e3c4b54018ef5aace6b727ba435d8e8fa6d9b6e7e90f64

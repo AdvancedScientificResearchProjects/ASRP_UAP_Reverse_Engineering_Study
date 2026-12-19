@@ -1,0 +1,96 @@
+standard: asrp-knowledge/1.0
+run_id: run-uap-reverse-engineering-0203
+date: '2026-12-07'
+corner: uap-reverse-engineering
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/files/bruehl-2025/paper.txt
+  sha256: b90c70141f6e51cea48534b616e55721c46a86277eb89f3045d173bf5b88a487
+- path: knowledge/files/domine-2025/paper.txt
+  sha256: b57ba401da7301406cf215118af6aa706b935610fe5d116125aaf5ab606b5621
+- path: knowledge/files/grosvenor-2025/paper.txt
+  sha256: 6256f926e871af23afbfdb9981a5649fa29f0d88619b233b2d35946882e935fc
+- path: knowledge/files/knuth-2019/paper.txt
+  sha256: 1804a7b9d9c88bfe2b3bf6078187eaa7d3fe4b48fe59c49d225037e873b3deac
+- path: knowledge/files/knuth-2025/paper.txt
+  sha256: 1e3a174ef2aba8ffdc8eb70feb31b7fe74ffe9b6e74e12afcb942d511f2ffaa4
+- path: knowledge/files/medina-2023/paper.txt
+  sha256: 2df31cd311cb7d583f733c7e3f23e0d3d7bcc6dc2b1b3c7508e2efc0e0ed59fb
+- path: knowledge/files/meija-2016/paper.txt
+  sha256: de44de8fbe7cb74953ffa63cac1d5ac41c154704ec72dbb54ed0bec0be3ebedf
+- path: knowledge/files/powell-2022/paper.txt
+  sha256: a8d4f9315f8ed56c4d8154df44a662a84bc30724af89d5df54b070ba5b23d732
+- path: knowledge/files/villarroel-2025/paper.txt
+  sha256: d269d85b6c1819722908991939817a14ae3310414a3a10dbd1f4a4946336ec51
+- path: knowledge/files/watters-2023/paper.txt
+  sha256: e068ee7b5960584ae9e6e69305c97c0423c06d19eaba9ae0f78d5721f192333a
+- path: uap-scientific-publications/analysis/banchenko-arcanum-cycle.md
+  sha256: 3639e2f0623578c5d4916ed5ab1c77daa4da7ad649af99066b3eaa66e1ee4149
+- path: uap-scientific-publications/analysis/corpus-taxonomy.md
+  sha256: 807b1129c6168692cd933c6dbd906fd5e0182570050a0ae6f4186cb80e671414
+- path: uap-scientific-publications/analysis/government-reports-uap.md
+  sha256: 24c825d59de93167d75b31e1f5f38fd97d5a7021528c742786dc05ef4ab39598
+- path: uap-scientific-publications/analysis/observation-programs.md
+  sha256: 67e825921640d9856463d9fb5f970f6991e7fba0c91497d2d4a0f5663b2db79d
+- path: uap-scientific-publications/analysis/peer-reviewed-physics-uap.md
+  sha256: a9b6b1e68287c3b8524503089c55ed7c1907b320e1bab481f66b2f07b4a7316d
+- path: uap-scientific-publications/raw/perplexity-research-audit-2026-05-02.md
+  sha256: 0958a9e0a603f3f3a4bdc9fe7896e422b787b1a0fe14769c7398745e8808fed6
+- path: uap-scientific-publications/sources/aaro-aui-2025-workshop.md
+  sha256: 5147872ed2b403fb059c25a4838c91fcbd325a07c8a7f25d0905e2a93d742eab
+- path: uap-scientific-publications/sources/aaro-public-reports.md
+  sha256: e86b7553e2e31d0087b2121dc6582c885f840b7366cc35d5cb880a2efd356660
+- path: uap-scientific-publications/sources/arcanum-banchenko-cycle-2a5ebe26.md
+  sha256: 3c2ef2ea2611b00245720a5b276bb58c635937cbffdbc1f2c0d692c84fe1172c
+- path: uap-scientific-publications/sources/arcanum-banchenko-cycle-2ccb5339.md
+  sha256: a42c408cefe326241d9728e432f582bac9b5148d0c305ad0db35d410bcc9d367
+- path: uap-scientific-publications/sources/arcanum-banchenko-cycle-332456d3.md
+  sha256: 047849db55f51719e897495b89d9b7675334e9a9ea52e4b879911bc5b49bbec5
+- path: uap-scientific-publications/sources/arcanum-banchenko-cycle-3d4f3da4.md
+  sha256: 3ecc6b3f2fb7c9580c5c37f69701e139156d1991ea8450aa70edd09286b028bf
+- path: uap-scientific-publications/sources/blue-book-archives.md
+  sha256: 4018dc9727138f1891c7f436dc16545a2e707fa00dbcfbb1023302e8736ef8aa
+- path: uap-scientific-publications/sources/bruehl-villarroel-2025-poss-nuclear.md
+  sha256: 11c4613dc42eb0af81096154534f8a459176c7a3e617dd817eedfef886ee2c5f
+- path: uap-scientific-publications/sources/condon-report-1968.md
+  sha256: d3c4cdfe4ceed5e33942f593f2268f8bb40ece940af11e4d021c7ed1026b59eb
+- path: uap-scientific-publications/sources/dni-uap-reports-2021-2024.md
+  sha256: 17b81d8f9be217f1cd23d23b78d1cc590554fefe4c81c5fb525836f26f23f407
+- path: uap-scientific-publications/sources/domine-2025-galileo-allsky-ir.md
+  sha256: 75a90291ee3076883027a8f68c8acf3b1b35d40660c7b37d3f68ddb5c702b804
+- path: uap-scientific-publications/sources/eghigian-history-ufology.md
+  sha256: 2dbfaba5143bc9823a60b4d3f7271332a3bd6b99267e6218310b839773521a65
+- path: uap-scientific-publications/sources/geipan-cnes-database.md
+  sha256: 9a0d41cd44b484456c02b3cb4714089125cc80e556a843ffaaaf8d9f4cc20c21
+- path: uap-scientific-publications/sources/grosvenor-hancock-porritt-2025-atomic-complex.md
+  sha256: 305efee5823a5e7f89fe02124144a6e9f609ff570539bc055951133f01a867f5
+- path: uap-scientific-publications/sources/hancock-2023-scu-pattern-recognition.md
+  sha256: 0231fb282997b9378a848a43f323f737d11a158fd000d09e5e3a0e32ddedb96a
+- path: uap-scientific-publications/sources/knuth-2025-new-science-uap.md
+  sha256: 4c41726265ca33552924170177bff07de93a266bf6a22325d7df896a33bb5f79
+- path: uap-scientific-publications/sources/knuth-powell-reali-2019-nimitz-physics.md
+  sha256: 8f5a0122a9c219ea5d4d9b9f316adcc778468a33813908badc9fd5366c4503b4
+- path: uap-scientific-publications/sources/medina-brewer-kirkpatrick-2023-environmental.md
+  sha256: 4556e4c5ccdb00e09eff76b94da924b7efbc81da02bcd3aace435d7534cfcc02
+- path: uap-scientific-publications/sources/nasa-uap-study-2023.md
+  sha256: b4c03fb22d293a0f9538615e85478fb6c1c7bb921a672abc6f416bbeca891c6d
+- path: uap-scientific-publications/sources/nolan-vallee-2022-isotopic-aerospace-forensics.md
+  sha256: d5df94908c85aa4a5bdedb40f181ce5aedfa3c8c0c5ad5c9c1f07a1cc700ed8c
+- path: uap-scientific-publications/sources/powell-2019-nimitz-csg11-forensic.md
+  sha256: 135c989401c12032c025e7af8e0a96831e0959030f36035bb4d099b974613381
+- path: uap-scientific-publications/sources/powell-2022-ubatuba-isotope.md
+  sha256: 60ac0b23ee949cd226e3b7b86dd267890d2f857e39339d9748bec19320ca4519
+- path: uap-scientific-publications/sources/szydagis-uapx-2025.md
+  sha256: 45873e8d5651055b5038ba93b37fab005d7d28f03d107fd38e9d7e419b03e7f4
+- path: uap-scientific-publications/sources/vallee-1998-material-samples.md
+  sha256: dd2aef05660a5d6b4de6c1f9a56d3c007cd2d958207af513f14d6abf41dbb675
+- path: uap-scientific-publications/sources/watters-loeb-2023-multimodal-observatories.md
+  sha256: 3de78c8758117af92391dfc0512d569a66f62b40f917a14029081af961f3a8c8
+- path: uap-scientific-publications/sources/wendt-duvall-sociological.md
+  sha256: 1187653f43164c7902f85ea0be692b0dc3f6c91aa815a3d17784ec3c1eaa281a
+outputs:
+- path: knowledge/_parts/uap-publications-corpus.yaml
+  sha256: 196bdad5293be13497a593593494aec1cb982f7a012e2691af6c26f141c83a17
