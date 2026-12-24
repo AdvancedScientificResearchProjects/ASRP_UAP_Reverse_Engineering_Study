@@ -510,12 +510,12 @@ statements:
 - id: s-uap-no-surface-anomalies
   at: guide/EXPERIMENT.md
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: derived_from
     target: 'uap-reverse-engineering:f-track1-experiment-ai-clip-not-anomalous'
     pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:15cf1e058aae6ad831fe36a28cd161860ac856d72cd19c647f2df44ecf032bf3', ru: 'h1:a9234b933f7f620df3b9286a5b0d325d0bf75d3fe688ff6c8a5df87b9dac7904'}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    checked: {by: 'agent:fable-run', at: 2026-12-24, verdict: holds}
     note_en: "Covers only: CLIP proxy rates surface as normal."
   - rel: cites
     target: 'uap-reverse-engineering:f-track1-experiment-ai-anomaly-detector-placeholder'
