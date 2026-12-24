@@ -303,16 +303,18 @@ statements:
 - id: s-uap-track11-new-agencies
   at: guide/TRACKS.md
   kind: claim
-  basis: grounded
+  basis: own
   grounds:
   - rel: relies_on
     target: 'uap-reverse-engineering:f-pursue-archive-r01-r02-zero-overlap'
     pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:9113eae1a1d2d6a4ca14121283f2f0f965289bf644744bbfbe270369b5f5c25d', ru: 'h1:9db672269883d91bfd04897b757b0c1fe6333f6f473e5abcdd4570caa889cbcf'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: no source-code overlap between releases."
   - rel: relies_on
     target: 'uap-reverse-engineering:f-pursue-archive-r02-new-agencies'
     pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:ec17c7ff37aa02802f1db51a830f045bbada430ef0d8542cb53bb75220a66eff', ru: 'h1:c8fa1cb578e695ffd3efa5a603d5786ad7574506739446c0faf891c3d598d9b9'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: CIA, DOE and ODNI are new in Release 02."
 - id: s-uap-all-tracks-available
   at: guide/TRACKS.md
   kind: claim
@@ -371,7 +373,8 @@ statements:
   - rel: relies_on
     target: 'uap-reverse-engineering:p-vision-no-discrimination'
     pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:3986f05c786687177d68c75fc59fc68e9f14cdfb7ddccfccc6b8bf6d5d19ae5b', ru: 'h1:d79620514f5f906c4aced395d20a950799850dadefa11604d69abe41a13bbad5'}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: machine vision only, not the percipient answers."
 - id: s-uap-course-on-arcanum
   at: guide/ECOSYSTEM.md
   kind: announcement
@@ -496,6 +499,14 @@ statements:
     target: 'uap-reverse-engineering:f-track1-experiment-ecp-counts-descriptive'
     pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:4e0695e6afc95bd6114ada43862d69bd15bbb0a50d47291d9155dcea059c77cd', ru: 'h1:93f81a0971027e52796db287e74e75facb737a8133f726deb265102314ce2bd1'}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-exact-without-reference-value'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:19a2faf2dec9dddc6fa1c3a12af3e673d2bc067122209062c6a23ed7d63fe1ef', ru: 'h1:77de6259179dac9f7f85512177fc8b92174344fdbbc49b24150dabec9face9cc'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-blinding-compromised'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:48fcbe3888028fd8d6e390c6543556e54e63ada89007b0dc8562c8d495177f10', ru: 'h1:08b3fa39dc8b31ec8029409acb1c7a676723d0a813cb87d149e07d12ba62138f'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
 - id: s-uap-no-surface-anomalies
   at: guide/EXPERIMENT.md
   kind: claim
