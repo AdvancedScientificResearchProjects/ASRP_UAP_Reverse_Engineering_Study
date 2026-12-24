@@ -73,7 +73,7 @@ marks:
   sha: {en: 'h1:3b9917ecd1da3ecc803be8a71c4f9c9166f900277bd6783fcce31c5b38c5528d', ru: 'h1:acd3050fa55275608d35efa26bd841298c1c3bc6493a7e3c13f1890aef5deaea'}
 - id: f-track1-experiment-ai-control-limitations
   at: guide/EXPERIMENT.md
-  sha: {en: 'h1:ec71e616a595f813fe91b0f98a3edab67e1acc75ab1560c0196fcdc92b8984c2', ru: 'h1:c34707b6d8b682e02a2481a9d99d5eabf7148517ba4f393ce4281fdff27475e5'}
+  sha: {en: 'h1:ec71e616a595f813fe91b0f98a3edab67e1acc75ab1560c0196fcdc92b8984c2', ru: 'h1:bbee56b89c83a1110685fd655c4f2a9cbfb17ef6eabfe5fc461b11053ff6a2d0'}
 - id: f-track1-experiment-ai-control-design
   at: guide/EXPERIMENT.md
   sha: {en: 'h1:e7d39617fb6f7730cb9058b51ec7fa4a406985389bdd5a13eddea8a411edc232', ru: 'h1:f9532218256aa932e62558b3368c588299396814dc729961ae9cdbd3191282e2'}
