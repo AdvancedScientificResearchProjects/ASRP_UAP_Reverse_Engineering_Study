@@ -12,16 +12,16 @@
 
 One object (`UAP-FRAG-001`), one percipient session, a <!--n:pipeline_stages-->10<!--/n-->-stage computer-vision pipeline and a control test. The numbers below are the previous README's table; the right-hand column says what kind of number each is.
 
-- *Parameter:* **Artifact ID**<br>*Value:* `UAP-FRAG-001`<br>*Status:* Active case
-- *Parameter:* **Primary ECP session**<br>*Value:* `ECP-2026-04-04`<br>*Status:* Completed
-- *Parameter:* **Recorded percipient reports**<br>*Value:* 3<br>*Status:* Available
-- *Parameter:* **Verifiable reference parameters**<br>*Value:* 10<br>*Status:* Compared with the percipients' answers; the reference values themselves are statements without an independent measurement in the repository (the previous README said "Validated")
+- *Parameter:* **Artifact ID**<br>*Value:* `UAP-FRAG-001`<br><!-- claim:s-uap-artifact-active-case -->*Status:* Active case<!-- /claim:s-uap-artifact-active-case -->
+- *Parameter:* **Primary ECP session**<br><!-- claim:s-uap-ecp-session-completed -->*Value:* `ECP-2026-04-04`<!-- /claim:s-uap-ecp-session-completed --><br>*Status:* Completed
+- *Parameter:* <!-- claim:s-uap-percipient-reports-3 -->**Recorded percipient reports**<!-- /claim:s-uap-percipient-reports-3 --><br>*Value:* 3<br>*Status:* Available
+- *Parameter:* **Verifiable reference parameters**<br>*Value:* 10<br>*Status:* <!-- claim:s-uap-reference-params-compared -->Compared with the percipients' answers; the reference values themselves are statements without an independent measurement in the repository<!-- /claim:s-uap-reference-params-compared --> (the previous README said "Validated")
 - *Parameter:* **Exact matches**<br>*Value:* 7/10<br>*Status:* Descriptive
 - *Parameter:* **Partial or indirect matches**<br>*Value:* 2/10<br>*Status:* Descriptive
 - *Parameter:* **Complete misses**<br>*Value:* 1/10<br>*Status:* Descriptive
 - *Parameter:* **Repeated themes across all 3 responses**<br>*Value:* 4<br>*Status:* Descriptive
 - *Parameter:* **Known methodological limitation**<br>*Value:* Compromised blinding for 2 later percipients<br>*Status:* Critical
-- *Parameter:* **Protocol version**<br>*Value:* 2.0<br>*Status:* Synchronized
+- *Parameter:* <!-- claim:s-uap-protocol-version-2 -->**Protocol version**<!-- /claim:s-uap-protocol-version-2 --><br>*Value:* 2.0<br>*Status:* Synchronized
 
 <div align="center">
 <a href="assets/diagrams/ecp-validation.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ecp-validation-mobile.en.svg"><img src="assets/diagrams/ecp-validation.en.svg" width="100%" alt="Ten reference parameters in rows against three percipients P1 to P3: exact, partial, incorrect or no data, with a summary per row. Seven of ten parameters have an exact match, two partial, one miss (variable radioactivity, not detected). Descriptive only because blinding was compromised for P2 and P3."></picture></a>
@@ -36,19 +36,19 @@ Ten reference parameters in rows, three percipient columns P1 to P3 (exact, part
 **Key metrics.**
 
 - *Metric:* **Percipient count**<br>*Value:* 3<br>*Interpretation:* Small exploratory session
-- *Metric:* **All-response repeated themes**<br>*Value:* 4<br>*Interpretation:* Beacon-like function, larger system, no consciousness, non-terrestrial origin
-- *Metric:* **Exact-or-partial coverage**<br>*Value:* 9/10<br>*Interpretation:* Broad descriptive overlap with disclosed reference
-- *Metric:* **Direct contradiction count**<br>*Value:* 1<br>*Interpretation:* Flight vs stationary placement
-- *Metric:* **Undetected reference property**<br>*Value:* 1<br>*Interpretation:* Variable radioactivity
+- *Metric:* **All-response repeated themes**<br>*Value:* 4<br>*Interpretation:* <!-- claim:s-uap-themes-4 -->Beacon-like function, larger system, no consciousness, non-terrestrial origin<!-- /claim:s-uap-themes-4 -->
+- *Metric:* **Exact-or-partial coverage**<br>*Value:* 9/10<br>*Interpretation:* <!-- claim:s-uap-exact-or-partial-9of10 -->Broad descriptive overlap with disclosed reference<!-- /claim:s-uap-exact-or-partial-9of10 -->
+- *Metric:* **Direct contradiction count**<br>*Value:* 1<br>*Interpretation:* <!-- claim:f-track1-experiment-ecp-flight-incorrect -->Flight vs stationary placement<!-- /claim:f-track1-experiment-ecp-flight-incorrect -->
+- *Metric:* <!-- claim:f-track1-experiment-ecp-radioactivity-not-detected -->**Undetected reference property**<!-- /claim:f-track1-experiment-ecp-radioactivity-not-detected --><br>*Value:* 1<br>*Interpretation:* Variable radioactivity
 - *Metric:* **Later percipients with compromised blinding**<br>*Value:* 2/3<br>*Interpretation:* Limits independent interpretation
 
 The current Track 1 material is strongest where it separates raw percipient records, descriptive overlap analysis, and later validation against disclosed reference data.
 
-The study's own validation report states the limit in one sentence: "These counts are descriptive only and do not establish independent convergence because blinding was compromised for two percipients." No chance baseline is computed; the ECP protocol carries only an empty true-positive / false-positive template (`experiments/protocol_ecp.md`).
+The study's own validation report states the limit in one sentence: "These counts are descriptive only and do not establish independent convergence because blinding was compromised for two percipients." <!-- claim:f-track1-experiment-ecp-scoring-post-hoc-no-baseline -->No chance baseline is computed; the ECP protocol carries only an empty true-positive / false-positive template<!-- /claim:f-track1-experiment-ecp-scoring-post-hoc-no-baseline --> (`experiments/protocol_ecp.md`).
 
 ## The session and its blinding
 
-In session `ECP-2026-04-04` three percipients assessed the unidentified artifact `UAP-FRAG-001` under the ASRP ECP Protocol v2.0. After all assessments were collected, the Program Director disclosed reference data about the object, and the report compares the answers with it. The moderator is the Chief AI Engineer; the reference source is the Program Director.
+In session `ECP-2026-04-04` three percipients assessed the unidentified artifact `UAP-FRAG-001` under the ASRP ECP Protocol v2.0. <!-- claim:f-track1-experiment-ecp-reference-after-responses -->After all assessments were collected, the Program Director disclosed reference data about the object, and the report compares the answers with it.<!-- /claim:f-track1-experiment-ecp-reference-after-responses --> The moderator is the Chief AI Engineer; the reference source is the Program Director.
 
 <div align="center">
 <a href="assets/diagrams/blinding-sequence.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/blinding-sequence-mobile.en.svg"><img src="assets/diagrams/blinding-sequence.en.svg" width="100%" alt="Sequence of one group call: the moderator prompts P1 first, then P2 after P1's answer, then P3 after both. P1 is partly blind (saw the object earlier without explanation); P2 and P3 are compromised because they heard earlier answers."></picture></a>
@@ -60,13 +60,13 @@ Sequence diagram of one group call with a moderator and three percipients P1, P2
 </details>
 </div>
 
-The percipients are P1, P2 and P3 in the order they answered; names are withheld here. The first one had seen the object earlier without explanation (partial blinding); the other two answered after hearing earlier responses in the same group call. The report concludes that later responses cannot be read as independent observations and that future sessions must be conducted individually, with control objects, exact timing and a recorded pre-session state.
+The percipients are P1, P2 and P3 in the order they answered; names are withheld here. The first one had seen the object earlier without explanation (partial blinding); the other two answered after hearing earlier responses in the same group call. The report concludes that later responses cannot be read as independent observations and that <!-- claim:s-uap-future-sessions-individual -->future sessions must be conducted individually, with control objects, exact timing and a recorded pre-session state.<!-- /claim:s-uap-future-sessions-individual -->
 
 Only this one session exists in the repository; no repeat or individually blinded session is recorded.
 
 ## Responses against the reference
 
-The reference the Program Director disclosed after the session describes the object as a navigation beacon (an element of a triangulation navigation system for temporal navigation), part of a large stationary installation, made of a "biometal" with variable radioactivity, never flown. These are reference statements: no electron-microscope, XRF or gamma report is committed in the repository.
+The reference the Program Director disclosed after the session <!-- claim:s-uap-reference-description -->describes the object as a navigation beacon (an element of a triangulation navigation system for temporal navigation), part of a large stationary installation<!-- /claim:s-uap-reference-description -->, made of a "biometal" with variable radioactivity, never flown. These are reference statements: no electron-microscope, XRF or gamma report is committed in the repository.
 
 <div align="center">
 <a href="assets/diagrams/ecp-agreement.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ecp-agreement-mobile.en.svg"><img src="assets/diagrams/ecp-agreement.en.svg" width="100%" alt="Eight themes against three percipients P1 to P3: signal function, part of a larger system, no consciousness, non-terrestrial origin, mineral material, upward channel, no danger, dynamic movement; each cell present, partial, absent or contradictory, with an overlap level high, medium or low. Overlap of recorded responses only, not independent convergence."></picture></a>
@@ -83,10 +83,10 @@ The two matrices of the previous README (`charts/ecp_response_agreement_matrix.s
 **Working hypotheses.** The previous README labels each hypothesis; the last column says how to read it.
 
 - *Hypothesis:* **Artifact functions as a signal or navigation component**<br>*Status in the previous README:* Supported<br>*Basis:* Repeated in all 3 responses; exact or partial match to reference<br>*Reading here:* Overlap only; blinding was compromised for 2 of 3, so "supported" is not independent support
-- *Hypothesis:* **Artifact is part of a larger system**<br>*Status in the previous README:* Repeated in all responses<br>*Basis:* Exact match in all 3 responses<br>*Reading here:* Repeated theme, descriptive
-- *Hypothesis:* **Artifact is a non-autonomous tool**<br>*Status in the previous README:* Repeated in all responses<br>*Basis:* Exact match in all 3 responses<br>*Reading here:* Repeated theme, descriptive
-- *Hypothesis:* **Artifact origin is non-terrestrial**<br>*Status in the previous README:* Repeated theme<br>*Basis:* Present in all 3 responses, but with divergent details<br>*Reading here:* Details diverge; no independent evidence
-- *Hypothesis:* **Material is non-standard and mineral-like**<br>*Status in the previous README:* Partial support<br>*Basis:* Broad overlap only; precise "biometal" identification absent<br>*Reading here:* Partial; the AI result points to a fossil-like look
+- *Hypothesis:* <!-- claim:s-uap-part-of-system-3of3 -->**Artifact is part of a larger system**<!-- /claim:s-uap-part-of-system-3of3 --><br>*Status in the previous README:* Repeated in all responses<br>*Basis:* Exact match in all 3 responses<br>*Reading here:* Repeated theme, descriptive
+- *Hypothesis:* <!-- claim:s-uap-non-autonomous-3of3 -->**Artifact is a non-autonomous tool**<!-- /claim:s-uap-non-autonomous-3of3 --><br>*Status in the previous README:* Repeated in all responses<br>*Basis:* Exact match in all 3 responses<br>*Reading here:* Repeated theme, descriptive
+- *Hypothesis:* **Artifact origin is non-terrestrial**<br>*Status in the previous README:* Repeated theme<br>*Basis:* <!-- claim:f-track1-experiment-ecp-divergent-details -->Present in all 3 responses, but with divergent details<!-- /claim:f-track1-experiment-ecp-divergent-details --><br>*Reading here:* Details diverge; no independent evidence
+- *Hypothesis:* **Material is non-standard and mineral-like**<br>*Status in the previous README:* Partial support<br>*Basis:* <!-- claim:f-track1-experiment-ecp-biometal-partial -->Broad overlap only; precise "biometal" identification absent<!-- /claim:f-track1-experiment-ecp-biometal-partial --><br>*Reading here:* Partial; the AI result points to a fossil-like look
 - *Hypothesis:* **Artifact relates to temporal navigation**<br>*Status in the previous README:* Weak indirect support<br>*Basis:* Present only in one percipient's wording<br>*Reading here:* One wording; the origin category rests on a single phrase
 - *Hypothesis:* **Artifact has detectable radioactivity via ECP**<br>*Status in the previous README:* Not supported<br>*Basis:* No percipient detected it<br>*Reading here:* Not supported
 
@@ -94,18 +94,18 @@ The report calls ECP "a structured hypothesis-generation tool within the ASRP re
 
 ## AI and computer-vision results
 
-A <!--n:pipeline_stages-->10<!--/n-->-stage pipeline (`pipeline/`) runs on one photograph of the artifact: preprocessing, detection (Grounding DINO), segmentation (SAM2), features (DINOv2), material families (SigLIP2), two anomaly detectors (EfficientAD, CLIP) and depth (Depth-Anything), then a report stage. Its stage outputs (<!--n:pipeline_outputs-->11<!--/n--> JSON files) are committed in `data/processed/`. The original source photograph `data/raw/UAP-FRAG-001.jpg` is not in the repository (Issue #4); a copy sits in `data/raw/control-images/`.
+A <!--n:pipeline_stages-->10<!--/n-->-stage pipeline (`pipeline/`) <!-- claim:f-track1-experiment-ai-pipeline-runnable-code -->runs on one photograph of the artifact: preprocessing, detection (Grounding DINO), segmentation (SAM2), features (DINOv2), material families (SigLIP2), two anomaly detectors (EfficientAD, CLIP) and depth (Depth-Anything), then a report stage.<!-- /claim:f-track1-experiment-ai-pipeline-runnable-code --> Its stage outputs (<!--n:pipeline_outputs-->11<!--/n--> JSON files) are committed in `data/processed/`. <!-- claim:f-track1-experiment-ai-source-photo-missing -->The original source photograph `data/raw/UAP-FRAG-001.jpg` is not in the repository (Issue #4)<!-- /claim:f-track1-experiment-ai-source-photo-missing -->; a copy sits in `data/raw/control-images/`.
 
 **Key AI findings.**
 
 - *Finding:* **Biological/coral material family**<br>*Confidence:* 0.98 sigmoid (cropped image)<br>*Method:* SigLIP2<br>*Report:* [AI-2026-04-07-001](../reports/ai_reports/AI-2026-04-07-001.md)
-- *Finding:* **Sea urchin fossil (Cidaridae) visual match**<br>*Confidence:* High<br>*Method:* LLM visual<br>*Report:* [AI-2026-04-07-001-llm](../reports/ai_reports/AI-2026-04-07-001-llm-visual.md)
-- *Finding:* **No surface anomalies detected**<br>*Confidence:* Expected; not a calibrated test (the EfficientAD stage is a gradient placeholder without an anomaly threshold)<br>*Method:* EfficientAD + CLIP<br>*Report:* [AI-2026-04-07-001](../reports/ai_reports/AI-2026-04-07-001.md)
-- *Finding:* **Converges with ECP data ("coral-like")**, as the AI report states<br>*Confidence:* Cross-method; the word "coral" occurs in one of the three answers<br>*Method:* AI + ECP<br>*Report:* [Cross-comparison](../analysis/cross_comparison.md)
+- *Finding:* <!-- claim:f-track1-experiment-llm-visual-fossil-echinoid -->**Sea urchin fossil (Cidaridae) visual match**<!-- /claim:f-track1-experiment-llm-visual-fossil-echinoid --><br>*Confidence:* High<br>*Method:* LLM visual<br>*Report:* [AI-2026-04-07-001-llm](../reports/ai_reports/AI-2026-04-07-001-llm-visual.md)
+- *Finding:* <!-- claim:s-uap-no-surface-anomalies -->**No surface anomalies detected**<br>*Confidence:* Expected; not a calibrated test (the EfficientAD stage is a gradient placeholder without an anomaly threshold)<!-- /claim:s-uap-no-surface-anomalies --><br>*Method:* EfficientAD + CLIP<br>*Report:* [AI-2026-04-07-001](../reports/ai_reports/AI-2026-04-07-001.md)
+- *Finding:* **<!-- claim:f-track1-experiment-ai-cross-method-convergence -->Converges with ECP data ("coral-like")<!-- /claim:f-track1-experiment-ai-cross-method-convergence -->**, as the AI report states<br>*Confidence:* Cross-method; the word "coral" occurs in one of the three answers<br>*Method:* AI + ECP<br>*Report:* [Cross-comparison](../analysis/cross_comparison.md)
 
-> **Limitation:** RGB analysis cannot determine chemical composition, alloy type, or radioactivity. See [AI Protocol v3.1](../experiments/protocol_ai.md#limitations--ограничения).
+> **Limitation:** <!-- claim:s-uap-rgb-limitation -->RGB analysis cannot determine chemical composition, alloy type, or radioactivity.<!-- /claim:s-uap-rgb-limitation --> See [AI Protocol v3.1](../experiments/protocol_ai.md#limitations--ограничения).
 
-**The 0.98 is a crop score; the full photograph scores 0.89.** The 0.98 belongs to the cropped artifact image at pipeline stage 5. The control test of 2026-04-09 (`reports/ai_reports/AI-2026-04-09-control-test.md`) re-scored the full photograph: <!--n:score_full4-->0.8912<!--/n-->. It compared the artifact with <!--n:control_images-->13<!--/n--> control images in three groups (similar echinoid fossils, dissimilar biological specimens, non-biological objects). Against the <!--n:control_n_similar-->5<!--/n--> similar fossils (mean <!--n:fossil_mean-->0.7320<!--/n-->, standard deviation <!--n:fossil_std-->0.1738<!--/n-->) the artifact has Z = <!--n:fossil_z-->0.916<!--/n-->, the <!--n:fossil_pct-->80<!--/n-->th percentile, so it is not statistically distinguishable from them; the nearest dark fossil scores <!--n:score_nearest_fossil-->0.9870<!--/n-->, above the artifact. It lies far above the non-biological negative controls (maximum <!--n:score_max_negative-->0.023<!--/n-->). The test lists five limitations (small sample, mixed image sources, no identical-condition controls, one model, RGB only) and ends: "The control test neither confirms nor excludes anomalous origin." Laboratory analysis (SEM-EDS, XRF, gamma spectroscopy) is recommended and not in the repository.
+**The 0.98 is a crop score; the full photograph scores 0.89.** The 0.98 belongs to the cropped artifact image at pipeline stage 5. The control test of 2026-04-09 (`reports/ai_reports/AI-2026-04-09-control-test.md`) <!-- claim:f-track1-experiment-ai-siglip-full-photo-0-89 -->re-scored the full photograph: <!--n:score_full4-->0.8912<!--/n-->.<!-- /claim:f-track1-experiment-ai-siglip-full-photo-0-89 --> It compared the artifact with <!--n:control_images-->13<!--/n--> <!-- claim:f-track1-experiment-ai-control-design -->control images in three groups (similar echinoid fossils, dissimilar biological specimens, non-biological objects)<!-- /claim:f-track1-experiment-ai-control-design -->. Against the <!--n:control_n_similar-->5<!--/n--> similar fossils (mean <!--n:fossil_mean-->0.7320<!--/n-->, standard deviation <!--n:fossil_std-->0.1738<!--/n-->) <!-- claim:f-track1-experiment-ai-control-within-fossil-range -->the artifact has Z = <!--n:fossil_z-->0.916<!--/n-->, the <!--n:fossil_pct-->80<!--/n-->th percentile, so it is not statistically distinguishable from them<!-- /claim:f-track1-experiment-ai-control-within-fossil-range -->; <!-- claim:s-uap-control-nearest-and-negatives -->the nearest dark fossil scores <!--n:score_nearest_fossil-->0.9870<!--/n-->, above the artifact. It lies far above the non-biological negative controls (maximum <!--n:score_max_negative-->0.023<!--/n-->).<!-- /claim:s-uap-control-nearest-and-negatives --> <!-- claim:f-track1-experiment-ai-control-limitations -->The test lists five limitations (small sample, mixed image sources, no identical-condition controls, one model, RGB only)<!-- /claim:f-track1-experiment-ai-control-limitations --> and ends: "The control test neither confirms nor excludes anomalous origin." <!-- claim:s-uap-lab-analysis-absent -->Laboratory analysis (SEM-EDS, XRF, gamma spectroscopy) is recommended and not in the repository.<!-- /claim:s-uap-lab-analysis-absent -->
 
 <div align="center">
 <a href="assets/diagrams/ai-control.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ai-control-mobile.en.svg"><img src="assets/diagrams/ai-control.en.svg" width="100%" alt="Dot plot of the SigLIP2 bio/organic score from 0 to 1: the artifact's cropped image at 0.98, a different input, and its full photograph at 0.89 inside the band of the mean of five similar fossils plus or minus one standard deviation; similar fossils A1 to A6, dissimilar biological B1 to B5 and non-biological C1 and C2 below."></picture></a>
@@ -117,7 +117,7 @@ Dot plot of the SigLIP2 bio/organic score from 0 to 1 in five lanes. Artifact, c
 </details>
 </div>
 
-The previous README states the visual finding as "Biological/coral material family" with confidence 0.98 and says the AI result "converges" with the percipients' "coral-like"; given the blinding and the control test, read both as description of appearance, not as evidence of origin or composition.
+The previous README states the visual finding as "Biological/coral material family" with confidence 0.98 and says the AI result "converges" with the percipients' "coral-like"; given the blinding and the control test, <!-- claim:s-uap-ai-result-appearance-only -->read both as description of appearance, not as evidence of origin or composition.<!-- /claim:s-uap-ai-result-appearance-only -->
 
 ## Timeline
 
@@ -193,7 +193,7 @@ The fifth diagram of the previous README, the session blinding sequence (`charts
 | **Archival** | Database comparison, pattern matching | Active |
 | **ECP** | Human perception protocols | Active |
 
-"Active" is the previous README's word. Of the three, only the AI pipeline exists as code with committed outputs; the ECP side is one session.
+"Active" is the previous README's word. <!-- claim:s-uap-only-ai-is-code -->Of the three, only the AI pipeline exists as code with committed outputs; the ECP side is one session.<!-- /claim:s-uap-only-ai-is-code -->
 
 ## Where the Track 1 files are
 

@@ -1,0 +1,1120 @@
+# What the statements of this study rest on (ADR-0018 of ASRP_All_Memory, knowledge standard 1.4, section 15).
+# README.md copies sections of guide/, so marks stand in guide/; README.md is marked only outside the copied sections.
+# Memory facts and journal articles written from this study are its retellings: such links are circular and are not written.
+standard: asrp-knowledge/1.4
+corner: uap-reverse-engineering
+enforce: warn
+marks:
+- id: p-no-validation
+  at: README.md
+  sha: {en: 'h1:f9ffef2396fb56af2d1f9a59f3c7685ce7885a9d9aa43e1ccb6612cfcfd29832', ru: 'h1:6462d700f26943ec85ef894f5ee5c690defcbca2362eadf916039cc48193548e'}
+- id: f-track1-experiment-no-patent-for-study
+  at: README.md
+  sha: {en: 'h1:1290c4ff5f18b23a2f74b3b9ab8b4e5264e3b6951d626ee6be50ff4c427d51db', ru: 'h1:2d181ffb94dcfc5f1dc1c1b2a7f5d757ee78f19dda667c2811df81bf1b497613'}
+- id: t-main
+  at: README.md
+  sha: {en: 'h1:58d1d7c0b9bd3bd41b6a43179a5bbec43356117a3dfd163011ce9f57af1af9ab', ru: 'h1:30affadf5910ca876b5aab2ab95e3ee4ec21576aa30f2b26610d40a0000a042a'}
+- id: f-track1-experiment-ecp-counts-descriptive
+  at: README.md
+  sha: {en: 'h1:6d7e58893bfcb888ec13d4c406ba6f849c417e603039c15ba52031e12aa29ed2', ru: 'h1:2571317046aa0bc22085e170678a7161b4d43a864edc77b76dd9132d7f218c00'}
+- id: f-track1-experiment-ecp-blinding-compromised
+  at: README.md
+  sha: {en: 'h1:66504f5fbb3d87f659d3112524492012c6953ffbeb36815cf7233ff6d8688b94', ru: 'h1:4bcb0204b04bd48bc0d0b073eee0f509ff034abfe057c8eb3c715c32eaa03284'}
+- id: f-track1-experiment-ecp-no-independent-convergence
+  at: README.md
+  sha: {en: 'h1:66504f5fbb3d87f659d3112524492012c6953ffbeb36815cf7233ff6d8688b94', ru: 'h1:4bcb0204b04bd48bc0d0b073eee0f509ff034abfe057c8eb3c715c32eaa03284'}
+- id: f-track1-experiment-ai-siglip-full-photo-0-89
+  at: README.md
+  sha: {en: 'h1:04153993264a24eeaadb8686a23a76239e9ca56901e3ac27bfe4178fdef4665a', ru: 'h1:af185815986dc88d857056a8fe7c77692f07c5238097c880e0567d0aef847338'}
+- id: f-track1-experiment-ai-control-neither-confirms-nor-excludes
+  at: README.md
+  sha: {en: 'h1:a87b1ab6ddb3a9322a37bef38aae28943f3b390f8d97a8780cd80a7dd3a7c523', ru: 'h1:94853f93792f2fafe7b06b923ce0144fa9988445df4ecf7ca817a34478b2f810'}
+- id: p-archives-record-not-validate
+  at: README.md
+  sha: {en: 'h1:47c47c1f1c69d9051c25c8d56c8c9ff114cbf86c143892dc4feea39f325974aa', ru: 'h1:3357e2b3da74d5f832e1076eeaa0a1e0fa0a0e7771f2224675fc3be10087e4b0'}
+- id: f-track1-experiment-fbi-date-single-recap
+  at: guide/STUDY.md
+  sha: {en: 'h1:3dd289c34d7eb91b516367ac02564227311b6e1a28541068e2516d4c8561b46e', ru: 'h1:6aa5ce974f4e81eac5790812c0ab0644cc93b08d1b08bffb75880b9bee0e5ba2'}
+- id: f-track1-experiment-ecp-reference-after-responses
+  at: guide/STUDY.md
+  sha: {en: 'h1:f8b31deae83e0cec123c03d26ab5a217d2e37f6ae54a63d788fdace17ef59353', ru: 'h1:ff86ddee4312d32dc7536d634a06284b8d410290361dd4e89222969920a5a6ae'}
+- id: f-track1-experiment-ecp-flight-incorrect
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:d79f0998fa9a1415f6b15e63b2b21cbd536afccd48de75ee1b7f4710a0bc800e', ru: 'h1:42178430c7da7c6149d8249dc6f037d9fb8eea6a32a43e8c7d90cbd6ac2b2f9b'}
+- id: f-track1-experiment-ecp-scoring-post-hoc-no-baseline
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:8d849a14aba1ddbfb435655443bfa65e9467c13202b6d6bfdcdaa70f9a3c4032', ru: 'h1:61c6b64f919bddad9818c7502f2191bf2b5a8767bae85f6fb7f3b68e3ab53a4f'}
+- id: f-track1-experiment-ai-pipeline-runnable-code
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:d183eac35e5992d79aa569612c9cad822ff0c8dcf94dd3eb1e378b8657a3a6fd', ru: 'h1:dca67429d243d884d670fae87b8f7c24236363bc03463ca40f35eef3c8940e3b'}
+- id: f-track1-experiment-ai-source-photo-missing
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:c47b2acf9ebb803a1c604e6cd1f55c0ad2abad1007c68b406b40620335b3ac48', ru: 'h1:43239c6dfd9b6b5f031bb7100d08ffe81fb2070c99f80d0d0dff49c8b331e924'}
+- id: f-track1-experiment-ai-cross-method-convergence
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:865b5336be9fcc258d24a469fcd60718415af454ee08222a457cfb64948beb11', ru: 'h1:572d6d540c962ec17eb2c03ca68d9d1067cfdbcb756e327ffdc8017f1cce23f0'}
+- id: f-track1-experiment-ai-siglip-full-photo-0-89
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:a8fb764b481bcfacfbb1a4988de9af4d80d2cbf396b2cc9d5ce38b2c48b0d453', ru: 'h1:06c8a4946f29a1e45f29936bc382e5d4a8e9b6b6069aaebd136f51b0ef0e4659'}
+- id: f-track1-experiment-ai-control-within-fossil-range
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:0472831efa163a2bdf0f2524e42578677c132e802477f86499eb60fc255680ea', ru: 'h1:e2f18a993e7c5e9712b0fb1ff1a77e7c25bc537eefd47a5fa11dd9a50b36a29c'}
+- id: f-track1-experiment-ecp-hypothesis-generation-only
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:f9128b421d031401f7c2796df3489ccd5a6626b407e1347b62aaa77e635dd410', ru: 'h1:0d9869f86d2e121921341dc210ed46a3c36803856dbb72b09456d183235c604a'}
+- id: f-track1-experiment-ecp-p1-partial-blind
+  at: guide/OPEN.md
+  sha: {en: 'h1:ff8e4965c8420ec17ad149b7f9c336283d1fef656f04f7180d7e3abb25faa18b', ru: 'h1:fd9432d7e437ac9c993a37bc5e03108e77a365e66847d753f424ff409c35afd6'}
+- id: f-track1-experiment-ecp-radioactivity-not-detected
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:34b9c0ebd33becef0340ba472104d8801ccffd95762d000d7aef787a2077eb36', ru: 'h1:7efee5ad2d16f518740d0cc06f4775e44e8b55fdfc78be90c9ba3723c6de3b8f'}
+- id: f-track1-experiment-llm-visual-fossil-echinoid
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:3b9917ecd1da3ecc803be8a71c4f9c9166f900277bd6783fcce31c5b38c5528d', ru: 'h1:acd3050fa55275608d35efa26bd841298c1c3bc6493a7e3c13f1890aef5deaea'}
+- id: f-track1-experiment-ai-control-limitations
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:ec71e616a595f813fe91b0f98a3edab67e1acc75ab1560c0196fcdc92b8984c2', ru: 'h1:c34707b6d8b682e02a2481a9d99d5eabf7148517ba4f393ce4281fdff27475e5'}
+- id: f-track1-experiment-ai-control-design
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:e7d39617fb6f7730cb9058b51ec7fa4a406985389bdd5a13eddea8a411edc232', ru: 'h1:f9532218256aa932e62558b3368c588299396814dc729961ae9cdbd3191282e2'}
+- id: f-track1-experiment-ai-control-cannot-resolve
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:789479fab9f843adc8fc9ca6a57cbaa8fe3963dde7348ffc2f30f0fa00975954', ru: 'h1:16f2e79ab73fc66b3b513f428ce314e2a10b0cfee4e8f86cce7a9d47a1590791'}
+- id: f-gershtein-osint-people-corporate-osint-lazar-narratives-fail
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:f8d5c2ad7597fb71b0cfa1a0aef70dddb57cc2fb682f0a5ae5dc63fa42efd062', ru: 'h1:ae891260615be4a85a00df859e5444c4442e4d30ce967587d9c68ae4c65992d4'}
+- id: f-track1-experiment-taxonomy-vocabulary-not-finding
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:05d4f0d11a0b436a88577afe72f10005426080aa09cad816374abea2c7aeb3dc', ru: 'h1:d82ce8a0b6e7be63ab8f76e2a038b72ab54401dce4875bb3932d78c19fe26081'}
+- id: f-lazar-chernobrov-core-chernobrov-patent-discontinued
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:cc7ce0830c365bab072f93cb10bce177d1223f2f43ada8866d4dd9d65a4ca8fa', ru: 'h1:faa038688e4a00fbc85296a7ea65081d938550a45ddfba960b75939fffeae84f'}
+- id: f-gershtein-osint-people-corporate-people-no-causal-claim
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:eb563297b2a282a42188167c6a865b5653c1b766f07f14a8e6d9b3de654827b1', ru: 'h1:187415636885f9f624c1600b6a3cd488e667a659b81147416bc0f82663f8e742'}
+- id: f-track1-experiment-ecp-reference-unverified
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:fb80bd02d36a6af7f8a8850e1353db48aea3330ead1f6c45bcddfac3aa79c9b7', ru: 'h1:310033f0f482724e39118535b0a5b5ebf7049289258525aeb06d4a321fcdbe3e'}
+- id: f-track1-experiment-taxonomy-temporal-placement
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:20d70838ecc6edd7b311098c639d32f837f1694ee7cbb013f6bd317c8969b107', ru: 'h1:9284532258dc9a9245825ec8038e3aeea353dd99ff9558d452a5a4c9e0dda5c5'}
+- id: f-track1-experiment-ecp-signal-hypothesis-label
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:aa67a952a5174d778ee13da50017120ea8e70ce681d1b381bf72d9615bb8093e', ru: 'h1:6a40ec7f702f0bf9b09163dff71bc93fb63d4cb793961d2dee02fc11b59ee5c8'}
+- id: f-track1-experiment-ecp-temporal-single-wording
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:5dcd5f8f131e6755143dd4f042710c651b03db9628732071484115bf0fcb3904', ru: 'h1:f41428229bd6a27c82fface9288fca44751c7c12368389f4f5efb065dd2b47de'}
+- id: f-gershtein-osint-people-corporate-corp-fuel-loop-no-pipeline
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:d3475b597ab6b35a8a8758a50547844c9e7d40f5c80fab0d33a87cc5f75c6dd5', ru: 'h1:183cd4b07afb22309dcdebb7284ef7898697a33ccc329514dd90db2cf8a8b663'}
+- id: f-lazar-chernobrov-core-lazar-fuel-chain-is-hypothesis-mapping
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:d3475b597ab6b35a8a8758a50547844c9e7d40f5c80fab0d33a87cc5f75c6dd5', ru: 'h1:183cd4b07afb22309dcdebb7284ef7898697a33ccc329514dd90db2cf8a8b663'}
+- id: f-dubna-element115-refs-kz-tests
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:c81b2a4ffc11b4f6c8f1654bc080219ff5e57a5bf134526f76b7d52109bb5e68', ru: 'h1:4aa73912d2a2ea7ab6d69243e34e255587ba02083e2c2ab6dfadf44842f35304'}
+- id: f-track1-experiment-ecp-scoring-post-hoc-no-baseline
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:b484d8009b00a8e54e5458f042cbbd86962cd470e9ae8b4190fd362d947bc856', ru: 'h1:3e6194489a0c4ce5745e01f087078c6d720611222c4fbb960319043e6073c0fb'}
+- id: f-track1-experiment-ai-biometal-vs-ai-result
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:637b7ee12c99685d9d5b104436ed901815940de20ec12b2ab71cae52e7c32c8f', ru: 'h1:ba48394365159c26bee92b2229198c32837a11ceb4bb32d9b2d4f5aa3318c609'}
+- id: f-track1-experiment-ecp-reference-after-responses
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:9bc5ccda54a179c2be9c89e5872b078ce8961fee099778be86041cf2ad4d8661', ru: 'h1:2a858b2997817da5a941ae28bfaf8fe01f5fe96be6872c4e9742424e877c4e75'}
+- id: f-track1-experiment-ecp-divergent-details
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:4e91a3395d0889ea4ba4ccfb3e4fbab401b85fbebdcbb20f5b32591e119b679f', ru: 'h1:dc49a1e497f7c206770e38964d9764253123152359d5339d643f9211adfe2921'}
+- id: f-track1-experiment-ecp-biometal-partial
+  at: guide/EXPERIMENT.md
+  sha: {en: 'h1:b34eb6f8856234569a4012c3edab2418366abaf07c1d384c0774805e3c0ee19b', ru: 'h1:2442745f738c105ba8b3be682dbe4878a09da6f1e3c2a35730dccedc2647bc93'}
+- id: f-track1-experiment-control-image-count
+  at: guide/OPEN.md
+  sha: {en: 'h1:2cf36e38ae730977d70cd3f80c44a67508876bd292a001db624d8a85097d536c', ru: 'h1:2a0c968e1d6bd69f00c327346014728801fc51dcc8a2c85695052992c3ddd5d2'}
+- id: f-dubna-element115-refs-interview-provenance
+  at: guide/TRACKS.md
+  sha: {en: 'h1:50047e015fbbb0a53c17ccd9c88e459d91aac4bb1f9c9d8bcbcb45e74b93efff', ru: 'h1:7dc59bc4435ec49cf318857978fdf3dd535ae69b81edbe0ba10f896fd53d59af'}
+- id: f-dubna-element115-refs-joint-jinr-llnl-experiment
+  at: guide/TRACKS.md
+  sha: {en: 'h1:6defeeff7b33689183cdb731a7c44e73752e2ac3a9c38d888d8f89714448376b', ru: 'h1:6b0d5aae22e569dadb5cfb03b6e8fb3a903870c6f9a758e7a699e9ea4320bec7'}
+- id: f-pursue-archive-study-verdict-distribution
+  at: guide/TRACKS.md
+  sha: {en: 'h1:07487a51a69431e4825baac67780a802dce5ece081b5172989a8d528cad8c38b', ru: 'h1:f9028d768d85288f0a12e35c4d27fdcd8e2f32af0156347430f9782cde315364'}
+- id: f-gershtein-osint-people-corporate-people-cluster-composition
+  at: guide/TRACKS.md
+  sha: {en: 'h1:a99ac77a26f7615951c1c6af10a4b7b45328b92c89e9ee88cc0a5707b8b5e854', ru: 'h1:871441ce008ddbcb46d78e0be430583eb7dff531ba89f4e511781e8b89b2c506'}
+statements:
+- id: s-live-uap-iupac-credit-jinr-llnl
+  at: dubna-element-115-analysis/analysis/MASTER_claims.md
+  text:
+    en: "under IUPAC priority rules, Flerovium, Moscovium, Livermorium (collaboration with LLNL), Oganesson are credited to JINR / JINR+LLNL."
+    ru: "по правилам приоритета IUPAC — флеровий, московий, ливерморий (коллаборация с LLNL), оганесон засчитаны за ОИЯИ / ОИЯИ+LLNL."
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/uap-literature-base.iupac-credit-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3fe4851507e1ccf0e4720c79bae38a2f36e8460cd71920f87ca1b6e09ba93738', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-live-uap-no-isotope-exceeds-1s
+  at: dubna-element-115-analysis/analysis/MASTER_claims.md
+  text:
+    en: "no isotope in the 113–118 range exceeds ~1 s"
+    ru: "ни один изотоп в диапазоне 113–118 не превышает ~1 сек"
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/uap-literature-base.half-life-range-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8f3c4407d61d6e27445ee110a18339d758742e95a42cbe33bb7e44d2b53a8f24', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-live-uap-non-trivial-1989-prediction
+  at: dubna-element-115-analysis/analysis/lazar-dubna-connection.md
+  text:
+    en: "This is a non-trivial 1989 prediction"
+    ru: "Это нетривиальное предсказание 1989 года"
+  kind: opinion
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/uap-literature-base.non-trivial-prediction-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c4df87e08fcd4ba68471db235c2d6d5323fead6226a52dbe0addb3234f88992f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-uap-status-active
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-uap-pipeline-calls-fossil
+  at: README.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-track1-experiment-ai-pipeline-runnable-code'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:4f0b68f700172389bad2a352cf4fc4235566644edcbf28606a5407946ae3c71d', ru: 'h1:586434da6bf1d33d5ab831db24b9a0f3c4972c6e461b0cdaa45b7dfb1e680980'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: 10-stage vision pipeline exists."
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-track1-experiment-ai-siglip-crop-0-98'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:709567dbe26402ebfb7c3cc6f118457512d637c157828da69e117feb22c03d03', ru: 'h1:ce4afba58d48bd507e1a2877c692ed7f36efbb6e43b53f81ffbfd117b9748419'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: vision model classifies the object as fossil-like."
+- id: s-uap-outreach-graph-only
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-track1-experiment-graph-only-outreach'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:c06d9accd38409a92c8328d09903efbdb73c720f021a2d8227b6c5db5bb87495', ru: 'h1:44b27a0c9a19cbab170ae550dcd851a70827af46cad79f1079489006149ee505'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: DoE/LANL, Stanford, NCI appear only in graph."
+- id: s-uap-course-in-development
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-uap-no-patent-osf-lab
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-track1-experiment-prereg-none'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:35d1dc3468faaf50c4d83410422a3bbdd8a077d9e1b5246c5db631ea95636283', ru: 'h1:bd5e94527ceb3390c4830ff48a6a4f8e96c4270eed681641a9da49e0046adeea'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: no OSF preregistration record."
+- id: s-uap-tracks-files-counts
+  at: guide/STUDY.md
+  kind: number
+  basis: own
+- id: s-uap-track2-interview-archive
+  at: guide/TRACKS.md
+  kind: claim
+  basis: own
+- id: s-uap-track3-field-research-archive
+  at: guide/TRACKS.md
+  kind: claim
+  basis: own
+- id: s-uap-track4-dubna
+  at: guide/TRACKS.md
+  kind: claim
+  basis: own
+- id: s-uap-track6-people
+  at: guide/TRACKS.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-gershtein-osint-people-corporate-people-cluster-composition'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:49766f8a67183099b7d37b9c7d5b7d1107be33c81d7840d573144cf5def7254d', ru: 'h1:79ee03d94c5f1429b1519a1806c699d310e5c2859d71b0512a0675ef0c7df601'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: cluster of 11 deaths and disappearances."
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-fbi-date-single-recap'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:3b50eda01f774998abca9b6aab7c4e993271d5b31799e830edce3106b56225cd', ru: 'h1:0c35e8f30e14ee942520c5a666e39b348de33be61a98f99ca0b0ce5b9f53be82'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-track7-corporate
+  at: guide/TRACKS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-gershtein-osint-people-corporate-corp-chain-genealogical-not-testimonial'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:9f88fe9016b5641bff8d427f8e5db5560e5ec019c57a2f77fd92bc64454ef856', ru: 'h1:ade20271ae45b28ce920d1d5fc8056d4be4c8c4a0b5c5a7aa4059feabb4a6fe9'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: 'uap-reverse-engineering:f-gershtein-osint-people-corporate-corp-patents-assignee-unverified'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:b897d55bf8672ff1113befc1bd185d71531c763cb24b541509513e489a39a838', ru: 'h1:2dac5942f73a833231b6a48fc9fe5b519734d8a0465ebd25ba8b6509a33650ae'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: 11-inventor patents inventory."
+- id: s-uap-track10-interview-corpus
+  at: guide/TRACKS.md
+  kind: number
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-gershtein-osint-people-corporate-corpus-scope-provenance'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:81dd0b94de362be97a54f37ead77838e5183934bd0dd59c0240d28bbc959482b', ru: 'h1:8a7c1407ed8484e827b03c99b21d4065d785b0ff07505349af96e8a42fcfd276'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-uap-track11-pursue-releases
+  at: guide/TRACKS.md
+  kind: number
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-pursue-archive-r01-composition'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:d1f8502c610847218657a5c025d721a3f92eadc65ef609e34a1de0526db99bf1', ru: 'h1:910ac8a9e232084860fcccb484990365dadc292b116bc024b3094a918e9d7439'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: Release 01: 161 records, 2026-05-08."
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-pursue-archive-r02-composition'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:6a5dd67087932335eeccf7c75eec7fbe39d85d6f8e8a08ded590da820a4b8bc7', ru: 'h1:5c94ee6d61e41b828f2837e274d22ae0ab7f829c8c3cf9017ce02c32da52c326'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: Release 02: 64 records, 2026-05-22."
+- id: s-uap-track11-pursue-files
+  at: guide/TRACKS.md
+  kind: number
+  basis: own
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-reverse-engineering.pursue-disk-counts'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1f186abe3a052fe629f41f0a8f44bee7357e82ff5da59a596174dc65ed15fe47', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-uap-track11-new-agencies
+  at: guide/TRACKS.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-pursue-archive-r01-r02-zero-overlap'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:9113eae1a1d2d6a4ca14121283f2f0f965289bf644744bbfbe270369b5f5c25d', ru: 'h1:9db672269883d91bfd04897b757b0c1fe6333f6f473e5abcdd4570caa889cbcf'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: no source-code overlap between releases."
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-pursue-archive-r02-new-agencies'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:ec17c7ff37aa02802f1db51a830f045bbada430ef0d8542cb53bb75220a66eff', ru: 'h1:c8fa1cb578e695ffd3efa5a603d5786ad7574506739446c0faf891c3d598d9b9'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: CIA, DOE and ODNI are new in Release 02."
+- id: s-uap-all-tracks-available
+  at: guide/TRACKS.md
+  kind: claim
+  basis: own
+- id: s-uap-themes-4
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-two-theme-lists-differ'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:048b50846a4598a15ffba813d1682dca51e9735945340884d5214a764dd2ddae', ru: 'h1:d6484928cfa4416083920af327fcb5baecc27359d236ae12e27936c5db04c8df'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-rgb-limitation
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-track1-experiment-ai-control-cannot-resolve'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:5b3e7a3641579be38c9c0fa510e3e6e48958f5a6814cffe8bb6e69310c104e38', ru: 'h1:27d6cf5f50832a107722f13f8da33a85efc9371bb68e4148c14059e89d34f997'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: RGB model cannot determine material composition."
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-track1-experiment-ai-rgb-limit'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:f853085d2a2799152b25f5cb5ad461d4499ebde4dd76385e4a09d925f2a16890', ru: 'h1:45a47ff3fdb12dda08a0f5129b6b433862e20629b47e3912784b5be25ba0ecb5'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-control-nearest-and-negatives
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-track1-experiment-ai-control-best-fossil-higher'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:70233a8955e3340b1d0a05f887d4e0f53f920ba9fd9b6fc257e704cc1abff90f', ru: 'h1:9966d279e9bbb235fb2c68e92f44d6747457fa164e9e21eda2fbe5f4ee755bbe'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: nearest dark fossil 0.9870 above artifact."
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-track1-experiment-ai-control-above-negatives'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:c8f1ac501cc2888b9b6de8b255859935c0ebe70336a9b1f57923100bd7290f0e', ru: 'h1:3ddce85bac35319282a9050bd32fe44616902070d920ac685ddba514da6f1c5b'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: artifact far above negatives, maximum 0.023."
+  - rel: cites
+    target: 'asrp:fact/uap-reverse-engineering.control-test-numbers'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:445db4ac423f5a75a6fd7bcf1dfed8b419bd91a6bf667696c99c5fa20f448204', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-lab-analysis-absent
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: own
+- id: s-uap-ai-result-appearance-only
+  at: guide/EXPERIMENT.md
+  kind: teaching
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'uap-reverse-engineering:p-vision-no-discrimination'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:3986f05c786687177d68c75fc59fc68e9f14cdfb7ddccfccc6b8bf6d5d19ae5b', ru: 'h1:d79620514f5f906c4aced395d20a950799850dadefa11604d69abe41a13bbad5'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: machine vision only, not the percipient answers."
+- id: s-uap-course-on-arcanum
+  at: guide/ECOSYSTEM.md
+  kind: announcement
+  basis: own
+- id: s-uap-commercialization-model
+  at: guide/ECOSYSTEM.md
+  kind: announcement
+  basis: own
+- id: s-uap-ecosystem-marketing-repo
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-uap-loop-model-not-result
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-uap-team-six
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+- id: s-uap-graph-stats-mismatch
+  at: guide/OPEN.md
+  kind: number
+  basis: own
+- id: s-uap-graph-track7-placeholder
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+- id: s-uap-pursue-count-mismatch
+  at: guide/OPEN.md
+  kind: number
+  basis: own
+- id: s-uap-appearance-count-mismatch
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-lazar-chernobrov-core-lazar-corpus-coverage-24-of-55'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:2e10692eddb0b06a79ce083a8e9fe7aaf457271c274cfc6cb7537d9a46ef0ec3', ru: 'h1:40efd8df46ee8c46ae19df7bf4219153acbdf7ec890d697118e39e545ba62136'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: 24 transcribed appearances."
+- id: s-uap-stale-russian-sentence
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+- id: s-uap-withheld-personal-data
+  at: guide/ETHICS.md
+  kind: claim
+  basis: own
+- id: s-uap-version-3
+  at: guide/ETHICS.md
+  kind: claim
+  basis: own
+- id: s-uap-last-updated-july-2026
+  at: guide/ETHICS.md
+  kind: claim
+  basis: own
+- id: s-uap-patron-tiers
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-uap-investment-url-pending
+  at: README.md
+  kind: announcement
+  basis: own
+- id: s-uap-corporate-layer
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-reverse-engineering.tracks-eleven'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e003b282cb276173e629174e0d6dcab6b31c35accadbc6c91520c6b9c0238530', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-artifact-active-case
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: own
+- id: s-uap-ecp-session-completed
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-single-session'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:8fdcd52e936c772ad6d6a9303b602f84e0991441f4d97758fe8111b807c81425', ru: 'h1:bdff0d813be14ac1b29a02f512f6f8bca1338a15e9ef5293e9e0c9c448b84ade'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: ECP-2026-04-04 is the study's only session."
+  - rel: qualifies
+    target: 'asrp:fact/ecp-2026-04-04-session.session-2026-04-04'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5c1197a15142f9a5405910f3d3f594a157760278467b209ceb9a5013c9752186', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-percipient-reports-3
+  at: guide/EXPERIMENT.md
+  kind: number
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-single-session'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:8fdcd52e936c772ad6d6a9303b602f84e0991441f4d97758fe8111b807c81425', ru: 'h1:bdff0d813be14ac1b29a02f512f6f8bca1338a15e9ef5293e9e0c9c448b84ade'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-reference-params-compared
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-reference-unverified'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:cf9e841c8d45ab91324d5857014aae155b1b856a23acaa45631297e6feb433ad', ru: 'h1:895d8291d2f19ac37665f3cf33b33d970f4c5753547c336474523bfcf5c7e41e'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-protocol-version-2
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: own
+- id: s-uap-exact-or-partial-9of10
+  at: guide/EXPERIMENT.md
+  kind: number
+  basis: grounded
+  grounds:
+  - rel: derived_from
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-counts-descriptive'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:4e0695e6afc95bd6114ada43862d69bd15bbb0a50d47291d9155dcea059c77cd', ru: 'h1:93f81a0971027e52796db287e74e75facb737a8133f726deb265102314ce2bd1'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-exact-without-reference-value'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:19a2faf2dec9dddc6fa1c3a12af3e673d2bc067122209062c6a23ed7d63fe1ef', ru: 'h1:77de6259179dac9f7f85512177fc8b92174344fdbbc49b24150dabec9face9cc'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-blinding-compromised'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:48fcbe3888028fd8d6e390c6543556e54e63ada89007b0dc8562c8d495177f10', ru: 'h1:08b3fa39dc8b31ec8029409acb1c7a676723d0a813cb87d149e07d12ba62138f'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-no-surface-anomalies
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: derived_from
+    target: 'uap-reverse-engineering:f-track1-experiment-ai-clip-not-anomalous'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:15cf1e058aae6ad831fe36a28cd161860ac856d72cd19c647f2df44ecf032bf3', ru: 'h1:a9234b933f7f620df3b9286a5b0d325d0bf75d3fe688ff6c8a5df87b9dac7904'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: CLIP proxy rates surface as normal."
+  - rel: cites
+    target: 'uap-reverse-engineering:f-track1-experiment-ai-anomaly-detector-placeholder'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:54eeb772fe052fc9b3c12e4f929b5f5ecc4ff35af20ff69a0b6c29088544a11a', ru: 'h1:f0485d9f0905f9b66a8f5cd595049f660e52a81244f98cc379f81ca086ae956c'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-hsp-group-definition
+  at: guide/STUDY.md
+  kind: teaching
+  basis: own
+- id: s-uap-placeholder-folders
+  at: guide/NAVIGATION.md
+  kind: claim
+  basis: own
+- id: s-uap-mermaid-60-png
+  at: guide/NAVIGATION.md
+  kind: claim
+  basis: own
+- id: s-uap-track7-folder-counts
+  at: guide/NAVIGATION.md
+  kind: number
+  basis: own
+- id: s-uap-track9-13-source-files
+  at: guide/NAVIGATION.md
+  kind: number
+  basis: own
+- id: s-uap-protocol-versions
+  at: guide/NAVIGATION.md
+  kind: claim
+  basis: own
+- id: s-uap-graph-fbhfs-oncology
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-reverse-engineering.s-uap-6'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:60f51f3d72a55e6e2e1318cebe09971e8b41ec7859ffcc5eb3086dc20ea8e261', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-uap-sibling-patents-applications
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-track1-experiment-no-patent-for-study'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:3ee95edf50ee56b4a1c4fea2b9d163a2e5b28411814259ddfbbfecff87232476', ru: 'h1:ee43d606845be5e797b1d21f12cfb884210ba7bf166e434b2e8f63d3d836ad59'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: patents belong to sibling studies, not this one."
+- id: s-uap-drift-number-unchecked
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-uap-course-repo-unnamed
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-uap-sketch-consent
+  at: guide/ETHICS.md
+  kind: claim
+  basis: own
+- id: s-uap-track7-no-re-assertion
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-gershtein-osint-people-corporate-corp-no-programmatic-continuity'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:69c8fe0d77bcd2729cf92b7641938b16f07e77f47adeeb34b928b2c83cecac4a', ru: 'h1:77441cf972863238e1c52366f18d4727d55f7e98fc5ec8f1d313c3c00410add8'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: no claimed S-4 programmatic continuity to Amentum."
+- id: s-uap-s4-single-witness
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:c522624060bb7d012faf36a6073d06d918260ad779cc23cb71fdc1d6997a8d09', ru: 'h1:0cdfddb65d6d682372ac808b32c3941808a00c0e5aa253712b495707b0148125'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: S-4 and propulsion claims unfalsifiable with public evidence."
+  - rel: relies_on
+    target: 'uap-reverse-engineering:p-archives-record-not-validate'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:e6f3c0dc880392c55c85db0a86e9079df1c2477a9d042617a678f98cb8cf2e9a', ru: 'h1:cebf1b3176a636a50db1c02c7cf460aac9dc75ab8487f3e8097e84edcaec3fa4'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: central testimony unfalsifiable, no independent replication."
+- id: s-uap-time-shift-3pct-claim
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-lazar-chernobrov-core-chernobrov-konov-human-trial-3pct'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:11bfd4b8349755944f5b9e56c6e0f046f42b056c41f444fae88fee820db38743', ru: 'h1:d5294d535ed069f6515f26bf5d60ae659c18903150e4d30a6360aeec0feec551'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-uap-pursue-qa-self-assessment
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+- id: s-uap-graph-doe-first-reader
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/doe-los-alamos.c22-first-reader'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cd601b5920e4db834cef78a765542d69f3204bc088610527e7ca4a80e022d28a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-graph-only-outreach'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:c06d9accd38409a92c8328d09903efbdb73c720f021a2d8227b6c5db5bb87495', ru: 'h1:44b27a0c9a19cbab170ae550dcd851a70827af46cad79f1079489006149ee505'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: DoE / Los Alamos node exists only in graph."
+- id: s-uap-graph-stanford-handoff
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/stanford-nolan.c22-admin-handoff'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c030eab096fdae06903a2bbe8029f76cae038c8d73a2be9e6cf905d28ab7e504', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-graph-only-outreach'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:c06d9accd38409a92c8328d09903efbdb73c720f021a2d8227b6c5db5bb87495', ru: 'h1:44b27a0c9a19cbab170ae550dcd851a70827af46cad79f1079489006149ee505'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: Stanford node exists only in graph."
+- id: s-uap-graph-nci-sbir
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-graph-only-outreach'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:c06d9accd38409a92c8328d09903efbdb73c720f021a2d8227b6c5db5bb87495', ru: 'h1:44b27a0c9a19cbab170ae550dcd851a70827af46cad79f1079489006149ee505'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: NCI SBIR node exists only in graph."
+- id: s-uap-graph-cortical-labs
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-graph-only-outreach'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:c06d9accd38409a92c8328d09903efbdb73c720f021a2d8227b6c5db5bb87495', ru: 'h1:44b27a0c9a19cbab170ae550dcd851a70827af46cad79f1079489006149ee505'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: Cortical Labs node exists only in graph."
+- id: s-uap-graph-boeing-line
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+- id: s-uap-graph-darpa-portal
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+- id: s-uap-no-cross-archive-import
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+- id: s-uap-future-sessions-individual
+  at: guide/EXPERIMENT.md
+  kind: teaching
+  basis: own
+  grounds:
+  - rel: derived_from
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-blinding-compromised'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:48fcbe3888028fd8d6e390c6543556e54e63ada89007b0dc8562c8d495177f10', ru: 'h1:08b3fa39dc8b31ec8029409acb1c7a676723d0a813cb87d149e07d12ba62138f'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: future sessions must be conducted individually."
+- id: s-uap-reference-description
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-reference-unverified'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:cf9e841c8d45ab91324d5857014aae155b1b856a23acaa45631297e6feb433ad', ru: 'h1:895d8291d2f19ac37665f3cf33b33d970f4c5753547c336474523bfcf5c7e41e'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'asrp:fact/uap-reverse-engineering.s-uap-4'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a719693dcf55e274cd16693286d0768583061205be4e75051496be6e166245db', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-part-of-system-3of3
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-recount-exact'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:02eabf6b388cf3762d7b11f1074fc94855f30b1ee39a9404c7e8bfc6351ddf6e', ru: 'h1:4eda2d513b95c995af5b3229bceb5a83f2f9ec471e77cfea87290f2085ae8df2'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: part of system has at least one exact response."
+- id: s-uap-non-autonomous-3of3
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-exact-without-reference-value'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:19a2faf2dec9dddc6fa1c3a12af3e673d2bc067122209062c6a23ed7d63fe1ef', ru: 'h1:77de6259179dac9f7f85512177fc8b92174344fdbbc49b24150dabec9face9cc'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-only-ai-is-code
+  at: guide/EXPERIMENT.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'uap-reverse-engineering:f-track1-experiment-ai-pipeline-runnable-code'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:4f0b68f700172389bad2a352cf4fc4235566644edcbf28606a5407946ae3c71d', ru: 'h1:586434da6bf1d33d5ab831db24b9a0f3c4972c6e461b0cdaa45b7dfb1e680980'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: AI pipeline exists as code with committed outputs."
+- id: s-uap-dubna-archived-twice
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+- id: s-uap-repo-name-mismatch
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+- id: s-uap-commit-history
+  at: guide/STUDY.md
+  kind: number
+  basis: own
+- id: s-uap-track1-three-pipelines
+  at: guide/TRACKS.md
+  kind: claim
+  basis: own
+- id: s-uap-testimony-most-cited
+  at: guide/TRACKS.md
+  kind: opinion
+  basis: missing
+- id: s-uap-pursue-r01-span-82y
+  at: guide/TRACKS.md
+  kind: number
+  basis: missing
+- id: s-uap-pursue-r01-158-cards
+  at: guide/TRACKS.md
+  kind: number
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/uap-reverse-engineering.pursue-disk-counts'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1f186abe3a052fe629f41f0a8f44bee7357e82ff5da59a596174dc65ed15fe47', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'asrp:fact/uap-reverse-engineering.oq-uap-1'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4bf8fdadc55a2906299ba1b62bbebcd253cc42382d89b0d5df24a2d7afea291e', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-uap-osint-method-layer
+  at: guide/TRACKS.md
+  kind: claim
+  basis: own
+- id: s-uap-egng-amentum-lineage
+  at: guide/TRACKS.md
+  kind: claim
+  basis: missing
+- id: s-uap-track8-three-themes
+  at: guide/TRACKS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-lazar-chernobrov-core-chernobrov-lazar-convergence-reading'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:430f7e6adefe34807bb03179dc5fe6d309ec0e0d2a8e7f3377d86574d01357bc', ru: 'h1:97ea8598c47a7353b5217074f234c909633083891a7500a8b8120bba3c44638b'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: gravity theme convergence of Lazar and Chernobrov."
+- id: s-uap-taxonomy-3-categories
+  at: guide/TRACKS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-track1-experiment-taxonomy-vocabulary-not-finding'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:1786ba20727bd9b203256a78ca17ec8ed7b581fa1d089f621d9d38d6db8605f3', ru: 'h1:21855fc9aa1963c9cc3ea1be619e18eb162da87d6b9a96a2872f4a1fa50c9ab1'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: taxonomy with interstellar, parallel reality, temporal categories."
+- id: s-uap-track9-37-entries
+  at: guide/TRACKS.md
+  kind: number
+  basis: own
+- id: s-uap-track9-v7-planned
+  at: guide/TRACKS.md
+  kind: announcement
+  basis: own
+edges:
+- id: f-dubna-element115-refs-oganessian-2010-verdict
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: current half-life range: 20 ms (286Mc) to 0.65-0.84 s (290Mc)."
+- id: f-dubna-element115-refs-oganessian-2022b-286mc
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: 286Mc half-life of 20 ms (2022)."
+- id: f-dubna-element115-refs-oganessian-2022b-context
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: five isotopes 286Mc-290Mc are known."
+- id: f-dubna-element115-refs-karol-2016-abstract
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-literature-base.iupac-credit-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3fe4851507e1ccf0e4720c79bae38a2f36e8460cd71920f87ca1b6e09ba93738', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-karol-2016-study-claim
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/uap-literature-base.gsi-cause-overstated'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9f50639f289206ae3e4d35f0f9600e65f0f82dccf7c1da45963bee8173742b9f', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-iupac-2015-statement
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-literature-base.iupac-credit-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3fe4851507e1ccf0e4720c79bae38a2f36e8460cd71920f87ca1b6e09ba93738', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-iupac-2015-study-claim
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.iupac-credit-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3fe4851507e1ccf0e4720c79bae38a2f36e8460cd71920f87ca1b6e09ba93738', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-iupac-2015-verdict
+  grounds:
+  - rel: corrects
+    target: 'asrp:fact/uap-literature-base.iupac-credit-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3fe4851507e1ccf0e4720c79bae38a2f36e8460cd71920f87ca1b6e09ba93738', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-ohrstrom-2016-approval
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/bob-lazar.author-confirmation-argument'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f95bd6cf6085b8e659287608df4b726faac22f6b2f22e57ee37b435ccc40234c', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: naming year: approved November 2016, not 2015."
+- id: f-dubna-element115-refs-ohrstrom-2016-study-claims
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/bob-lazar.author-confirmation-argument'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f95bd6cf6085b8e659287608df4b726faac22f6b2f22e57ee37b435ccc40234c', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: naming year: approved 2016, not 2015."
+- id: f-dubna-element115-refs-nubase-2020-290mc
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: 290Mc half-life: 0.65 s ENSDF, 0.84 s NUBASE2020."
+- id: f-dubna-element115-refs-nubase-2020-study-table
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: five isotopes and range ends 286Mc 20 ms, 290Mc 0.65-0.84 s."
+- id: f-dubna-element115-refs-nubase-2020-master-1s
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.half-life-range-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8f3c4407d61d6e27445ee110a18339d758742e95a42cbe33bb7e44d2b53a8f24', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-nubase-2020-286nh-289fl
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-literature-base.half-life-range-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8f3c4407d61d6e27445ee110a18339d758742e95a42cbe33bb7e44d2b53a8f24', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-nubase-2020-290nh-290fl
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-literature-base.half-life-range-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8f3c4407d61d6e27445ee110a18339d758742e95a42cbe33bb7e44d2b53a8f24', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-nubase-2020-verdict
+  grounds:
+  - rel: corrects
+    target: 'asrp:fact/uap-literature-base.half-life-range-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8f3c4407d61d6e27445ee110a18339d758742e95a42cbe33bb7e44d2b53a8f24', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: moscovium: every measured isotope decays in about under a second."
+- id: f-dubna-element115-refs-giuliani-2019-island
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-literature-base.non-trivial-prediction-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c4df87e08fcd4ba68471db235c2d6d5323fead6226a52dbe0addb3234f88992f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-giuliani-2019-fl-halflife
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-literature-base.half-life-range-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8f3c4407d61d6e27445ee110a18339d758742e95a42cbe33bb7e44d2b53a8f24', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-giuliani-2019-study-claim
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.non-trivial-prediction-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c4df87e08fcd4ba68471db235c2d6d5323fead6226a52dbe0addb3234f88992f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-giuliani-2019-verdict
+  grounds:
+  - rel: corrects
+    target: 'asrp:fact/uap-literature-base.non-trivial-prediction-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c4df87e08fcd4ba68471db235c2d6d5323fead6226a52dbe0addb3234f88992f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: 'asrp:fact/bob-lazar.stable-115-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5c5a0fffe7c4b600b9c1a22437d979bee32085df852b45eb8df69e7538b3f838', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-mc290-proposal-unverified
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: 290Mc half-life about 0.65 s."
+- id: f-dubna-element115-refs-nolan-2022-verdict
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: no moscovium isotope lives longer than about a second."
+- id: f-dubna-element115-refs-jinr-interviewee-18
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/asrp-media-dubna-interview-2025.physics-content'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:939711fdd252b89b23544f6b248614a0ca7388ffde88404ac8815a38e3050825', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-kz-no-natural-115
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: element 115 isotopes live about a second or less."
+- id: f-dubna-element115-refs-nasa-2023-statements
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.nasa-2023-no-et-source'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:75c790dbc05a7de7237476c47d4b6ecc479233583a0eb0f75558272df457f832', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: data quality limits and no reason to conclude extraterrestrial source."
+- id: f-dubna-element115-refs-nasa-2023-verdict
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.nasa-2023-no-et-source'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:75c790dbc05a7de7237476c47d4b6ecc479233583a0eb0f75558272df457f832', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: the quotable NASA sentences with PDF pages."
+- id: f-dubna-element115-refs-knuth-2025-ubatuba
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.ubatuba-precedent'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f515c17fe7b872e34606f500b066b83ac705402279d17bf6db1d939f08e66659', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: Mg isotopes terrestrial; trace-element results inconclusive."
+- id: f-dubna-element115-refs-powell-2022-ubatuba
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.ubatuba-precedent'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f515c17fe7b872e34606f500b066b83ac705402279d17bf6db1d939f08e66659', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-iaea-livechart-values
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-literature-base.half-life-range-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8f3c4407d61d6e27445ee110a18339d758742e95a42cbe33bb7e44d2b53a8f24', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: moscovium values up to 0.65 s for 290Mc."
+- id: f-dubna-element115-refs-roberto-2017-priority
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-literature-base.iupac-credit-sentence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3fe4851507e1ccf0e4720c79bae38a2f36e8460cd71920f87ca1b6e09ba93738', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-lazar-chernobrov-core-lazar-stability-framing-patch-after-dubna
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/bob-lazar.stable-115-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5c5a0fffe7c4b600b9c1a22437d979bee32085df852b45eb8df69e7538b3f838', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-lazar-chernobrov-core-lazar-all-moscovium-isotopes-short-lived
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/bob-lazar.stable-115-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5c5a0fffe7c4b600b9c1a22437d979bee32085df852b45eb8df69e7538b3f838', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-lazar-chernobrov-core-lazar-220ms-upper-bound-understated
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.moscovium-half-lives'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25c21f6424a69b0c52dddba522851f375a0df1d361cafd689de8d8e5894d7646', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: longest known half-lives exceed 220 ms: 290Mc 0.65-0.84 s."
+- id: f-lazar-chernobrov-core-lazar-corpus-coverage-24-of-55
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-reverse-engineering.oq-uap-1'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4bf8fdadc55a2906299ba1b62bbebcd253cc42382d89b0d5df24a2d7afea291e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: number of Lazar transcripts: 24 versus 25-26 on disk."
+- id: f-pursue-archive-r01-composition
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-reverse-engineering.pursue-r01-163-files-161-records'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:439406c764f0fa4bc206b3b206baa8b191664f3537c5dbfc05d6a7f06b696812', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-track1-experiment-ecp-recount-exact
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/uap-reverse-engineering.s-uap-1'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:94565cbcc89152802e8c519f51bbc761e1825b07b25b95fb1771f5a1a755ffeb', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: 'asrp:fact/ecp-protocol.definition'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:221b7de940d8b7f61e3f64d916ad94bb08bbba18c887ecc86d0431e1c67ab1e5', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-uap-publications-corpus-nasa-2023-no-identification-data-gaps
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.nasa-2023-no-et-source'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:75c790dbc05a7de7237476c47d4b6ecc479233583a0eb0f75558272df457f832', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: data-quality and sensor gaps; no conclusive identification."
+- id: f-uap-publications-corpus-powell-2022-ubatuba-mg-isotopes-terrestrial
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.ubatuba-precedent'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f515c17fe7b872e34606f500b066b83ac705402279d17bf6db1d939f08e66659', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-uap-publications-corpus-powell-2022-trace-elements-labs-disagree
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.ubatuba-precedent'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f515c17fe7b872e34606f500b066b83ac705402279d17bf6db1d939f08e66659', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: trace-element results were inconclusive."
+- id: f-uap-publications-corpus-knuth-2025-ubatuba-physical-evidence-terrestrial
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.ubatuba-precedent'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f515c17fe7b872e34606f500b066b83ac705402279d17bf6db1d939f08e66659', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: Mg ratios terrestrial; trace elements unresolved."
+- id: p-literature-mixed
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/uap-literature-base.ubatuba-precedent'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f515c17fe7b872e34606f500b066b83ac705402279d17bf6db1d939f08e66659', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: Ubatuba isotope analyses are terrestrial."
+- id: f-track1-experiment-ai-cross-method-convergence
+  grounds:
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-coral-only-p1'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:adf7410bfdd24f84f9d59aa31324e3724722913bb3f7e2db5e246be1b78fd6ea', ru: 'h1:14f404bc4c712527642acf9cd27c350d8a1cbfaa17656e33aa3113c176ca64f4'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-track1-experiment-ai-control-within-fossil-range
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/uap-reverse-engineering.reanalysis-sd'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4fe81baa260c9dce7ce90737afca08d08ef8099097145549ea8ff43d9be9f68d', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-kz-tests
+  grounds:
+  - rel: cites
+    target: 'uap-reverse-engineering:f-dubna-element115-refs-kz-no-evidence'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:1ff7ca7e7c09d4cd278dee5fc0a5c53d3a81e49cb6fd3bbb5f0b2d56751834a5', ru: 'h1:92e13a946760feaa507f02876e125fee3e29b76c47455a61bd673fa5a7f9ad28'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-track1-experiment-ecp-divergent-details
+  grounds:
+  - rel: qualifies
+    target: 'uap-reverse-engineering:f-track1-experiment-ecp-exact-without-reference-value'
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:19a2faf2dec9dddc6fa1c3a12af3e673d2bc067122209062c6a23ed7d63fe1ef', ru: 'h1:77de6259179dac9f7f85512177fc8b92174344fdbbc49b24150dabec9face9cc'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-dubna-element115-refs-interview-provenance
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/asrp-media-dubna-interview-2025.what'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d731405164b68d17dbc42a666da613d555412871b11bc78b76010d28f0d78e1a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+retired: []
