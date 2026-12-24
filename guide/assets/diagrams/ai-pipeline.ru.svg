@@ -51,5 +51,5 @@
 <text x='24' y='473.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>0.98 это оценка на обрезанном фото; полное фото в контрольном тесте</text>
 <text x='24' y='495.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>получает 0.89 (см. рисунок контрольного теста ИИ). Блок конвергенции</text>
 <text x='24' y='517.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>это утверждение исходной схемы; ослепление нарушено у 2 из 3</text>
-<text x='24' y='539.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>перципиентов.</text>
+<text x='24' y='539.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>перципиентов. Шаг EfficientAD — не откалиброванный тест.</text>
 </svg>

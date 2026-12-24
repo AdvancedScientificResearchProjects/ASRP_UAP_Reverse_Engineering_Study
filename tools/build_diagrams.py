@@ -470,11 +470,11 @@ SPECS["ai-pipeline"] = dict(
     text={"en": {"title": "AI pipeline summary", "sub": "Methods run on the UAP-FRAG-001 photo", "tag": "ORIGINAL FIGURE 4",
                  "desc": "Flow diagram, left to right. The input photo is segmented (IoU 0.977). The segment goes to three methods: SigLIP2 (coral or sea urchin fossil, 0.98 sigmoid), EfficientAD (no surface anomalies) and Depth Anything (relative depth map). SigLIP2 feeds the LLM visual step (Cidaridae match), which leads to the box cross-method convergence, AI plus ECP: coral-like.",
                  "foot": ["Redrawn from the Mermaid source charts/mermaid/root_4.mmd; the previous PNG render stays in the repository.",
-                          "The 0.98 is a score on the cropped photo; the full photo scores %s in the control test (see the AI control figure). The convergence box is the original figure's claim; blinding was compromised for 2 of 3 percipients." % "0.89"]},
+                          "The 0.98 is a score on the cropped photo; the full photo scores %s in the control test (see the AI control figure). The convergence box is the original figure's claim; blinding was compromised for 2 of 3 percipients. The EfficientAD step is not a calibrated test." % "0.89"]},
           "ru": {"title": "Сводка конвейера ИИ", "sub": "Методы, применённые к фото UAP-FRAG-001", "tag": "ИСХОДНАЯ СХЕМА 4",
                  "desc": "Схема слева направо. Входное фото сегментируется (IoU 0.977). Сегмент идёт в три метода: SigLIP2 (коралл или окаменелый морской ёж, 0.98 sigmoid), EfficientAD (аномалий поверхности нет) и Depth Anything (карта относительной глубины). SigLIP2 ведёт к шагу LLM Visual (совпадение Cidaridae), он ведёт к блоку межметодной конвергенции, AI + ECP: coral-like.",
                  "foot": ["Перерисовано из Mermaid-источника charts/mermaid/root_4.mmd; прежний PNG остаётся в репозитории.",
-                          "0.98 это оценка на обрезанном фото; полное фото в контрольном тесте получает 0.89 (см. рисунок контрольного теста ИИ). Блок конвергенции это утверждение исходной схемы; ослепление нарушено у 2 из 3 перципиентов."]}},
+                          "0.98 это оценка на обрезанном фото; полное фото в контрольном тесте получает 0.89 (см. рисунок контрольного теста ИИ). Блок конвергенции это утверждение исходной схемы; ослепление нарушено у 2 из 3 перципиентов. Шаг EfficientAD — не откалиброванный тест."]}},
 )
 
 # --- root_5: timeline ------------------------------------------------------------------------
