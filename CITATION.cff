@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "UAP Reverse Engineering Study"
+type: dataset
+authors:
+  - name: "Advanced Scientific Research Projects (ASRP)"
+    website: "https://asrp.tech"
+repository-code: "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"
+url: "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"
+version: "3.0"
+abstract: >-
+  Public multi-track research hub. All findings are preliminary and subject to validation; nothing in it is a validated result or a granted patent.

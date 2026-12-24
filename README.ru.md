@@ -399,6 +399,15 @@ ASRP_UAP_Reverse_Engineering_Study/
 
 Полная страница: [Поддержка и контакты](guide/ETHICS.ru.md)
 
+<!-- asrp:hubs-and-memory -->
+## ASRP: хабы и память
+
+- [Общая память ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.ru.md): факты с источником и статусом; для ИИ-агентов — [`llms.txt`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/llms.txt)
+- [Это исследование в научном хабе ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.ru.md)
+- [Научный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md): реестр исследований и публикаций
+- [Патентный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/README.ru.md): патентные заявки (патенты по ним не выданы)
+- Как цитировать: [`CITATION.cff`](CITATION.cff)
+
 ---
 
 ## Отказ от ответственности
