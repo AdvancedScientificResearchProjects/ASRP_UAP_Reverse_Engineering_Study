@@ -152,7 +152,7 @@ statements:
   kind: claim
   basis: missing
   grounds:
-  - rel: relies_on
+  - rel: contradicts
     target: 'asrp:fact/uap-literature-base.iupac-credit-sentence'
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3fe4851507e1ccf0e4720c79bae38a2f36e8460cd71920f87ca1b6e09ba93738', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
@@ -164,7 +164,7 @@ statements:
   kind: claim
   basis: missing
   grounds:
-  - rel: relies_on
+  - rel: contradicts
     target: 'asrp:fact/uap-literature-base.half-life-range-sentence'
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8f3c4407d61d6e27445ee110a18339d758742e95a42cbe33bb7e44d2b53a8f24', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
@@ -176,7 +176,7 @@ statements:
   kind: opinion
   basis: missing
   grounds:
-  - rel: relies_on
+  - rel: contradicts
     target: 'asrp:fact/uap-literature-base.non-trivial-prediction-sentence'
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c4df87e08fcd4ba68471db235c2d6d5323fead6226a52dbe0addb3234f88992f', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
