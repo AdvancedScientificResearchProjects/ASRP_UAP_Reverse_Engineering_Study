@@ -155,7 +155,8 @@ statements:
   - rel: contradicts
     target: 'asrp:fact/uap-literature-base.iupac-credit-sentence'
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3fe4851507e1ccf0e4720c79bae38a2f36e8460cd71920f87ca1b6e09ba93738', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:kg-review', at: 2026-12-24, verdict: holds}
+    note_en: 'The fact says that this sentence is wrong; the text is to be corrected.'
 - id: s-live-uap-no-isotope-exceeds-1s
   at: dubna-element-115-analysis/analysis/MASTER_claims.md
   text:
@@ -167,7 +168,8 @@ statements:
   - rel: contradicts
     target: 'asrp:fact/uap-literature-base.half-life-range-sentence'
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8f3c4407d61d6e27445ee110a18339d758742e95a42cbe33bb7e44d2b53a8f24', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:kg-review', at: 2026-12-24, verdict: holds}
+    note_en: 'The fact says that this sentence is wrong; the text is to be corrected.'
 - id: s-live-uap-non-trivial-1989-prediction
   at: dubna-element-115-analysis/analysis/lazar-dubna-connection.md
   text:
@@ -179,7 +181,8 @@ statements:
   - rel: contradicts
     target: 'asrp:fact/uap-literature-base.non-trivial-prediction-sentence'
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c4df87e08fcd4ba68471db235c2d6d5323fead6226a52dbe0addb3234f88992f', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:kg-review', at: 2026-12-24, verdict: holds}
+    note_en: 'The fact says that this sentence is wrong; the text is to be corrected.'
 - id: s-uap-status-active
   at: README.md
   kind: claim
