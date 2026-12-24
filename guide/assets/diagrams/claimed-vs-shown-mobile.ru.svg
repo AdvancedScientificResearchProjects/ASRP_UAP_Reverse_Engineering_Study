@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1889" width="420" height="1889" role="img" aria-labelledby="t d">
+<title id="t">Что заявлено и что показывает репозиторий</title>
+<desc id="d">Восемь строк слева направо: тема, что заявлено, что показывает репозиторий, слово-состояние. Сеанс КП: 7 из 10 параметров референса совпали, только описательно; ослепление нарушено у 2 из 3; шансового базиса нет; Референс: Утверждения руководителя программы; отчётов SEM, XRF или гамма в репозитории нет; Итог ИИ: 0.98 это оценка обрезанного фото; полное фото даёт 0.89, внутри диапазона окаменелостей; аномальное происхождение не подтверждено и не исключено; Лаборатория: Рекомендован в отчёте контрольного теста; лабораторного результата в репозитории нет; Архивы 2, 3, 10: Свидетельства и интервью записаны как заявления; физического материала в открытом доступе нет; Узлы аутрича: Только в JSON графа; ни письма, ни ответа, ни даты в корпусе нет; Патент: README: заявки нет; онкологический текст это спекуляция из книги; Курс: Описан как разрабатываемый, ожидает подтверждения страницы курса; без даты и сертификата</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='1889' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ЗАЯВЛЕНО И ПОКАЗАНО</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Что заявлено и что</text>
+<text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>показывает репозиторий</text>
+<text x='16' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Заявлено: README, референс или граф. Показано:</text>
+<text x='16' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>что показывают файлы</text>
+<rect x='16.0' y='166.0' width='388.0' height='210.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='28.0' y='195.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Сеанс КП</text>
+<text x='28.0' y='218.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>ЗАЯВЛЕНО</text>
+<text x='28.0' y='237.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Перципиенты назвали функцию, принадлежность к</text>
+<text x='28.0' y='256.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>системе, материал</text>
+<text x='28.0' y='281.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ПОКАЗАНО В РЕПОЗИТОРИИ</text>
+<text x='28.0' y='300.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>7 из 10 параметров референса совпали, только</text>
+<text x='28.0' y='319.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>описательно; ослепление нарушено у 2 из 3;</text>
+<text x='28.0' y='338.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>шансового базиса нет</text>
+<rect x='28.5' y='353.5' width='9' height='9' rx='1.5' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='28.5' y='353.5' width='4.5' height='9' fill='#ffcf5c'/>
+<text x='42.0' y='363.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ЧАСТИЧНО</text>
+<rect x='16.0' y='386.0' width='388.0' height='191.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='415.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Референс</text>
+<text x='28.0' y='438.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>ЗАЯВЛЕНО</text>
+<text x='28.0' y='457.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Навигационный маяк, биометалл, переменная</text>
+<text x='28.0' y='476.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>радиоактивность</text>
+<text x='28.0' y='501.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ПОКАЗАНО В РЕПОЗИТОРИИ</text>
+<text x='28.0' y='520.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Утверждения руководителя программы; отчётов</text>
+<text x='28.0' y='539.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>SEM, XRF или гамма в репозитории нет</text>
+<path d='M33.0 554.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='42.0' y='564.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ТОЛЬКО ЗАЯВЛЕНО</text>
+<rect x='16.0' y='587.0' width='388.0' height='191.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='28.0' y='616.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Итог ИИ</text>
+<text x='28.0' y='639.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>ЗАЯВЛЕНО</text>
+<text x='28.0' y='658.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Биологическое семейство, оценка 0.98</text>
+<text x='28.0' y='683.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ПОКАЗАНО В РЕПОЗИТОРИИ</text>
+<text x='28.0' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>0.98 это оценка обрезанного фото; полное фото даёт</text>
+<text x='28.0' y='721.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>0.89, внутри диапазона окаменелостей; аномальное</text>
+<text x='28.0' y='740.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>происхождение не подтверждено и не исключено</text>
+<rect x='28.5' y='755.5' width='9' height='9' rx='1.5' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='28.5' y='755.5' width='4.5' height='9' fill='#ffcf5c'/>
+<text x='42.0' y='765.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ЧАСТИЧНО</text>
+<rect x='16.0' y='788.0' width='388.0' height='191.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='28.0' y='817.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Лаборатория</text>
+<text x='28.0' y='840.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>ЗАЯВЛЕНО</text>
+<text x='28.0' y='859.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Нужен, чтобы решить вопрос материала и</text>
+<text x='28.0' y='878.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>радиоактивности</text>
+<text x='28.0' y='903.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>ПОКАЗАНО В РЕПОЗИТОРИИ</text>
+<text x='28.0' y='922.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Рекомендован в отчёте контрольного теста;</text>
+<text x='28.0' y='941.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>лабораторного результата в репозитории нет</text>
+<path d='M28.5 956.5 l9 9 M37.5 956.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='42.0' y='966.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>ОТСУТСТВУЕТ</text>
+<rect x='16.0' y='989.0' width='388.0' height='191.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='1018.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Архивы 2, 3, 10</text>
+<text x='28.0' y='1041.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>ЗАЯВЛЕНО</text>
+<text x='28.0' y='1060.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>S-4, гравитационная тяга, машина времени,</text>
+<text x='28.0' y='1079.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>советские программы</text>
+<text x='28.0' y='1104.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ПОКАЗАНО В РЕПОЗИТОРИИ</text>
+<text x='28.0' y='1123.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Свидетельства и интервью записаны как заявления;</text>
+<text x='28.0' y='1142.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>физического материала в открытом доступе нет</text>
+<path d='M33.0 1157.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='42.0' y='1167.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ТОЛЬКО ЗАЯВЛЕНО</text>
+<rect x='16.0' y='1190.0' width='388.0' height='191.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='1219.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Узлы аутрича</text>
+<text x='28.0' y='1242.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>ЗАЯВЛЕНО</text>
+<text x='28.0' y='1261.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>DoE/LANL первый читатель, Stanford, NCI, Boeing,</text>
+<text x='28.0' y='1280.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Cortical Labs</text>
+<text x='28.0' y='1305.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ПОКАЗАНО В РЕПОЗИТОРИИ</text>
+<text x='28.0' y='1324.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Только в JSON графа; ни письма, ни ответа, ни даты</text>
+<text x='28.0' y='1343.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>в корпусе нет</text>
+<path d='M33.0 1358.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='42.0' y='1368.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ТОЛЬКО ЗАЯВЛЕНО</text>
+<rect x='16.0' y='1391.0' width='388.0' height='191.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='28.0' y='1420.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Патент</text>
+<text x='28.0' y='1443.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>ЗАЯВЛЕНО</text>
+<text x='28.0' y='1462.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Граф: патент FBHFS якорь для UAP-смежной</text>
+<text x='28.0' y='1481.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>онкологической рамки</text>
+<text x='28.0' y='1506.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>ПОКАЗАНО В РЕПОЗИТОРИИ</text>
+<text x='28.0' y='1525.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>README: заявки нет; онкологический текст это</text>
+<text x='28.0' y='1544.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>спекуляция из книги</text>
+<path d='M28.5 1559.5 l9 9 M37.5 1559.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='42.0' y='1569.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>ОТСУТСТВУЕТ</text>
+<rect x='16.0' y='1592.0' width='388.0' height='191.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='28.0' y='1621.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Курс</text>
+<text x='28.0' y='1644.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>ЗАЯВЛЕНО</text>
+<text x='28.0' y='1663.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Курс по НАЯ на Arcanum-12</text>
+<text x='28.0' y='1688.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>ПОКАЗАНО В РЕПОЗИТОРИИ</text>
+<text x='28.0' y='1707.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Описан как разрабатываемый, ожидает</text>
+<text x='28.0' y='1726.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>подтверждения страницы курса; без даты и</text>
+<text x='28.0' y='1745.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>сертификата</text>
+<circle cx='33.0' cy='1765.0' r='4.5' fill='none' stroke='#ffa657' stroke-width='1.6' stroke-dasharray='2 2'/>
+<text x='42.0' y='1770.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>В РАЗРАБОТКЕ</text>
+<text x='16' y='1812.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Каждая строка называет состояние словом; план,</text>
+<text x='16' y='1831.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>протокол или узел графа не результат.</text>
+<text x='16' y='1850.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источники: guide/EVIDENCE.ru.md называет файл за</text>
+<text x='16' y='1869.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>каждой строкой.</text>
+</svg>

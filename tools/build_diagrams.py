@@ -8,7 +8,7 @@ the .mmd file named in each figure's foot line). Nothing is added except a statu
 colour (the ASRP visual standard forbids colour alone) and a foot line saying where the picture comes from.
 A small layered layout (longest-path ranks, barycentre ordering) places the boxes; tools/svgkit.py draws.
 
-Output: guide/assets/diagrams/<slug>.{en,ru}.svg  for nine figures
+Output: guide/assets/diagrams/<slug>.{en,ru}.svg  for nine figures (and <slug>-mobile.{en,ru}.svg, tools/mobile_visuals.py)
     overview-pipeline (root_1) · evidence-flow (root_3) · ai-pipeline (root_4) · timeline-flow (root_5)
     s4-contractor-bridge · fuel-loop · detective-board · validation-pipeline · cluster-map
 """
@@ -799,6 +799,8 @@ def main():
     for slug, spec in SPECS.items():
         for lang in ("en", "ru"):
             write("guide/assets/diagrams/%s.%s.svg" % (slug, lang), draw(spec, lang))
+    import mobile_visuals  # portrait twins <slug>-mobile.{en,ru}.svg for phones, from the same SPECS
+    mobile_visuals.build_diagram_twins()
 
 
 if __name__ == "__main__":

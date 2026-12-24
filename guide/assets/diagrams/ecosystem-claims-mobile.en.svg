@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 961" width="420" height="961" role="img" aria-labelledby="t d">
+<title id="t">Stated loop, siblings, and claims only in the graph</title>
+<desc id="d">Three blocks. Top: the stated commercialization loop in the README as five connected boxes: research, repository, UAP course in development, engineering-education license, patron and investment income; the repository does not claim the course is live (it states: in development, pending course-page confirmation). Bottom left: sibling studies and patents listed as ecosystem references, with no patent filing for this study. Bottom right, dashed: claims that exist only in the graph JSON (DoE and Los Alamos first reader, Stanford admin handoff, NCI SBIR submission, Cortical Labs negotiations, Boeing about 40 million dollars a year, labelled illustrative) with no letter, reply or date in the corpus.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='961' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ECOSYSTEM</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Stated loop, siblings, and</text>
+<text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>claims only in the graph</text>
+<text x='16' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Solid: in the README. Dashed: stated or graph-only,</text>
+<text x='16' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>not shown</text>
+<rect x='46.0' y='166.0' width='328.0' height='38.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='56.0' y='193.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Research</text>
+<defs><marker id='m34d399' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#34d399'/></marker></defs>
+<path d='M210.0,206.0 L210.0,231.0' fill='none' stroke='#34d399' stroke-width='2' marker-end='url(#m34d399)' stroke-opacity='0.9'></path>
+<rect x='46.0' y='234.0' width='328.0' height='38.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='56.0' y='261.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Repository</text>
+<defs><marker id='mffa657' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffa657'/></marker></defs>
+<path d='M210.0,274.0 L210.0,299.0' fill='none' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffa657)' stroke-opacity='0.9'></path>
+<rect x='46.0' y='302.0' width='328.0' height='38.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='56.0' y='329.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>UAP course (in development)</text>
+<path d='M210.0,342.0 L210.0,367.0' fill='none' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffa657)' stroke-opacity='0.9'></path>
+<rect x='46.0' y='370.0' width='328.0' height='38.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='56.0' y='397.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Engineering-education license</text>
+<path d='M210.0,410.0 L210.0,435.0' fill='none' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffa657)' stroke-opacity='0.9'></path>
+<rect x='46.0' y='438.0' width='328.0' height='38.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='56.0' y='465.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Patron and investment income</text>
+<text x='16' y='501.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>README: course in development, pending course-page</text>
+<text x='16' y='520.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>confirmation.</text>
+<rect x='16.0' y='538.0' width='388.0' height='100.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='28.0' y='568.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Sibling studies and patents</text>
+<text x='28.0' y='587.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>4 Hyperbolic Field studies and ASRP.art as repositories</text>
+<text x='28.0' y='606.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>4 sibling patent applications listed as references</text>
+<text x='28.0' y='625.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>No patent filing for this study (README)</text>
+<rect x='16.0' y='650.0' width='388.0' height='176.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='28.0' y='680.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Claimed in graph JSON only</text>
+<text x='28.0' y='699.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>DoE / Los Alamos first-reader event</text>
+<text x='28.0' y='718.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Stanford admin handoff</text>
+<text x='28.0' y='737.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>NCI SBIR submission</text>
+<text x='28.0' y='756.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Cortical Labs negotiations</text>
+<text x='28.0' y='775.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Boeing, about $40M a year, labelled illustrative</text>
+<text x='28.0' y='794.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Each is a node with a description and no source: no</text>
+<text x='28.0' y='813.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>letter, reply or date in the corpus.</text>
+<line x1='16' y1='849.5' x2='52' y2='849.5' stroke='#34d399' stroke-width='2'/><path d='M50 844.5 l9 5 l-9 5 z' fill='#34d399'/>
+<text x='66' y='854.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>written in the README</text>
+<line x1='16' y1='873.5' x2='52' y2='873.5' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6'/><path d='M50 868.5 l9 5 l-9 5 z' fill='#ffa657'/>
+<text x='66' y='878.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>claimed, not shown</text>
+<text x='16' y='903.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: README (loop, siblings), graph/uap_kumu.json</text>
+<text x='16' y='922.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(outreach nodes or-doe, or-stanford, or-nci, or-cortical;</text>
+<text x='16' y='941.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>inst-boeing).</text>
+</svg>

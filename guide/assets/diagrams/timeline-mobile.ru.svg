@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1260" width="420" height="1260" role="img" aria-labelledby="t d">
+<title id="t">2026 год в исследовании и даты из архивов</title>
+<desc id="d">Две полосы. Верхняя в масштабе, 2026-04-01 .. 2026-07-18: 2026-04-01 Первый коммит репозитория; 2026-04-04 Сеанс КП ECP-2026-04-04, три перципиента; 2026-04-06 Отчёт валидации: референс против ответов; 2026-04-07 ИИ-отчёт: сегментация, SigLIP2, аномалии, глубина; 2026-04-09 Контрольный тест ИИ: полное фото, 13 контролей; 2026-04-19 Заявление ФБР о консолидации (пересказ; не проверено); 2026-05-08 PURSUE Релиз 01: 161 запись; 2026-05-22 PURSUE Релиз 02: 64 записи; 2026-07-18 Последний коммит до витрины. Нижняя не в масштабе, даты, записанные архивами: 1989 Начало выступлений Лазара (корпус 1989-2026); 2004 Опубликован синтез 115 элемента ОИЯИ+LLNL (Phys. Rev. C); 2021-09-28 Интервью по Дубне записано; 2025-12-09 Интервью по Дубне опубликовано.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='1260' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ХРОНОЛОГИЯ</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>2026 год в исследовании и</text>
+<text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>даты из архивов</text>
+<text x='16' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Верхняя полоса в масштабе, апрель-июль 2026.</text>
+<text x='16' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Нижняя не в масштабе</text>
+<text x='16' y='170' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>ЭТО ИССЛЕДОВАНИЕ, 2026 (в масштабе)</text>
+<line x1='62' y1='188.0' x2='62' y2='932.0' stroke='#2a3b78' stroke-width='2.4'/>
+<line x1='56' y1='200.0' x2='68' y2='200.0' stroke='#8ea0d6'/>
+<text x='50' y='205.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>апр</text>
+<line x1='56' y1='400.0' x2='68' y2='400.0' stroke='#8ea0d6'/>
+<text x='50' y='405.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>май</text>
+<line x1='56' y1='606.7' x2='68' y2='606.7' stroke='#8ea0d6'/>
+<text x='50' y='611.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>июн</text>
+<line x1='56' y1='806.7' x2='68' y2='806.7' stroke='#8ea0d6'/>
+<text x='50' y='811.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>июл</text>
+<path d='M69 200.0 L80 195.0 L90 195.0' fill='none' stroke='#2a3b78' stroke-opacity='0.8'/>
+<circle cx='62' cy='200.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='96' y='200.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>2026-04-01</text>
+<text x='96' y='219.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Первый коммит репозитория</text>
+<path d='M69 220.0 L80 241.0 L90 241.0' fill='none' stroke='#2a3b78' stroke-opacity='0.8'/>
+<circle cx='62' cy='220.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='96' y='246.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>2026-04-04</text>
+<text x='96' y='265.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Сеанс КП ECP-2026-04-04, три перципиента</text>
+<path d='M69 233.3 L80 287.0 L90 287.0' fill='none' stroke='#2a3b78' stroke-opacity='0.8'/>
+<circle cx='62' cy='233.3' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='96' y='292.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>2026-04-06</text>
+<text x='96' y='311.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Отчёт валидации: референс против ответов</text>
+<path d='M69 240.0 L80 333.0 L90 333.0' fill='none' stroke='#2a3b78' stroke-opacity='0.8'/>
+<circle cx='62' cy='240.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='96' y='338.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>2026-04-07</text>
+<text x='96' y='357.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>ИИ-отчёт: сегментация, SigLIP2, аномалии,</text>
+<text x='96' y='376.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>глубина</text>
+<path d='M69 253.3 L80 398.0 L90 398.0' fill='none' stroke='#2a3b78' stroke-opacity='0.8'/>
+<circle cx='62' cy='253.3' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='96' y='403.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>2026-04-09</text>
+<text x='96' y='422.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Контрольный тест ИИ: полное фото, 13</text>
+<text x='96' y='441.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>контролей</text>
+<path d='M69 320.0 L80 463.0 L90 463.0' fill='none' stroke='#2a3b78' stroke-opacity='0.8'/>
+<circle cx='62' cy='320.0' r='6' fill='#070b18' stroke='#ffcf5c' stroke-width='2'/>
+<text x='96' y='468.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>2026-04-19</text>
+<text x='96' y='487.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Заявление ФБР о консолидации (пересказ; не</text>
+<text x='96' y='506.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>проверено)</text>
+<path d='M69 446.7 L80 528.0 L90 528.0' fill='none' stroke='#2a3b78' stroke-opacity='0.8'/>
+<circle cx='62' cy='446.7' r='6' fill='#070b18' stroke='#ffcf5c' stroke-width='2'/>
+<text x='96' y='533.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>2026-05-08</text>
+<text x='96' y='552.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>PURSUE Релиз 01: 161 запись</text>
+<path d='M69 540.0 L80 574.0 L90 574.0' fill='none' stroke='#2a3b78' stroke-opacity='0.8'/>
+<circle cx='62' cy='540.0' r='6' fill='#070b18' stroke='#ffcf5c' stroke-width='2'/>
+<text x='96' y='579.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>2026-05-22</text>
+<text x='96' y='598.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>PURSUE Релиз 02: 64 записи</text>
+<path d='M69 920.0 L80 915.0 L90 915.0' fill='none' stroke='#2a3b78' stroke-opacity='0.8'/>
+<circle cx='62' cy='920.0' r='6' fill='#070b18' stroke='#ffcf5c' stroke-width='2'/>
+<text x='96' y='920.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>2026-07-18</text>
+<text x='96' y='939.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Последний коммит до витрины</text>
+<text x='16' y='970' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ДАТЫ, ЗАПИСАННЫЕ АРХИВАМИ (не в масштабе)</text>
+<rect x='16.0' y='984.0' width='189.0' height='118.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='1013.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>1989</text>
+<text x='28.0' y='1032.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Начало выступлений</text>
+<text x='28.0' y='1051.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Лазара (корпус</text>
+<text x='28.0' y='1070.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>1989-2026)</text>
+<rect x='215.0' y='984.0' width='189.0' height='118.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='227.0' y='1013.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2004</text>
+<text x='227.0' y='1032.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Опубликован синтез</text>
+<text x='227.0' y='1051.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>115 элемента</text>
+<text x='227.0' y='1070.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>ОИЯИ+LLNL (Phys. Rev.</text>
+<text x='227.0' y='1089.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>C)</text>
+<rect x='16.0' y='1112.0' width='189.0' height='80.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='1141.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2021-09-28</text>
+<text x='28.0' y='1160.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Интервью по Дубне</text>
+<text x='28.0' y='1179.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>записано</text>
+<rect x='215.0' y='1112.0' width='189.0' height='80.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='227.0' y='1141.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2025-12-09</text>
+<text x='227.0' y='1160.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Интервью по Дубне</text>
+<text x='227.0' y='1179.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>опубликовано</text>
+<text x='16' y='1221.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Даты верхней полосы взяты из указанных отчётов;</text>
+<text x='16' y='1240.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>дата ФБР из пересказа одного автора.</text>
+</svg>

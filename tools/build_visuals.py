@@ -14,6 +14,7 @@ Output (English and Russian twin for every picture)
     guide/assets/diagrams/timeline.{en,ru}.svg               2026 study timeline and dates the archives record
     guide/assets/diagrams/ecosystem-claims.{en,ru}.svg       stated loop, siblings, claims found only in the graph
     guide/assets/icons/*.svg                                 navigation icons
+    guide/assets/*/NAME-mobile.{en,ru}.svg                   portrait twin of every figure above (tools/mobile_visuals.py)
 
 Numbers come from tools/facts.py (computed at build time); the AI scores are parsed from the control-test
 report and the committed JSON outputs; every date on the timeline is checked against the repository text it
@@ -264,16 +265,21 @@ CLAIM = {
 }
 
 
+def claimed_desc(lang):
+    c = CLAIM[lang]
+    return ("Eight rows, left to right: topic, what is claimed, what the repository shows, a state word. " + "; ".join(
+        "%s: %s" % (r[0], fmt(r[2])) for r in c["rows"]) if lang == "en" else
+        "Восемь строк слева направо: тема, что заявлено, что показывает репозиторий, слово-состояние. " + "; ".join(
+            "%s: %s" % (r[0], fmt(r[2])) for r in c["rows"]))
+
+
 def claimed(lang):
     c = CLAIM[lang]
     st = STATE[lang]
     rh, gap, ytop = 100, 8, 98
     W = 1200
     H = ytop + 26 + len(c["rows"]) * (rh + gap) + 64
-    cv = Canvas(W, H, c["title"], "Eight rows, left to right: topic, what is claimed, what the repository shows, a state word. " + "; ".join(
-        "%s: %s" % (r[0], fmt(r[2])) for r in c["rows"]) if lang == "en" else
-        "Восемь строк слева направо: тема, что заявлено, что показывает репозиторий, слово-состояние. " + "; ".join(
-            "%s: %s" % (r[0], fmt(r[2])) for r in c["rows"]), c["title"], c["sub"], c["tag"])
+    cv = Canvas(W, H, c["title"], claimed_desc(lang), c["title"], c["sub"], c["tag"])
     x0, x1, x2, x3 = 24, 196, 520, 1000
     w1, w2, w3 = 330, 468, 176
     cv.label(x0, ytop + 10, c["cols"][0], FS_KICKER, TEAL, weight=700, box=160)
@@ -342,7 +348,8 @@ AGREEMENT_ROWS = {  # theme EN, theme RU, cells, level  (cells read from the cro
 LEVEL_RU = {"HIGH": "ВЫСОКАЯ", "MEDIUM": "СРЕДНЯЯ", "LOW": "НИЗКАЯ"}
 
 
-def agreement(lang):
+def agreement(lang, draw=None):
+    """`draw` defaults to the desktop `matrix`; tools/mobile_visuals.py passes its portrait drawer."""
     cell_word = {"exact": "present", "partial": "partial", "none": "absent", "wrong": "contradictory"}
     CELL["exact"], CELL["wrong"] = ("present", GREEN, "■"), ("contradictory", AMBER, "✕")
     CELL["none"] = ("absent", MUTED, "·")
@@ -367,7 +374,7 @@ def agreement(lang):
                   "трижды, высокая. Внеземное происхождение: частично, частично, ясно, средняя. Нестандартный минеральный материал: частично трижды, "
                   "средняя. Канал вверх: ясно трижды, высокая. Нет опасности: ясно трижды, высокая. Динамика: противоречие, частично, нет сигнала, "
                   "низкая. Имена перципиентов не приводятся. Ослепление нарушено у P2 и P3."))}[lang]
-    return matrix(lang, tx[0], tx[1], tx[2], tx[5], tx[3], rows, tx[4], None)
+    return (draw or matrix)(lang, tx[0], tx[1], tx[2], tx[5], tx[3], rows, tx[4], None)
 
 
 VALID_ROWS = [("Beacon or signal device", "Маяк, сигнальное устройство", ["exact", "partial", "exact"], "2 exact, 1 partial", "2 точно, 1 частично", GOLD),
@@ -382,7 +389,7 @@ VALID_ROWS = [("Beacon or signal device", "Маяк, сигнальное уст
               ("Courier, passive carrier", "Курьер, пассивный носитель", ["exact", "exact", "none"], "2 exact", "2 точно", GREEN)]
 
 
-def validation(lang):
+def validation(lang, draw=None):
     CELL["exact"], CELL["wrong"], CELL["none"] = ("exact", GREEN, "■"), ("incorrect", AMBER, "✕"), ("no data", MUTED, "·")
     CELL_RU["exact"], CELL_RU["wrong"], CELL_RU["none"] = "точно", "ошибочно", "нет данных"
     rows = [((r[0] if lang == "en" else r[1]), r[2], (r[3] if lang == "en" else r[4]), r[5]) for r in VALID_ROWS]
@@ -402,7 +409,7 @@ def validation(lang):
                   "1 частично. Система: 3 точно. Нет сознания: 3 точно. Местность: 1 точно. Внеземное: 3 точно. Стационарность: 1 ошибочно. Навигация "
                   "во времени: 1 косвенно. Биометалл: 3 частично. Переменная радиоактивность: не обнаружено. Курьер: 2 точно. Итого: {ref_exact} из "
                   "{ref_params} с точным совпадением, {ref_partial} частично, {ref_miss} промах. Только описательно, потому что ослепление нарушено."))}[lang]
-    return matrix(lang, tx[0], fmt(tx[1]), tx[2], fmt(tx[5]), tx[3], rows, tx[4], None)
+    return (draw or matrix)(lang, tx[0], fmt(tx[1]), tx[2], fmt(tx[5]), tx[3], rows, tx[4], None)
 
 
 # --- blinding sequence -----------------------------------------------------------------------
@@ -544,9 +551,8 @@ T_EXT = [
 ]
 
 
-def timeline(lang):
-    from datetime import date
-    W, H = 1200, 800
+def timeline_data(lang):
+    """Title, subtitle, the two lanes and the description of the timeline (shared with the phone twin)."""
     title = {"en": "2026 in the study, and dates the archives record", "ru": "2026 год в исследовании и даты из архивов"}[lang]
     sub = {"en": "Upper lane to scale, April to July 2026. Lower lane not to scale", "ru": "Верхняя полоса в масштабе, апрель-июль 2026. Нижняя не в масштабе"}[lang]
     items = [(d, e if lang == "en" else r, f, n) for d, e, r, f, n in T26]
@@ -558,6 +564,13 @@ def timeline(lang):
     for d, t, f, n in items + ext:
         if f:
             checked(f, n)
+    return title, sub, items, ext, desc
+
+
+def timeline(lang):
+    from datetime import date
+    W, H = 1200, 800
+    title, sub, items, ext, desc = timeline_data(lang)
     cv = Canvas(W, H, title, desc, title, sub, {"en": "TIMELINE", "ru": "ХРОНОЛОГИЯ"}[lang])
     d0, d1 = date(2026, 4, 1), date(2026, 7, 18)
     xa, xb = 60, W - 60
@@ -687,6 +700,8 @@ def main():
         write("guide/assets/diagrams/ecosystem-claims.%s.svg" % lang, ecosystem(lang))
     for name, (col, body, title) in ICONS.items():
         write("guide/assets/icons/%s.svg" % name, icon(col, body, title))
+    import mobile_visuals  # portrait twins NAME-mobile.LANG.svg for phones, drawn from the same data
+    mobile_visuals.build_visual_twins()
 
 
 if __name__ == "__main__":

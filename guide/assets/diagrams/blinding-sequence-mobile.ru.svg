@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 881" width="420" height="881" role="img" aria-labelledby="t d">
+<title id="t">Кто что слышал перед ответом</title>
+<desc id="d">Диаграмма последовательности одного группового звонка с модератором и тремя перципиентами P1, P2, P3, имена не приводятся. Модератор сначала запрашивает P1 и получает ответ без подсказок; запрашивает P2 после ответа P1, так что P2 слышала P1; запрашивает P3 после обоих, так что P3 слышала оба ответа. P1 частично слепой (видел объект раньше без пояснений); у P2 и P3 ослепление нарушено. Будущие сеансы нужно проводить индивидуально.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='881' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ОСЛЕПЛЕНИЕ</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Кто что слышал перед</text>
+<text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>ответом</text>
+<text x='16' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Один групповой звонок, вопросы по очереди; имена</text>
+<text x='16' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>не приводятся</text>
+<rect x='16.0' y='166.0' width='104' height='36' rx='10' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='68' y='189.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Модератор</text>
+<rect x='134.0' y='166.0' width='76' height='36' rx='10' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='172' y='189.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>P1</text>
+<rect x='232.0' y='166.0' width='76' height='36' rx='10' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='270' y='189.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>P2</text>
+<rect x='326.0' y='166.0' width='76' height='36' rx='10' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='364' y='189.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>P3</text>
+<line x1='68' y1='204.0' x2='68' y2='532.0' stroke='#2a3b78' stroke-width='1.4' stroke-dasharray='3 6' stroke-opacity='0.8'/>
+<line x1='172' y1='204.0' x2='172' y2='532.0' stroke='#2a3b78' stroke-width='1.4' stroke-dasharray='3 6' stroke-opacity='0.8'/>
+<line x1='270' y1='204.0' x2='270' y2='532.0' stroke='#2a3b78' stroke-width='1.4' stroke-dasharray='3 6' stroke-opacity='0.8'/>
+<line x1='364' y1='204.0' x2='364' y2='532.0' stroke='#2a3b78' stroke-width='1.4' stroke-dasharray='3 6' stroke-opacity='0.8'/>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M72.0,242.0 L168.0,242.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)' stroke-opacity='0.9'></path>
+<text x='120.0' y='233.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Запрос первым</text>
+<defs><marker id='mffcf5c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
+<path d='M168.0,294.0 L72.0,294.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)' stroke-opacity='0.9'></path>
+<text x='120.0' y='285.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Ответ без подсказок</text>
+<path d='M72.0,346.0 L266.0,346.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)' stroke-opacity='0.9'></path>
+<text x='169.0' y='337.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Запрос после ответа P1</text>
+<path d='M266.0,398.0 L72.0,398.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)' stroke-opacity='0.9'></path>
+<text x='169.0' y='389.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Ответ, ответ P1 слышала</text>
+<path d='M72.0,450.0 L360.0,450.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)' stroke-opacity='0.9'></path>
+<text x='216.0' y='441.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Запрос после P1 и P2</text>
+<path d='M360.0,502.0 L72.0,502.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)' stroke-opacity='0.9'></path>
+<text x='216.0' y='493.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Ответ, оба ответа слышала</text>
+<rect x='16.0' y='550.0' width='388.0' height='81.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='28.0' y='578.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>P1</text>
+<rect x='28.5' y='589.5' width='9' height='9' rx='1.5' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='28.5' y='589.5' width='4.5' height='9' fill='#ffcf5c'/>
+<text x='42.0' y='599.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ЧАСТИЧНО СЛЕПОЙ</text>
+<text x='28.0' y='618.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>видел объект раньше без пояснений</text>
+<rect x='16.0' y='641.0' width='388.0' height='81.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='28.0' y='669.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>P2</text>
+<path d='M28.5 680.5 l9 9 M37.5 680.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='42.0' y='690.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>НАРУШЕНО</text>
+<text x='28.0' y='709.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>слышала P1 до ответа</text>
+<rect x='16.0' y='732.0' width='388.0' height='81.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='28.0' y='760.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>P3</text>
+<path d='M28.5 771.5 l9 9 M37.5 771.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='42.0' y='781.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>НАРУШЕНО</text>
+<text x='28.0' y='800.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>слышала P1 и P2 до ответа</text>
+<text x='16' y='842.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Будущие сеансы нужно проводить индивидуально</text>
+<text x='16' y='861.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(отчёт валидации, раздел 6).</text>
+</svg>

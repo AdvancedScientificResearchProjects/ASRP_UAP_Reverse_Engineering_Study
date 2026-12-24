@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1537" width="420" height="1537" role="img" aria-labelledby="t d">
+<title id="t">Fuel-supply-chain loop: Dubna, Lazar, Amentum, LLNL</title>
+<desc id="d">Graph around one hypothesis. Lazar names EG&amp;G as employer and element 115 as the S-4 reactor fuel. Element 115 (moscovium) was synthesised in 2003 and 2004 by JINR Dubna with an americium-243 target from LLNL, documented in Phys. Rev. C 69 (2004). LLNS LLC operates LLNL and Amentum is a consortium member. EG&amp;G (1947) became URS (2002), AECOM (2014) and Amentum, which closes the loop back to EG&amp;G. Confidence grades are the original figure's.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='1537' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>TRACK 7 DIAGRAM</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Fuel-supply-chain loop: Dubna,</text>
+<text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Lazar, Amentum, LLNL</text>
+<text x='16' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>A closed-loop reading across Tracks 2, 4 and 7</text>
+<defs><marker id='m6f9bff' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<path d='M253.2,386.0 C253.2,409.0 303.5,409.0 303.5,432.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M166.8,386.0 C166.8,408.5 116.5,408.5 116.5,431.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M116.5,556.0 C116.5,578.5 116.5,578.5 116.5,601.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M116.5,1166.5 C116.5,1117.8 116.5,1117.8 116.5,1069.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M116.5,771.0 C116.5,748.5 116.5,748.5 116.5,726.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,1068.0 C303.5,1090.5 303.5,1090.5 303.5,1113.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,555.0 C303.5,587.5 303.5,587.5 303.5,620.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,705.0 C303.5,746.5 303.5,746.5 303.5,788.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,873.0 C303.5,897.5 303.5,897.5 303.5,922.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<defs><marker id='ma78bfa' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a78bfa'/></marker></defs>
+<path d='M210.0,231.0 C210.0,246.0 210.0,246.0 210.0,261.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)' stroke-opacity='0.9'></path>
+<path d='M30.0,190.0 L23.0,190.0 L23.0,663.5 L27.0,663.5' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)' stroke-opacity='0.9'></path>
+<path d='M30.0,190.0 L23.0,190.0 L23.0,1207.0 L27.0,1207.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)' stroke-opacity='0.9'></path>
+<path d='M390.0,190.0 L397.0,190.0 L397.0,996.0 L393.0,996.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)' stroke-opacity='0.9'></path>
+<path d='M390.0,190.0 L397.0,190.0 L397.0,494.5 L393.0,494.5' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)' stroke-opacity='0.9'></path>
+<rect x='206.9' y='398.5' width='143.0' height='23' rx='6' fill='#0d1530'/>
+<text x='278.4' y='414.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>names as employer</text>
+<rect x='88.1' y='398.0' width='107.1' height='23' rx='6' fill='#0d1530'/>
+<text x='141.6' y='414.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>names as fuel</text>
+<rect x='76.4' y='568.0' width='80.2' height='23' rx='6' fill='#0d1530'/>
+<text x='116.5' y='584.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>fuel claim</text>
+<rect x='30.2' y='1105.2' width='172.5' height='23' rx='6' fill='#0d1530'/>
+<text x='116.5' y='1121.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>supplied target 243Am</text>
+<rect x='37.8' y='736.0' width='157.5' height='23' rx='6' fill='#0d1530'/>
+<text x='116.5' y='752.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>documents synthesis</text>
+<rect x='227.8' y='1080.0' width='151.4' height='23' rx='6' fill='#0d1530'/>
+<text x='303.5' y='1096.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>consortium member</text>
+<rect x='30.0' y='150.0' width='360.0' height='80.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='40.0' y='177.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Fuel-supply-chain hypothesis</text>
+<text x='40.0' y='196.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(closed-loop reading across Tracks 2 / 4 / 7)</text>
+<path d='M45.0 209.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='54.0' y='219.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>HYPOTHESIS</text>
+<rect x='123.5' y='264.0' width='173.0' height='121.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='133.5' y='290.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Bob Lazar (Track</text>
+<text x='133.5' y='311.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>2)</text>
+<text x='133.5' y='330.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>S-4 testimony 1989+</text>
+<path d='M138.5 343.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='147.5' y='353.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>TESTIMONY</text>
+<text x='147.5' y='374.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ANCHOR</text>
+<rect x='30.0' y='434.0' width='173.0' height='121.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='40.0' y='460.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>S-4 reactor</text>
+<text x='40.0' y='481.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>narrative</text>
+<text x='40.0' y='500.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>115 = fuel claim</text>
+<circle cx='45.0' cy='518.0' r='4.5' fill='none' stroke='#ffa657' stroke-width='1.6' stroke-dasharray='2 2'/>
+<text x='54.0' y='523.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>LOW CONFIDENCE</text>
+<text x='54.0' y='544.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>(CLAIM)</text>
+<rect x='30.0' y='604.0' width='173.0' height='119.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='40.0' y='630.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Element 115 /</text>
+<text x='40.0' y='651.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Moscovium</text>
+<text x='40.0' y='670.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(synthesised</text>
+<text x='40.0' y='689.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2003-2004)</text>
+<rect x='40.0' y='702.0' width='10' height='10' rx='1.5' fill='#34d399'/>
+<text x='54.0' y='712.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>HIGH CONFIDENCE</text>
+<rect x='30.0' y='926.0' width='173.0' height='140.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='40.0' y='952.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>JINR (Dubna)</text>
+<text x='40.0' y='971.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Flerov Lab</text>
+<rect x='40.0' y='984.0' width='10' height='10' rx='1.5' fill='#34d399'/>
+<text x='54.0' y='994.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>HIGH CONFIDENCE</text>
+<line x1='40.0' y1='1012.5' x2='56.0' y2='1012.5' stroke='#6f9bff' stroke-width='2'/><path d='M55.0 1008.0 l7 4.5 l-7 4.5 z' fill='#6f9bff'/>
+<text x='70.0' y='1017.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>co-synthesised:</text>
+<text x='70.0' y='1036.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Element 115 /</text>
+<text x='70.0' y='1055.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Moscovium</text>
+<rect x='30.0' y='1167.5' width='173.0' height='79.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='40.0' y='1193.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>LLNL</text>
+<text x='40.0' y='1212.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>243Am target supplier</text>
+<rect x='40.0' y='1225.5' width='10' height='10' rx='1.5' fill='#34d399'/>
+<text x='54.0' y='1235.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>HIGH CONFIDENCE</text>
+<rect x='30.0' y='772.0' width='173.0' height='119.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='40.0' y='798.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Phys. Rev. C 69</text>
+<text x='40.0' y='819.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>(2004)</text>
+<text x='40.0' y='838.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>JINR+LLNL synthesis</text>
+<text x='40.0' y='857.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>paper</text>
+<rect x='40.0' y='870.0' width='10' height='10' rx='1.5' fill='#34d399'/>
+<text x='54.0' y='880.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>HIGH CONFIDENCE</text>
+<rect x='217.0' y='1116.0' width='173.0' height='182.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='227.0' y='1142.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>LLNS LLC</text>
+<text x='227.0' y='1163.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>consortium</text>
+<text x='227.0' y='1182.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Bechtel + UC + Battelle</text>
+<text x='227.0' y='1201.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>+ BWXT +</text>
+<text x='227.0' y='1220.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>AECOM-now-Amentum</text>
+<rect x='227.5' y='1233.5' width='9' height='9' rx='1.5' fill='none' stroke='#6f9bff' stroke-width='1.6'/><rect x='227.5' y='1233.5' width='4.5' height='9' fill='#6f9bff'/>
+<text x='241.0' y='1243.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>MEDIUM</text>
+<text x='241.0' y='1264.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>CONFIDENCE</text>
+<line x1='227.0' y1='1282.5' x2='243.0' y2='1282.5' stroke='#6f9bff' stroke-width='2'/><path d='M242.0 1278.0 l7 4.5 l-7 4.5 z' fill='#6f9bff'/>
+<text x='257.0' y='1287.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>operates: LLNL</text>
+<rect x='217.0' y='925.0' width='173.0' height='142.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='227.0' y='951.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Amentum (NYSE:</text>
+<text x='227.0' y='972.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>AMTM)</text>
+<text x='227.0' y='991.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EG&amp;G successor</text>
+<rect x='227.0' y='1004.0' width='10' height='10' rx='1.5' fill='#34d399'/>
+<text x='241.0' y='1014.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>HIGH CONFIDENCE</text>
+<line x1='227.0' y1='1032.5' x2='243.0' y2='1032.5' stroke='#a78bfa' stroke-width='2' stroke-dasharray='4 3'/><path d='M242.0 1028.0 l7 4.5 l-7 4.5 z' fill='#a78bfa'/>
+<text x='257.0' y='1037.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>closes loop back</text>
+<text x='257.0' y='1056.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>to: EG&amp;G (1947)</text>
+<rect x='217.0' y='435.0' width='173.0' height='119.0' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='227.0' y='461.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>EG&amp;G (1947)</text>
+<text x='227.0' y='480.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Lazar's stated</text>
+<text x='227.0' y='499.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>employer (Track 7)</text>
+<rect x='228.5' y='513.5' width='7' height='7' rx='1' fill='#8ea0d6'/>
+<text x='241.0' y='522.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>HISTORICAL</text>
+<text x='241.0' y='543.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>LINEAGE</text>
+<rect x='217.0' y='623.0' width='173.0' height='81.0' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='227.0' y='649.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>URS (2002)</text>
+<rect x='228.5' y='663.5' width='7' height='7' rx='1' fill='#8ea0d6'/>
+<text x='241.0' y='672.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>HISTORICAL</text>
+<text x='241.0' y='693.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>LINEAGE</text>
+<rect x='217.0' y='791.0' width='173.0' height='81.0' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='227.0' y='817.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>AECOM (2014)</text>
+<rect x='228.5' y='831.5' width='7' height='7' rx='1' fill='#8ea0d6'/>
+<text x='241.0' y='840.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>HISTORICAL</text>
+<text x='241.0' y='861.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>LINEAGE</text>
+<line x1='16' y1='1323.5' x2='52' y2='1323.5' stroke='#6f9bff' stroke-width='2'/><path d='M50 1318.5 l9 5 l-9 5 z' fill='#6f9bff'/>
+<text x='66' y='1328.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>link</text>
+<line x1='16' y1='1347.5' x2='52' y2='1347.5' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6'/><path d='M50 1342.5 l9 5 l-9 5 z' fill='#a78bfa'/>
+<text x='66' y='1352.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>the hypothesis reads these as one loop</text>
+<line x1='16' y1='1371.5' x2='52' y2='1371.5' stroke='#e6ecff' stroke-width='2'/>
+<text x='66' y='1376.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>arrow row inside a card: link to the card it names</text>
+<text x='16' y='1403.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Redrawn from</text>
+<text x='16' y='1422.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>corporate-economic-analysis/diagrams/dubna_lazar_</text>
+<text x='16' y='1441.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>amentum_llnl_fuel_loop.mmd; the previous PNG render</text>
+<text x='16' y='1460.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>stays in the repository.</text>
+<text x='16' y='1479.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>The loop is a hypothesis of the original figure; confidence</text>
+<text x='16' y='1498.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>grades are its own and the repository does not verify</text>
+<text x='16' y='1517.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>them.</text>
+</svg>

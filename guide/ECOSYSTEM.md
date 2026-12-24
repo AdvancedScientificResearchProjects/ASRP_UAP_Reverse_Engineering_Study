@@ -11,7 +11,13 @@
 ## Educational program and the commercialization model
 
 <div align="center">
-<a href="assets/diagrams/ecosystem-claims.en.svg"><img src="assets/diagrams/ecosystem-claims.en.svg" width="100%" alt="Top: the stated loop in five boxes, research, repository, UAP course in development, engineering-education license, patron and investment income; the repository does not claim the course is live (it states: in development, pending course-page confirmation). Bottom left: sibling studies and patents listed as references, no patent filing for this study. Bottom right, dashed: claims found only in the graph JSON (DoE and Los Alamos first reader, Stanford, NCI SBIR, Cortical Labs, Boeing, labelled illustrative) with no letter, reply or date in the corpus."></a>
+<a href="assets/diagrams/ecosystem-claims.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ecosystem-claims-mobile.en.svg"><img src="assets/diagrams/ecosystem-claims.en.svg" width="100%" alt="Top: the stated loop in five boxes, research, repository, UAP course in development, engineering-education license, patron and investment income; the repository does not claim the course is live (it states: in development, pending course-page confirmation). Bottom left: sibling studies and patents listed as references, no patent filing for this study. Bottom right, dashed: claims found only in the graph JSON (DoE and Los Alamos first reader, Stanford, NCI SBIR, Cortical Labs, Boeing, labelled illustrative) with no letter, reply or date in the corpus."></picture></a>
+
+<details><summary>Figure description</summary>
+
+Three blocks. Top: the stated commercialization loop in the README as five connected boxes: research, repository, UAP course in development, engineering-education license, patron and investment income; the repository does not claim the course is live (it states: in development, pending course-page confirmation). Bottom left: sibling studies and patents listed as ecosystem references, with no patent filing for this study. Bottom right, dashed: claims that exist only in the graph JSON (DoE and Los Alamos first reader, Stanford admin handoff, NCI SBIR submission, Cortical Labs negotiations, Boeing about 40 million dollars a year, labelled illustrative) with no letter, reply or date in the corpus.
+
+</details>
 </div>
 
 ASRP's UAP-reverse-engineering research is paired with an **educational program** at the **Arcanum-12 platform** ([`https://arcanum12th.education`](https://arcanum12th.education)). A dedicated **UAP reverse-engineering course** is in development — status: pending course-page confirmation. The educational program is **part of the project commercialization model**: research → repository → course → engineering-education license → bundled microelectronics + embedded-systems courses → advanced UAP reverse-engineering materials. Patron and investment income closes the loop, sustaining the research-and-publication pipeline.
@@ -53,13 +59,11 @@ No registration ID is recorded anywhere in the repository.
 
 ### Related Research Repositories
 
-| Repository | Direction | Link |
-|---|---|---|
-| **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **Hyperbolic Field Agricultural Study** | Plant & seed growth | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Hyperbolic Field DAAT Crystal Study** | Crystal-human interaction | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) |
-| **Hyperbolic Field Saccharomyces Study** | Yeast fermentation | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study) |
-| **ASRP.art** | Art & consciousness | [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
+- *Repository:* **Hyperbolic Field Blood Plasma Study**<br>*Direction:* Blood plasma coagulation<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
+- *Repository:* **Hyperbolic Field Agricultural Study**<br>*Direction:* Plant & seed growth<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
+- *Repository:* **Hyperbolic Field DAAT Crystal Study**<br>*Direction:* Crystal-human interaction<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)
+- *Repository:* **Hyperbolic Field Saccharomyces Study**<br>*Direction:* Yeast fermentation<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study)
+- *Repository:* **ASRP.art**<br>*Direction:* Art & consciousness<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)
 
 ### Patent Portfolio (sibling studies, listed as references)
 

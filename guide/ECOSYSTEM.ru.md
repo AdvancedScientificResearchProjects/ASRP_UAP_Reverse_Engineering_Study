@@ -11,7 +11,13 @@
 ## Образовательная программа и модель коммерциализации
 
 <div align="center">
-<a href="assets/diagrams/ecosystem-claims.ru.svg"><img src="assets/diagrams/ecosystem-claims.ru.svg" width="100%" alt="Сверху: заявленный контур из пяти блоков: исследование, репозиторий, курс по НАЯ в разработке, инженерная образовательная лицензия, доход от меценатов и инвестиций; репозиторий не утверждает, что курс запущен (указано: в разработке, ожидает подтверждения страницы курса). Снизу слева: родственные работы и патенты как ссылки, заявки по этому исследованию нет. Снизу справа пунктиром: утверждения только из JSON графа (первый читатель DoE и Лос-Аламос, Stanford, NCI SBIR, Cortical Labs, Boeing, помечено иллюстративным) без письма, ответа или даты в корпусе."></a>
+<a href="assets/diagrams/ecosystem-claims.ru.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ecosystem-claims-mobile.ru.svg"><img src="assets/diagrams/ecosystem-claims.ru.svg" width="100%" alt="Сверху: заявленный контур из пяти блоков: исследование, репозиторий, курс по НАЯ в разработке, инженерная образовательная лицензия, доход от меценатов и инвестиций; репозиторий не утверждает, что курс запущен (указано: в разработке, ожидает подтверждения страницы курса). Снизу слева: родственные работы и патенты как ссылки, заявки по этому исследованию нет. Снизу справа пунктиром: утверждения только из JSON графа (первый читатель DoE и Лос-Аламос, Stanford, NCI SBIR, Cortical Labs, Boeing, помечено иллюстративным) без письма, ответа или даты в корпусе."></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+Три блока. Сверху: заявленный в README контур коммерциализации из пяти связанных блоков: исследование, репозиторий, курс по НАЯ в разработке, инженерная образовательная лицензия, доход от меценатов и инвестиций; репозиторий не утверждает, что курс запущен (указано: в разработке, ожидает подтверждения страницы курса). Внизу слева: родственные работы и патенты как ссылки экосистемы, заявки по этому исследованию нет. Внизу справа, пунктиром: утверждения, существующие только в JSON графа (первый читатель DoE и Лос-Аламос, admin-передача Stanford, подача NCI SBIR, переговоры Cortical Labs, Boeing около 40 млн долларов в год, помечено иллюстративным) без письма, ответа или даты в корпусе.
+
+</details>
 </div>
 
 Исследование ASRP по реверс-инжинирингу UAP сопровождается **образовательной программой** на платформе **Arcanum-12** ([`https://arcanum12th.education`](https://arcanum12th.education)). В разработке — выделенный **курс по реверс-инжинирингу UAP**, статус: в ожидании подтверждения страницы курса. Образовательная программа — **часть модели коммерциализации проекта**: исследование → репозиторий → курс → инженерная образовательная лицензия → бандлированные курсы по микроэлектронике и embedded-системам → продвинутые материалы по реверс-инжинирингу UAP. Доход от меценатства и инвестиций замыкает контур, поддерживая исследовательско-публикационный конвейер.
@@ -53,13 +59,11 @@
 
 ### Связанные исследовательские репозитории
 
-| Репозиторий | Направление | Ссылка |
-|---|---|---|
-| **Исследование плазмы крови** (Hyperbolic Field Blood Plasma Study) | Свёртываемость плазмы | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **Сельскохозяйственное исследование** (Hyperbolic Field Agricultural Study) | Рост растений и семян | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Исследование кристаллов DAAT** (Hyperbolic Field DAAT Crystal Study) | Взаимодействие кристалл-человек | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) |
-| **Исследование дрожжей Saccharomyces** (Hyperbolic Field Saccharomyces Study) | Ферментация дрожжей | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study) |
-| **ASRP.art** | Искусство и сознание | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
+- *Репозиторий:* **Исследование плазмы крови** (Hyperbolic Field Blood Plasma Study)<br>*Направление:* Свёртываемость плазмы<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
+- *Репозиторий:* **Сельскохозяйственное исследование** (Hyperbolic Field Agricultural Study)<br>*Направление:* Рост растений и семян<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
+- *Репозиторий:* **Исследование кристаллов DAAT** (Hyperbolic Field DAAT Crystal Study)<br>*Направление:* Взаимодействие кристалл-человек<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)
+- *Репозиторий:* **Исследование дрожжей Saccharomyces** (Hyperbolic Field Saccharomyces Study)<br>*Направление:* Ферментация дрожжей<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study)
+- *Репозиторий:* **ASRP.art**<br>*Направление:* Искусство и сознание<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)
 
 ### Патентный портфель (родственные исследования, ссылки)
 

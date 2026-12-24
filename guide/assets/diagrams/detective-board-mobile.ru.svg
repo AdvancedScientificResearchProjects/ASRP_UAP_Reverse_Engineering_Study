@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 2817" width="420" height="2817" role="img" aria-labelledby="t d">
+<title id="t">Детективная доска: элемент 115</title>
+<desc id="d">Доска людей, мест, доказательств и красных флагов. Лазар утверждает S-4 и в 1989 году заявляет, что элемент 115 это стабильное топливо; утверждение не выдерживает проверки: стабильный изотоп не наблюдался, есть только единичные атомы с жизнью менее секунды. LLNL отправляет мишень америций-243 в ОИЯИ (Дубна), который даёт пучок кальция-48; оба ведут к статье Phys. Rev. C 69, 021601(R) от 2 февраля 2004 и к результату московий, Z = 115, названный IUPAC 28 ноября 2016. GSI и Lund независимо подтвердили его в августе 2013. Вторая нить связывает Банченко, ASRP.media, интервью 2021 года, опубликованное в декабре 2025, и взаимодействие Cardillo в LinkedIn в апреле 2026.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='2817' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ДИАГРАММА ТРЕКА 4</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Детективная доска: элемент</text>
+<text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>115</text>
+<text x='16' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Люди, места, доказательства и красные флаги</text>
+<text x='16' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>вокруг заявления 1989</text>
+<defs><marker id='ma78bfa' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a78bfa'/></marker></defs>
+<path d='M73.2,435.0 C73.2,487.5 116.5,487.5 116.5,540.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)' stroke-opacity='0.9'></path>
+<path d='M159.8,435.0 C159.8,457.5 303.5,457.5 303.5,480.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)' stroke-opacity='0.9'></path>
+<defs><marker id='mffa657' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffa657'/></marker></defs>
+<path d='M260.2,702.0 C260.2,724.5 116.5,724.5 116.5,747.0' fill='none' stroke='#ffa657' stroke-width='2.6' stroke-dasharray='7 6' marker-end='url(#mffa657)' stroke-opacity='0.9'></path>
+<path d='M260.2,1025.0 C260.2,1072.8 159.8,1072.8 159.8,1120.5' fill='none' stroke='#ffa657' stroke-width='3.5' marker-end='url(#mffa657)' stroke-opacity='0.9'></path>
+<defs><marker id='m6f9bff' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<path d='M346.8,1025.0 C346.8,1067.5 303.5,1067.5 303.5,1110.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M116.5,1222.5 C116.5,1242.8 116.5,1242.8 116.5,1263.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,1233.0 C303.5,1304.5 346.8,1304.5 346.8,1376.0' fill='none' stroke='#6f9bff' stroke-width='3.5' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M116.5,1346.0 C116.5,1361.0 260.2,1361.0 260.2,1376.0' fill='none' stroke='#6f9bff' stroke-width='3.5' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<defs><marker id='m34d399' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#34d399'/></marker></defs>
+<path d='M346.8,1518.0 C346.8,1533.0 303.5,1533.0 303.5,1548.0' fill='none' stroke='#34d399' stroke-width='3.5' marker-end='url(#m34d399)' stroke-opacity='0.9'></path>
+<path d='M260.2,1518.0 C260.2,1543.0 116.5,1543.0 116.5,1568.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M116.5,1670.0 C116.5,1695.0 73.2,1695.0 73.2,1720.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M159.8,1722.0 C159.8,1707.0 303.5,1707.0 303.5,1692.0' fill='none' stroke='#4ecdc4' stroke-width='3.5' marker-end='url(#m4ecdc4)' stroke-opacity='0.9'></path>
+<path d='M116.5,288.0 C116.5,310.5 116.5,310.5 116.5,333.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)' stroke-opacity='0.9'></path>
+<path d='M166.8,1973.0 C166.8,1995.5 116.5,1995.5 116.5,2018.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M116.5,2120.0 C116.5,2135.0 116.5,2135.0 116.5,2150.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M116.5,2330.0 C116.5,2352.5 210.0,2352.5 210.0,2375.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)' stroke-opacity='0.9'></path>
+<path d='M253.2,1973.0 C253.2,1995.5 303.5,1995.5 303.5,2018.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,2120.0 C303.5,2154.0 303.5,2154.0 303.5,2188.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<rect x='45.1' y='477.0' width='99.6' height='23' rx='6' fill='#0d1530'/>
+<text x='94.9' y='493.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>утверждает</text>
+<rect x='192.2' y='447.0' width='78.8' height='23' rx='6' fill='#0d1530'/>
+<text x='231.6' y='463.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>заявляет</text>
+<rect x='86.4' y='714.0' width='204.0' height='23' rx='6' fill='#0d1530'/>
+<text x='188.4' y='730.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>не выдерживает проверки</text>
+<rect x='131.0' y='1062.2' width='158.1' height='23' rx='6' fill='#0d1530'/>
+<text x='210.0' y='1078.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>отправляет мишень</text>
+<rect x='35.4' y='300.0' width='162.2' height='23' rx='6' fill='#0d1530'/>
+<text x='116.5' y='316.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>опрашивает физиков</text>
+<rect x='119.7' y='2342.0' width='87.1' height='23' rx='6' fill='#0d1530'/>
+<text x='163.2' y='2358.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>добавляет</text>
+<rect x='210.1' y='1985.0' width='136.6' height='23' rx='6' fill='#0d1530'/>
+<text x='278.4' y='2001.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>пишет в LinkedIn</text>
+<rect x='30.0' y='336.0' width='173.0' height='98.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40.0' y='362.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Боб Лазар</text>
+<text x='40.0' y='381.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>физик-заявитель</text>
+<text x='40.0' y='400.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>1989</text>
+<rect x='41.5' y='414.5' width='7' height='7' rx='1' fill='#ffcf5c'/>
+<text x='54.0' y='423.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ЛИЦО</text>
+<rect x='30.0' y='886.0' width='173.0' height='178.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40.0' y='912.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Ю. Ц. Оганесян</text>
+<text x='40.0' y='931.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>академик, директор</text>
+<text x='40.0' y='950.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>ЛЯР</text>
+<text x='40.0' y='969.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>1989 - наст. время</text>
+<rect x='41.5' y='983.5' width='7' height='7' rx='1' fill='#ffcf5c'/>
+<text x='54.0' y='992.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ЛИЦО</text>
+<line x1='40.0' y1='1010.5' x2='56.0' y2='1010.5' stroke='#6f9bff' stroke-width='2'/><path d='M55.0 1006.0 l7 4.5 l-7 4.5 z' fill='#6f9bff'/>
+<text x='70.0' y='1015.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>возглавляет</text>
+<text x='70.0' y='1034.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>лабораторию:</text>
+<text x='70.0' y='1053.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>ОИЯИ Дубна</text>
+<rect x='30.0' y='170.0' width='173.0' height='117.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40.0' y='196.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>George Knapp</text>
+<text x='40.0' y='215.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>журналист-</text>
+<text x='40.0' y='234.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>расследователь</text>
+<text x='40.0' y='253.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>KLAS-89, BL18</text>
+<rect x='41.5' y='267.5' width='7' height='7' rx='1' fill='#ffcf5c'/>
+<text x='54.0' y='276.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ЛИЦО</text>
+<rect x='217.0' y='2021.0' width='173.0' height='98.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='227.0' y='2047.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Robert Cardillo</text>
+<text x='227.0' y='2066.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>бывший директор NGA</text>
+<text x='227.0' y='2085.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>LinkedIn 2026</text>
+<rect x='228.5' y='2099.5' width='7' height='7' rx='1' fill='#ffcf5c'/>
+<text x='241.0' y='2108.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ЛИЦО</text>
+<rect x='123.5' y='1874.0' width='173.0' height='98.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='133.5' y='1900.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Денис Банченко</text>
+<text x='133.5' y='1919.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>глава альянса ASRP</text>
+<text x='133.5' y='1938.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2021-2026</text>
+<rect x='135.0' y='1952.5' width='7' height='7' rx='1' fill='#ffcf5c'/>
+<text x='147.5' y='1961.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ЛИЦО</text>
+<rect x='30.0' y='543.0' width='173.0' height='98.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='569.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>S-4 / Area 51</text>
+<text x='40.0' y='588.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Невада, США</text>
+<text x='40.0' y='607.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>заявленное место</text>
+<rect x='41.5' y='621.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='630.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>МЕСТО</text>
+<rect x='30.0' y='1123.5' width='173.0' height='98.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='1149.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>ОИЯИ Дубна</text>
+<text x='40.0' y='1168.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Московская область</text>
+<text x='40.0' y='1187.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>место синтеза</text>
+<rect x='41.5' y='1202.0' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='1210.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>МЕСТО</text>
+<rect x='217.0' y='926.0' width='173.0' height='98.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='227.0' y='952.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>LLNL</text>
+<text x='227.0' y='971.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Ливермор, США</text>
+<text x='227.0' y='990.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>поставщик мишени</text>
+<rect x='228.5' y='1004.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='241.0' y='1013.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>МЕСТО</text>
+<rect x='30.0' y='1571.0' width='173.0' height='98.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='1597.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>GSI Дармштадт</text>
+<text x='40.0' y='1616.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Германия</text>
+<text x='40.0' y='1635.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>место репликации</text>
+<rect x='41.5' y='1649.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='1658.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>МЕСТО</text>
+<rect x='30.0' y='2021.0' width='173.0' height='98.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='2047.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP.media</text>
+<text x='40.0' y='2066.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>издатель</text>
+<text x='40.0' y='2085.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025</text>
+<rect x='41.5' y='2099.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='2108.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>МЕСТО</text>
+<rect x='217.0' y='483.0' width='173.0' height='218.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='227.0' y='509.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>УТВЕРЖДЕНИЕ</text>
+<text x='227.0' y='530.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>1989</text>
+<text x='227.0' y='549.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>«115 - стабильное</text>
+<text x='227.0' y='568.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>топливо для аппарата</text>
+<text x='227.0' y='587.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>в S-4»</text>
+<path d='M232.0 600.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='241.0' y='610.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>УТВЕРЖДЕНИЕ</text>
+<line x1='227.0' y1='628.5' x2='243.0' y2='628.5' stroke='#ffa657' stroke-width='2' stroke-dasharray='4 3'/><path d='M242.0 624.0 l7 4.5 l-7 4.5 z' fill='#ffa657'/>
+<text x='257.0' y='633.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>не выдерживает</text>
+<text x='257.0' y='652.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>проверки: Только</text>
+<text x='257.0' y='671.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>единичные</text>
+<text x='257.0' y='690.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>атомы</text>
+<rect x='217.0' y='1113.0' width='173.0' height='119.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='227.0' y='1139.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Мишень</text>
+<text x='227.0' y='1160.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>америций-243</text>
+<text x='227.0' y='1179.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>поставлена из США</text>
+<text x='227.0' y='1198.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>критически важно</text>
+<rect x='228.5' y='1212.5' width='7' height='7' rx='1' fill='#4ecdc4'/>
+<text x='241.0' y='1221.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>ДОКАЗАТЕЛЬСТВО</text>
+<rect x='30.0' y='1266.0' width='173.0' height='79.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='40.0' y='1292.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Пучок кальций-48</text>
+<text x='40.0' y='1311.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>поставлен из России</text>
+<rect x='41.5' y='1325.5' width='7' height='7' rx='1' fill='#4ecdc4'/>
+<text x='54.0' y='1334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>ДОКАЗАТЕЛЬСТВО</text>
+<rect x='217.0' y='1379.0' width='173.0' height='138.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='227.0' y='1405.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Phys. Rev. C 69,</text>
+<text x='227.0' y='1426.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>021601(R)</text>
+<text x='227.0' y='1445.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2 февр. 2004</text>
+<text x='227.0' y='1464.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>соавторы: ОИЯИ +</text>
+<text x='227.0' y='1483.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>LLNL</text>
+<rect x='228.5' y='1497.5' width='7' height='7' rx='1' fill='#4ecdc4'/>
+<text x='241.0' y='1506.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>ДОКАЗАТЕЛЬСТВО</text>
+<rect x='30.0' y='2153.0' width='173.0' height='176.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='40.0' y='2179.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Интервью</text>
+<text x='40.0' y='2200.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP.media</text>
+<text x='40.0' y='2219.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>28 сент. 2021</text>
+<text x='40.0' y='2238.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>анонимный</text>
+<text x='40.0' y='2257.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>представитель ОИЯИ</text>
+<text x='40.0' y='2276.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>опубликовано 9 дек.</text>
+<text x='40.0' y='2295.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025</text>
+<rect x='41.5' y='2309.5' width='7' height='7' rx='1' fill='#4ecdc4'/>
+<text x='54.0' y='2318.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>ДОКАЗАТЕЛЬСТВО</text>
+<rect x='217.0' y='2191.0' width='173.0' height='100.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='227.0' y='2217.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Взаимодействие</text>
+<text x='227.0' y='2238.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Cardillo в LinkedIn</text>
+<text x='227.0' y='2257.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>22 апр. 2026</text>
+<rect x='228.5' y='2271.5' width='7' height='7' rx='1' fill='#4ecdc4'/>
+<text x='241.0' y='2280.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>ДОКАЗАТЕЛЬСТВО</text>
+<rect x='30.0' y='1723.0' width='173.0' height='117.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='40.0' y='1749.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Авг. 2013</text>
+<text x='40.0' y='1768.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>GSI + Lund</text>
+<text x='40.0' y='1787.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>независимое</text>
+<text x='40.0' y='1806.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>подтверждение</text>
+<rect x='41.5' y='1820.5' width='7' height='7' rx='1' fill='#4ecdc4'/>
+<text x='54.0' y='1829.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>ДОКАЗАТЕЛЬСТВО</text>
+<rect x='30.0' y='750.0' width='173.0' height='102.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='40.0' y='776.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Стабильный</text>
+<text x='40.0' y='797.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>изотоп не</text>
+<text x='40.0' y='818.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>наблюдался</text>
+<path d='M40.5 831.5 l9 9 M49.5 831.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='54.0' y='841.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>КРАСНЫЙ ФЛАГ</text>
+<rect x='217.0' y='751.0' width='173.0' height='100.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='227.0' y='777.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Только единичные</text>
+<text x='227.0' y='798.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>атомы</text>
+<text x='227.0' y='817.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>жизнь &lt; 1 сек</text>
+<path d='M227.5 830.5 l9 9 M236.5 830.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='241.0' y='840.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>КРАСНЫЙ ФЛАГ</text>
+<rect x='30.0' y='2378.0' width='360.0' height='80.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='40.0' y='2405.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Психолингвистическая сноска ASRP</text>
+<text x='40.0' y='2424.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>не голос ОИЯИ</text>
+<path d='M40.5 2437.5 l9 9 M49.5 2437.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='54.0' y='2447.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>КРАСНЫЙ ФЛАГ</text>
+<rect x='217.0' y='1551.0' width='173.0' height='138.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='227.0' y='1577.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Московий Mc, Z =</text>
+<text x='227.0' y='1598.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>115</text>
+<text x='227.0' y='1617.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>IUPAC 28 нояб. 2016</text>
+<text x='227.0' y='1636.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>сотрудничество</text>
+<text x='227.0' y='1655.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>России и США</text>
+<rect x='227.0' y='1668.0' width='10' height='10' rx='1.5' fill='#34d399'/>
+<text x='241.0' y='1678.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>СОБЫТИЕ</text>
+<line x1='16' y1='2483.5' x2='52' y2='2483.5' stroke='#6f9bff' stroke-width='2'/><path d='M50 2478.5 l9 5 l-9 5 z' fill='#6f9bff'/>
+<text x='66' y='2488.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>связь</text>
+<line x1='16' y1='2507.5' x2='52' y2='2507.5' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6'/><path d='M50 2502.5 l9 5 l-9 5 z' fill='#a78bfa'/>
+<text x='66' y='2512.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>заявленная связь или утверждение</text>
+<line x1='16' y1='2531.5' x2='52' y2='2531.5' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6'/><path d='M50 2526.5 l9 5 l-9 5 z' fill='#ffa657'/>
+<text x='66' y='2536.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>утверждение не выдерживает проверки</text>
+<line x1='16' y1='2555.5' x2='52' y2='2555.5' stroke='#ffa657' stroke-width='3.5'/><path d='M50 2550.5 l9 5 l-9 5 z' fill='#ffa657'/>
+<text x='66' y='2560.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>поставка мишени</text>
+<line x1='16' y1='2579.5' x2='52' y2='2579.5' stroke='#6f9bff' stroke-width='3.5'/><path d='M50 2574.5 l9 5 l-9 5 z' fill='#6f9bff'/>
+<text x='66' y='2584.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>вход статьи</text>
+<line x1='16' y1='2603.5' x2='52' y2='2603.5' stroke='#34d399' stroke-width='3.5'/><path d='M50 2598.5 l9 5 l-9 5 z' fill='#34d399'/>
+<text x='66' y='2608.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>статья к результату</text>
+<line x1='16' y1='2627.5' x2='52' y2='2627.5' stroke='#4ecdc4' stroke-width='3.5'/><path d='M50 2622.5 l9 5 l-9 5 z' fill='#4ecdc4'/>
+<text x='66' y='2632.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>независимое подтверждение к результату</text>
+<line x1='16' y1='2651.5' x2='52' y2='2651.5' stroke='#e6ecff' stroke-width='2'/>
+<text x='66' y='2656.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>строка со стрелкой в карточке: связь с</text>
+<text x='66' y='2675.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>названной карточкой</text>
+<text x='16' y='2702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Перерисовано из</text>
+<text x='16' y='2721.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>dubna-element-115-analysis/diagrams/detective_</text>
+<text x='16' y='2740.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>board.mmd; прежний PNG остаётся в репозитории.</text>
+<text x='16' y='2759.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Утверждения принадлежат самому треку; блок</text>
+<text x='16' y='2778.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>утверждения это заявление 1989 года, красные флаги</text>
+<text x='16' y='2797.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>это контрдоводы трека.</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 910" width="420" height="910" role="img" aria-labelledby="t d">
+<title id="t">SigLIP2: 0.98 это оценка обрезки, полное фото даёт 0.89</title>
+<desc id="d">Точечный график био/органического балла SigLIP2 от 0 до 1 в пяти полосах. Артефакт, обрезанное фото со стадии 5 конвейера: 0.98, другой вход. Артефакт, полная фотография из контрольного теста: 0.89. Похожие окаменелости A1-A6 лежат от 0.44 до 0.996, ближайшая тёмная даёт 0.9870. Непохожие биологические образцы до 0.209; небиологические контроли до 0.0226. Полоса отмечает среднее пяти похожих окаменелостей 0.7320 плюс-минус одно стандартное отклонение 0.1738; полное фото лежит внутри (Z=0.916). Тест не подтверждает и не исключает аномальное происхождение.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='910' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>КОНТРОЛЬНЫЙ ТЕСТ ИИ</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>SigLIP2: 0.98 это оценка</text>
+<text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>обрезки, полное фото даёт</text>
+<text x='16' y='120' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>0.89</text>
+<text x='16' y='144' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Био-балл от 0 до 1; 13 контрольных изображений,</text>
+<text x='16' y='164' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>три группы</text>
+<text x='16' y='213.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='600'>среднее по окаменелостям ± 1 SD, n=5 (без</text>
+<text x='16' y='232.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='600'>миниатюры A6)</text>
+<rect x='230.3' y='246.0' width='127.2' height='500' fill='#252834' stroke='#ffcf5c' stroke-opacity='0.6'/>
+<text x='16' y='264.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Артефакт, обрезка (ст. 5)</text>
+<line x1='26.0' y1='298.0' x2='392.0' y2='298.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.7'/>
+<text x='16' y='364.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Артефакт, полное фото</text>
+<line x1='26.0' y1='398.0' x2='392.0' y2='398.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.7'/>
+<text x='16' y='464.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Похожие окаменелости A1-A6</text>
+<line x1='26.0' y1='498.0' x2='392.0' y2='498.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.7'/>
+<text x='16' y='564.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Другие биологические B1-B5</text>
+<line x1='26.0' y1='598.0' x2='392.0' y2='598.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.7'/>
+<text x='16' y='664.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Небиологические C1-C2</text>
+<line x1='26.0' y1='698.0' x2='392.0' y2='698.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.7'/>
+<circle cx='26.0' cy='698.0' r='6' fill='#070b18' stroke='#8ea0d6' stroke-width='2'/>
+<text x='27.5' y='685.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>C1</text>
+<circle cx='34.3' cy='698.0' r='6' fill='#070b18' stroke='#8ea0d6' stroke-width='2'/>
+<text x='34.3' y='722.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>C2</text>
+<circle cx='39.0' cy='598.0' r='6' fill='#070b18' stroke='#a78bfa' stroke-width='2'/>
+<text x='39.0' y='585.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>B5</text>
+<circle cx='49.7' cy='598.0' r='6' fill='#070b18' stroke='#a78bfa' stroke-width='2'/>
+<text x='49.7' y='622.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>B4</text>
+<circle cx='77.5' cy='598.0' r='6' fill='#070b18' stroke='#a78bfa' stroke-width='2'/>
+<text x='77.5' y='585.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>B2</text>
+<circle cx='91.0' cy='598.0' r='6' fill='#070b18' stroke='#a78bfa' stroke-width='2'/>
+<text x='91.0' y='622.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>B3</text>
+<circle cx='102.6' cy='598.0' r='6' fill='#070b18' stroke='#a78bfa' stroke-width='2'/>
+<text x='102.6' y='585.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>B1</text>
+<circle cx='188.5' cy='498.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='188.5' y='485.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A5</text>
+<circle cx='284.7' cy='498.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='284.7' y='485.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A4</text>
+<circle cx='297.6' cy='498.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='297.6' y='522.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A3</text>
+<circle cx='311.5' cy='498.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='311.5' y='485.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A2</text>
+<circle cx='387.2' cy='498.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='387.2' y='485.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A1</text>
+<circle cx='390.6' cy='498.0' r='6' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='390.6' y='522.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>A6</text>
+<path d='M384.7 290.0 l8 8 l-8 8 l-8 -8 z' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='404' y='324.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='end' font-weight='700'>0.98: другой вход, обрезанное фото</text>
+<path d='M352.2 390.0 l8 8 l-8 8 l-8 -8 z' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='404' y='424.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='end' font-weight='700'>0.89: Z=0.916, 80-й процентиль окаменелостей</text>
+<line x1='26.0' y1='746.0' x2='26.0' y2='752.0' stroke='#8ea0d6' stroke-opacity='0.6'/>
+<text x='26.0' y='768.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0</text>
+<line x1='117.5' y1='746.0' x2='117.5' y2='752.0' stroke='#8ea0d6' stroke-opacity='0.6'/>
+<text x='117.5' y='768.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0.25</text>
+<line x1='209.0' y1='746.0' x2='209.0' y2='752.0' stroke='#8ea0d6' stroke-opacity='0.6'/>
+<text x='209.0' y='768.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0.5</text>
+<line x1='300.5' y1='746.0' x2='300.5' y2='752.0' stroke='#8ea0d6' stroke-opacity='0.6'/>
+<text x='300.5' y='768.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0.75</text>
+<line x1='392.0' y1='746.0' x2='392.0' y2='752.0' stroke='#8ea0d6' stroke-opacity='0.6'/>
+<text x='392.0' y='768.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1</text>
+<text x='16' y='795.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Вердикт контрольного теста: он не подтверждает и не</text>
+<text x='16' y='814.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>исключает аномальное происхождение; нужен</text>
+<text x='16' y='833.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>лабораторный анализ.</text>
+<text x='16' y='852.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник:</text>
+<text x='16' y='871.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>reports/ai_reports/AI-2026-04-09-control-test.md;</text>
+<text x='16' y='890.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>data/processed/material_hypothesis.json.</text>
+</svg>
