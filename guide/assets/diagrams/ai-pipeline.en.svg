@@ -50,5 +50,5 @@
 <text x='24' y='462.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>The 0.98 is a score on the cropped photo; the full photo scores 0.89</text>
 <text x='24' y='484.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>in the control test (see the AI control figure). The convergence box</text>
 <text x='24' y='506.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>is the original figure's claim; blinding was compromised for 2 of 3</text>
-<text x='24' y='528.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>percipients.</text>
+<text x='24' y='528.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>percipients. The EfficientAD step is not a calibrated test.</text>
 </svg>
