@@ -12,15 +12,15 @@
 
 This repository is a **Reverse Engineering Hub** — a multi-track research program coordinating several parallel investigations into UAP-class phenomena. The hub organizes primary observational archives, methodology layers, and cross-archive synthesis into a single navigable structure.
 
-The artifact investigation around fragment **UAP-FRAG-001** (3-pipeline study: AI / archival / Extended Cognitive Perception) is **one** of these tracks — Track 1. It runs in parallel with historical archives (Bob Lazar, Vadim Chernobrov, Dubna / Element 115), a methodology layer (OSINT + Intelligence Analysis), a people-analysis cluster (the 11 scientists case consolidated by the FBI on 2026-04-19), a planned corporate / economic analysis layer, and the root-level cross-archive synthesis.
+The artifact investigation around fragment **UAP-FRAG-001** (3-pipeline study: AI / archival / Extended Cognitive Perception) is **one** of these tracks — Track 1. It runs in parallel with historical archives (Bob Lazar, Vadim Chernobrov, Dubna / Element 115), a methodology layer (OSINT + Intelligence Analysis), a people-analysis cluster (the 11 scientists case consolidated by the FBI on 2026-04-19), <!-- claim:s-uap-planned-corporate-layer -->a planned corporate / economic analysis layer<!-- /claim:s-uap-planned-corporate-layer -->, and the root-level cross-archive synthesis.
 
-*Reading note.* The FBI consolidation date (2026-04-19) is repeated in the repository from a single-author YouTube recap; treat it as unverified here ([Open questions](OPEN.md)).
+*Reading note.* <!-- claim:f-track1-experiment-fbi-date-single-recap -->The FBI consolidation date (2026-04-19) is repeated in the repository from a single-author YouTube recap; treat it as unverified<!-- /claim:f-track1-experiment-fbi-date-single-recap --> here ([Open questions](OPEN.md)).
 
 The README of this repository used to be a single navigation hub with every track's story on one page; that front page is now split into short pages (see [Navigation and structure](NAVIGATION.md)) and the previous README is kept byte for byte in [`archive/`](../archive/README_2026-11-19_pre-showcase.md). Each track still has its own README with the full primary material.
 
 **The question it asks.** Can an unusual object be studied by combining percipient reports, machine vision and archives, and which UAP origin narratives survive an evidence filter?
 
-**What it is, in short.** An exploratory research hub of <!--n:tracks-->11<!--/n--> tracks and <!--n:files_total-->1517<!--/n--> tracked files. Its one experiment is a single Extended Cognitive Perception (ECP) session on one object, `UAP-FRAG-001`: <!--n:percipient_reports-->3<!--/n--> percipients described it before a later-disclosed <!--n:ref_params-->10<!--/n-->-parameter reference was compared with their answers. <!--n:ref_exact-->7<!--/n--> of <!--n:ref_params-->10<!--/n--> parameters match exactly, but the study's own report says the counts do not show independent convergence, because blinding was compromised for <!--n:blinded_compromised_n-->2<!--/n--> of <!--n:percipient_reports-->3<!--/n--> percipients. The other ten tracks are curated archives of public material (testimony, interviews, declassified records, literature) and a methodology layer; they record claims without validating them.
+**What it is, in short.** An exploratory research hub of <!-- claim:s-uap-tracks-files-counts --><!--n:tracks-->11<!--/n--> tracks and <!--n:files_total-->1517<!--/n--> tracked files.<!-- /claim:s-uap-tracks-files-counts --> Its one experiment is a single Extended Cognitive Perception (ECP) session on one object, `UAP-FRAG-001`: <!--n:percipient_reports-->3<!--/n--> <!-- claim:f-track1-experiment-ecp-reference-after-responses -->percipients described it before a later-disclosed <!--n:ref_params-->10<!--/n-->-parameter reference was compared with their answers.<!-- /claim:f-track1-experiment-ecp-reference-after-responses --> <!--n:ref_exact-->7<!--/n--> of <!--n:ref_params-->10<!--/n--> parameters match exactly, but the study's own report says the counts do not show independent convergence, because blinding was compromised for <!--n:blinded_compromised_n-->2<!--/n--> of <!--n:percipient_reports-->3<!--/n--> percipients. The other ten tracks are curated archives of public material (testimony, interviews, declassified records, literature) and a methodology layer; they record claims without validating them.
 
 ## What it is not
 
@@ -32,7 +32,7 @@ The README of this repository used to be a single navigation hub with every trac
 
 ## Research team
 
-The README names six team members; roles and responsibilities are as the previous README gave them.
+The README names six team members<!-- /claim:s-uap-team-six -->; roles and responsibilities are as the previous README gave them.
 
 - *Name:* **Ovsyannikova Valeria**<br>*Role:* Director of Biomedical Research Department<br>*Responsibilities:* Reverse engineering, partial reproduction of individual device functions, subject control
 - *Name:* **Savelyev Ivan**<br>*Role:* Science Director & Editor-in-Chief of ASRP.science<br>*Responsibilities:* Scientific methodology, peer review
@@ -43,7 +43,7 @@ The README names six team members; roles and responsibilities are as the previou
 
 ### HSP group
 
-HSP group (high-sensitivity cognitive percipients) involved in object-based psychometric information acquisition protocols.
+HSP group (high-sensitivity cognitive percipients) involved in object-based psychometric information acquisition protocols.<!-- /claim:s-uap-hsp-group-definition -->
 
 Three percipients took part in the one recorded session. Their names are not given on these pages (personal data); the primary reports in the repository are linked from [Track 1](EXPERIMENT.md).
 
@@ -57,6 +57,6 @@ Three percipients took part in the one recorded session. Their names are not giv
 | Version | 3.0 (Hub structure) |
 | Last updated (README) | July 2026 |
 | Standard | ASRP RESEARCH STANDARD v2.1 |
-| History | <!--n:commits_main-->85<!--/n--> commits on `main`, from <!--n:first_commit-->2026-04-01<!--/n--> to <!--n:last_commit-->2026-07-18<!--/n-->; two archive branches are earlier snapshots ([Navigation](NAVIGATION.md#archive-branches)) |
+| History | <!--n:commits_main-->85<!--/n--> <!-- claim:s-uap-commit-history -->commits on `main`, from <!--n:first_commit-->2026-04-01<!--/n--> to <!--n:last_commit-->2026-07-18<!--/n--><!-- /claim:s-uap-commit-history -->; two archive branches are earlier snapshots ([Navigation](NAVIGATION.md#archive-branches)) |
 
 Repository visibility is public. All findings are preliminary and subject to validation.

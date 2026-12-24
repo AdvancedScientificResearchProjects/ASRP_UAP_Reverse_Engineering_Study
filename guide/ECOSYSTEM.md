@@ -20,9 +20,9 @@ Three blocks. Top: the stated commercialization loop in the README as five conne
 </details>
 </div>
 
-ASRP's UAP-reverse-engineering research is paired with an **educational program** at the **Arcanum-12 platform** ([`https://arcanum12th.education`](https://arcanum12th.education)). A dedicated **UAP reverse-engineering course** is in development — status: pending course-page confirmation. The educational program is **part of the project commercialization model**: research → repository → course → engineering-education license → bundled microelectronics + embedded-systems courses → advanced UAP reverse-engineering materials. Patron and investment income closes the loop, sustaining the research-and-publication pipeline.
+ASRP's UAP-reverse-engineering research is paired with an **educational program** at the **Arcanum-12 platform** ([`https://arcanum12th.education`](https://arcanum12th.education)). <!-- claim:s-uap-course-on-arcanum -->A dedicated **UAP reverse-engineering course** is in development — status: pending course-page confirmation.<!-- /claim:s-uap-course-on-arcanum --> The educational program is **part of the project commercialization model**: <!-- claim:s-uap-commercialization-model -->research → repository → course → engineering-education license → bundled microelectronics<!-- /claim:s-uap-commercialization-model --> + embedded-systems courses → advanced UAP reverse-engineering materials. Patron and investment income closes the loop, sustaining the research-and-publication pipeline.
 
-The companion ecosystem-marketing repository (`ASRP_ecosystem_marketing/`) documents the full ASRP commercialization architecture including Arcanum-12, GFS, ASRP.media, and the Kapusta rating substrate. This UAP-research repository contributes the **research-and-publication track** of that architecture.
+The companion ecosystem-marketing repository (`ASRP_ecosystem_marketing/`) <!-- claim:s-uap-ecosystem-marketing-repo -->documents the full ASRP commercialization architecture including Arcanum-12, GFS, ASRP.media<!-- /claim:s-uap-ecosystem-marketing-repo -->, and the Kapusta rating substrate. This UAP-research repository contributes the **research-and-publication track** of that architecture.
 
 **What this section does NOT claim**
 
@@ -31,7 +31,7 @@ The companion ecosystem-marketing repository (`ASRP_ecosystem_marketing/`) docum
 - Does **NOT** promise a specific delivery date for the course.
 - Does **NOT** assert that course completion grants any specialised authorisation.
 
-The hub never names a course repository, and no course page is linked. The loop above is a stated model, not a result; the statements about outreach in the graph are listed separately under [Evidence](EVIDENCE.md#claims-found-only-in-the-graph).
+The hub never names a course repository, and no course page is linked.<!-- /claim:s-uap-course-repo-unnamed --> <!-- claim:s-uap-loop-model-not-result -->The loop above is a stated model, not a result<!-- /claim:s-uap-loop-model-not-result -->; the statements about outreach in the graph are listed separately under [Evidence](EVIDENCE.md#claims-found-only-in-the-graph).
 
 ## Patent connection
 
@@ -44,7 +44,7 @@ The hub never names a course repository, and no course page is linked. The loop 
 |---|---|---|
 | _None yet — exploratory research_ | — | — |
 
-The graph file describes one of the sibling applications (FBHFS) as the anchor for a "UAP-adjacent oncology" frame; the README says no patent underlies this study, and the only oncology text in the corpus is speculation in a Chernobrov book extract ([Open questions](OPEN.md)).
+The graph file describes one of the sibling applications (FBHFS) as the anchor for a "UAP-adjacent oncology" frame<!-- /claim:s-uap-graph-fbhfs-oncology -->; the README says no patent underlies this study, and the only oncology text in the corpus is speculation in a Chernobrov book extract ([Open questions](OPEN.md)).
 
 ## OSF preregistration
 
@@ -67,7 +67,7 @@ No registration ID is recorded anywhere in the repository.
 
 ### Patent Portfolio (sibling studies, listed as references)
 
-The column is headed "Application": these are patent applications of sibling studies, not granted patents and not part of this study.
+The column is headed "Application": <!-- claim:s-uap-sibling-patents-applications -->these are patent applications of sibling studies, not granted patents and not part of this study<!-- /claim:s-uap-sibling-patents-applications -->.
 
 | Patent | Application | Link |
 |---|---|---|
@@ -76,7 +76,7 @@ The column is headed "Application": these are patent applications of sibling stu
 | **ASRP.drift** | KZ 413554 | [View](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
 | **GFS** | KZ 2025/1096.1 | [View](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
 
-The number written for ASRP.drift ("KZ 413554") is as the previous README gave it; it has not been checked against the filing here ([Open questions](OPEN.md)).
+The number written for ASRP.drift ("KZ 413554") is as the previous README gave it; it has not been checked against the filing here<!-- /claim:s-uap-drift-number-unchecked --> ([Open questions](OPEN.md)).
 
 ## Support
 

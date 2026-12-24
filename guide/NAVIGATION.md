@@ -58,7 +58,7 @@ ASRP_UAP_Reverse_Engineering_Study/
 ```
 <!-- /tree -->
 
-Notes. `mermaid/` (<!--n:mermaid_folders-->9<!--/n--> sub-folders, <!--n:mermaid_png-->60<!--/n--> rendered PNG) holds the Mermaid sources and renders of the archive tracks and was not in the previous README's tree. `docs/` and `hardware/` contain only placeholders. The three percipient reports in `reports/percipient_reports/` carry participant names; these pages do not name them.
+Notes. `mermaid/` (<!--n:mermaid_folders-->9<!--/n--> sub-folders, <!--n:mermaid_png-->60<!--/n--> rendered PNG) <!-- claim:s-uap-mermaid-60-png -->holds the Mermaid sources and renders of the archive tracks and was not in the previous README's tree.<!-- /claim:s-uap-mermaid-60-png --> <!-- claim:s-uap-placeholder-folders -->`docs/` and `hardware/` contain only placeholders.<!-- /claim:s-uap-placeholder-folders --> The three percipient reports in `reports/percipient_reports/` carry participant names; these pages do not name them.
 
 **Folders as the previous README described them** (its own wording and counts; the tree above has the counts computed from the files).
 
@@ -66,9 +66,9 @@ Notes. `mermaid/` (<!--n:mermaid_folders-->9<!--/n--> sub-folders, <!--n:mermaid
 - *Folder:* **`dubna-element-115-analysis/`**<br>*Described as:* Track 4; 9 rendered diagrams
 - *Folder:* **`osint-intelligence-analysis/`**<br>*Described as:* Track 5 (methodology); 4 analysis files; 4 diagrams
 - *Folder:* **`people-analysis/`**<br>*Described as:* Track 6 (11 scientists cluster); 3 analysis files (Cardillo / FBI / cluster summary); 11 per-person files; 5 diagrams; raw: YouTube transcript (public)
-- *Folder:* **`corporate-economic-analysis/`**<br>*Described as:* Track 7 (defense-prime constellation); 8 analysis files + `adversarial-osint-runs/`; 8 company profiles + index (incl. Honeywell); 2 HSP scan dossiers (depersonalized) + public scanning roster (27 entries); `theoretical-foundations/` v3 sub-archive (Morgan / Frolov / scalar-vortex literature catalog); 9 diagrams (3 v1 + 4 v3 + 2 v4)
-- *Folder:* **`uap-scientific-publications/`**<br>*Described as:* Track 9 (v4); 6 analysis files (taxonomy / peer-reviewed physics / peer-reviewed social / grey lit / govt reports / observation programs); 13 source-provenance files (Kean, Pasulka, Eghigian, Wendt-Duvall, NASA, ODNI, AARO, Hessdalen, Nimitz, Galileo, SCU + 2 cross-refs); raw Perplexity research dumps (tool output)
-- *Folder:* **`experiments/`**<br>*Described as:* Track 1 + Track 7 protocols: ECP protocol v2.0, AI protocol v3.1, corporate HSP scan protocol v1.2
+- *Folder:* **`corporate-economic-analysis/`**<br>*Described as:* Track 7 (defense-prime constellation); <!-- claim:s-uap-track7-folder-counts -->8 analysis files + `adversarial-osint-runs/`; 8 company profiles + index (incl. Honeywell)<!-- /claim:s-uap-track7-folder-counts -->; 2 HSP scan dossiers (depersonalized) + public scanning roster (27 entries); `theoretical-foundations/` v3 sub-archive (Morgan / Frolov / scalar-vortex literature catalog); 9 diagrams (3 v1 + 4 v3 + 2 v4)
+- *Folder:* **`uap-scientific-publications/`**<br>*Described as:* Track 9 (v4); 6 analysis files (taxonomy / peer-reviewed physics / peer-reviewed social / grey lit / govt reports / observation programs); <!-- claim:s-uap-track9-13-source-files -->13 source-provenance files<!-- /claim:s-uap-track9-13-source-files --> (Kean, Pasulka, Eghigian, Wendt-Duvall, NASA, ODNI, AARO, Hessdalen, Nimitz, Galileo, SCU + 2 cross-refs); raw Perplexity research dumps (tool output)
+- *Folder:* **`experiments/`**<br>*Described as:* Track 1 + Track 7 protocols: <!-- claim:s-uap-protocol-versions -->ECP protocol v2.0, AI protocol v3.1, corporate HSP scan protocol v1.2<!-- /claim:s-uap-protocol-versions -->
 - *Folder:* **`data/`**<br>*Described as:* Track 1 research data: raw input data and pipeline output
 
 ## Reading routes

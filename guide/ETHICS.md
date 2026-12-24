@@ -15,7 +15,7 @@
 - *Level:* **RESTRICTED**<br>*Access:* Core Team<br>*Marking:* RED<br>*Description:* Sensitive analysis
 - *Level:* **INTERNAL**<br>*Access:* Director Only<br>*Marking:* BLACK<br>*Description:* Director-level review only
 
-**What is withheld on these pages.** The three percipients are not named and no per-person data is shown; their matrices are redrawn as P1 to P3. The primary percipient reports and the sketch inventory carry names and personal impressions and stay in the repository; the sketches may not be reproduced outside the ECP study without consent. The per-person files of Track 6 (private persons) and the HSP scan dossiers of Track 7 (public executives, described as subjective percipient observations) are not summarised. No personal e-mail addresses appear. The FBI consolidation date and similar claims are marked as unverified where they are repeated.
+**What is withheld on these pages.** <!-- claim:s-uap-withheld-personal-data -->The three percipients are not named and no per-person data is shown<!-- /claim:s-uap-withheld-personal-data -->; their matrices are redrawn as P1 to P3. The primary percipient reports and the sketch inventory carry names and personal impressions and stay in the repository; <!-- claim:s-uap-sketch-consent -->the sketches may not be reproduced outside the ECP study without consent<!-- /claim:s-uap-sketch-consent -->. The per-person files of Track 6 (private persons) and the HSP scan dossiers of Track 7 (public executives, described as subjective percipient observations) are not summarised. No personal e-mail addresses appear. The FBI consolidation date and similar claims are marked as unverified where they are repeated.
 
 ## Support and contact
 
@@ -39,8 +39,8 @@
 
 This research operates at the boundary of known science, experimental methodologies, and non-standard perception studies. All findings are preliminary and subject to validation.
 
-**Last Updated:** July 2026
-**Version:** 3.0 (Hub structure)
+**Last Updated:** July 2026<!-- /claim:s-uap-last-updated-july-2026 --><!-- claim:s-uap-version-3 -->
+**Version:** 3.0 (Hub structure)<!-- /claim:s-uap-version-3 -->
 **Status:** ACTIVE
 
 **ASRP RESEARCH STANDARD v2.1**

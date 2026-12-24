@@ -20,7 +20,7 @@ Eight rows, left to right: topic, what is claimed, what the repository shows, a 
 </details>
 </div>
 
-The one experiment in this study gives a **descriptive overlap**, not a validation: <!--n:ref_exact-->7<!--/n--> of <!--n:ref_params-->10<!--/n--> reference parameters match, <!--n:ref_partial-->2<!--/n--> partly and <!--n:ref_miss-->1<!--/n--> not at all, while blinding was compromised for <!--n:blinded_compromised_n-->2<!--/n--> of <!--n:percipient_reports-->3<!--/n--> percipients and there is no chance baseline. The AI pipeline classifies the artifact photo as looking like a fossil: the headline 0.98 is a crop score, the full photo scores 0.89 and sits inside the range of real echinoid fossils. The ten other tracks record claims and public records; none of that is validated here. The repository's own words for the limit: the control test "neither confirms nor excludes anomalous origin"; the ECP is "a structured hypothesis-generation tool", not validation.
+The one experiment in this study gives a **descriptive overlap**, not a validation: <!--n:ref_exact-->7<!--/n--> of <!--n:ref_params-->10<!--/n--> reference parameters match, <!--n:ref_partial-->2<!--/n--> partly and <!--n:ref_miss-->1<!--/n--> not at all, while blinding was compromised for <!--n:blinded_compromised_n-->2<!--/n--> of <!--n:percipient_reports-->3<!--/n--> percipients and there is no chance baseline. The AI pipeline classifies the artifact photo as looking like a fossil: the headline 0.98 is a crop score, the full photo scores 0.89 and sits inside the range of real echinoid fossils. The ten other tracks record claims and public records; none of that is validated here. The repository's own words for the limit: the control test "neither confirms nor excludes anomalous origin"; <!-- claim:f-track1-experiment-ecp-hypothesis-generation-only -->the ECP is "a structured hypothesis-generation tool", not validation.<!-- /claim:f-track1-experiment-ecp-hypothesis-generation-only -->
 
 Every row below names the file it comes from (paths of the previous README point to the archived copy, `archive/README_2026-11-19_pre-showcase.md`, whose line numbers are the old ones).
 
@@ -29,29 +29,29 @@ Every row below names the file it comes from (paths of the previous README point
 - *Statement:* **The ECP session produced descriptive overlap counts only: <!--n:ref_exact-->7<!--/n--> exact, <!--n:ref_partial-->2<!--/n--> partial, <!--n:ref_miss-->1<!--/n--> miss of <!--n:ref_params-->10<!--/n--> reference parameters; the report itself denies independent convergence.**<br>*Source:* `analysis/ecp_validation_report.md:93`
 - *Statement:* **Blinding was compromised for 2 of 3 percipients (the same group call); future sessions must be individual.**<br>*Source:* `analysis/ecp_validation_report.md:162`
 - *Statement:* **In the AI control test the artifact is visually inside the range of echinoid fossils (n=5 similar fossils) and far above the negative controls.**<br>*Source:* `reports/ai_reports/AI-2026-04-09-control-test.md:141`
-- *Statement:* **The control test itself says the visual classifier cannot tell a fossil from a non-biological look-alike; only laboratory analysis can.**<br>*Source:* `reports/ai_reports/AI-2026-04-09-control-test.md:157`
+- *Statement:* **The control test itself says <!-- claim:f-track1-experiment-ai-control-cannot-resolve -->the visual classifier cannot tell a fossil from a non-biological look-alike; only laboratory analysis can.<!-- /claim:f-track1-experiment-ai-control-cannot-resolve -->**<br>*Source:* `reports/ai_reports/AI-2026-04-09-control-test.md:157`
 - *Statement:* **The control test neither confirms nor excludes anomalous origin.**<br>*Source:* `reports/ai_reports/AI-2026-04-09-control-test.md:241`
 - *Statement:* **A <!--n:pipeline_stages-->10<!--/n-->-stage computer-vision pipeline exists as runnable code (Grounding DINO, SAM2, DINOv2, SigLIP2, EfficientAD, CLIP, Depth-Anything) and its stage outputs are committed in data/processed.**<br>*Source:* `pipeline/run.py:45`
-- *Statement:* **OSINT method applied to the Lazar narratives: only Element 115 passes, and as standard physics (the JINR+LLNL synthesis is a published external result).**<br>*Source:* `osint-intelligence-analysis/analysis/uap-application.md:21`
-- *Statement:* **The origin taxonomy is explicitly a vocabulary, not a research finding.**<br>*Source:* `analysis/uap-taxonomy.md:130`
-- *Statement:* **Chernobrov's Russian patent application was discontinued and never granted (an external fact recorded in the archive).**<br>*Source:* `chernobrov-archive/README.md:209`
-- *Statement:* **Track 6 records public sources only and does not attribute any of the eleven cases to UAP-related activity.**<br>*Source:* `people-analysis/README.md:177`
-- *Statement:* **Track 7 does not assert that any named company performed UAP reverse engineering.**<br>*Source:* `corporate-economic-analysis/README.md:177`
+- *Statement:* **OSINT method applied to the Lazar narratives: <!-- claim:f-gershtein-osint-people-corporate-osint-lazar-narratives-fail -->only Element 115 passes, and as standard physics<!-- /claim:f-gershtein-osint-people-corporate-osint-lazar-narratives-fail --> (the JINR+LLNL synthesis is a published external result).**<br>*Source:* `osint-intelligence-analysis/analysis/uap-application.md:21`
+- *Statement:* **<!-- claim:f-track1-experiment-taxonomy-vocabulary-not-finding -->The origin taxonomy is explicitly a vocabulary, not a research finding.<!-- /claim:f-track1-experiment-taxonomy-vocabulary-not-finding -->**<br>*Source:* `analysis/uap-taxonomy.md:130`
+- *Statement:* **Chernobrov's <!-- claim:f-lazar-chernobrov-core-chernobrov-patent-discontinued -->Russian patent application was discontinued and never granted<!-- /claim:f-lazar-chernobrov-core-chernobrov-patent-discontinued --> (an external fact recorded in the archive).**<br>*Source:* `chernobrov-archive/README.md:209`
+- *Statement:* **<!-- claim:f-gershtein-osint-people-corporate-people-no-causal-claim -->Track 6 records public sources only and does not attribute any of the eleven cases to UAP-related activity.<!-- /claim:f-gershtein-osint-people-corporate-people-no-causal-claim -->**<br>*Source:* `people-analysis/README.md:177`
+- *Statement:* **<!-- claim:s-uap-track7-no-re-assertion -->Track 7 does not assert that any named company performed UAP reverse engineering.<!-- /claim:s-uap-track7-no-re-assertion -->**<br>*Source:* `corporate-economic-analysis/README.md:177`
 
 ## Claimed, not proven
 
-- *Statement:* **The artifact's function (navigation beacon, triangulation system) rests only on the Program Director's disclosed reference; no independent measurement or document is in the repository.**<br>*Source:* `analysis/ecp_validation_report.md:53`
+- *Statement:* **<!-- claim:f-track1-experiment-ecp-reference-unverified -->The artifact's function (navigation beacon, triangulation system) rests only on the Program Director's disclosed reference<!-- /claim:f-track1-experiment-ecp-reference-unverified -->; no independent measurement or document is in the repository.**<br>*Source:* `analysis/ecp_validation_report.md:53`
 - *Statement:* **'Biometal' and 'variable radioactivity' are reference statements only; no SEM, XRF or gamma report is committed.**<br>*Source:* `analysis/ecp_validation_report.md:58`
 - *Statement:* **The key AI findings table gives the biological-family confidence as 0.98; that is the score of the cropped image, while the control test scores the full photo 0.89, inside the fossil range.**<br>*Source:* `archive/README_2026-11-19_pre-showcase.md:221`
-- *Statement:* **Placing the artifact in the 'temporal' origin category rests on a single phrase from the Program Director and is a working hypothesis.**<br>*Source:* `analysis/uap-taxonomy.md:116`
-- *Statement:* **The previous README's hypothesis table labels the signal/navigation function 'Supported' although blinding was compromised for 2 of 3.**<br>*Source:* `archive/README_2026-11-19_pre-showcase.md:181`
-- *Statement:* **The 'temporal navigation' hypothesis has weak indirect support from one percipient's wording only.**<br>*Source:* `archive/README_2026-11-19_pre-showcase.md:186`
+- *Statement:* **<!-- claim:f-track1-experiment-taxonomy-temporal-placement -->Placing the artifact in the 'temporal' origin category rests on a single phrase from the Program Director and is a working hypothesis.<!-- /claim:f-track1-experiment-taxonomy-temporal-placement -->**<br>*Source:* `analysis/uap-taxonomy.md:116`
+- *Statement:* **<!-- claim:f-track1-experiment-ecp-signal-hypothesis-label -->The previous README's hypothesis table labels the signal/navigation function 'Supported' although blinding was compromised for 2 of 3.<!-- /claim:f-track1-experiment-ecp-signal-hypothesis-label -->**<br>*Source:* `archive/README_2026-11-19_pre-showcase.md:181`
+- *Statement:* **<!-- claim:f-track1-experiment-ecp-temporal-single-wording -->The 'temporal navigation' hypothesis has weak indirect support from one percipient's wording only.<!-- /claim:f-track1-experiment-ecp-temporal-single-wording -->**<br>*Source:* `archive/README_2026-11-19_pre-showcase.md:186`
 - *Statement:* **ECP is described as a hypothesis-generation tool, not validation.**<br>*Source:* `analysis/ecp_validation_report.md:180`
-- *Statement:* **Lazar's S-4 and gravity-propulsion statements remain single-witness claims with no physical material in public hands.**<br>*Source:* `analysis/uap-taxonomy.md:46`
-- *Statement:* **The fuel-supply-chain loop (Lazar, element 115, JINR/LLNL, Amentum) is a hypothesis-space mapping, not an institutional pipeline.**<br>*Source:* `archive/README_2026-11-19_pre-showcase.md:329`
-- *Statement:* **The Kazakhstan geology and UAP link is a conjecture that must become falsifiable before it is a claim.**<br>*Source:* `dubna-element-115-analysis/analysis/kazakhstan-uap-geological.md:3`
-- *Statement:* **Chernobrov's time shift of about -3 percent over 30 minutes is an archive-recorded claim, not a verified measurement.**<br>*Source:* `chernobrov-archive/README.md:207`
-- *Statement:* **The PURSUE 'Stage-9 QA' certifying 100 percent record coverage is the repository's own self-assessment.**<br>*Source:* `archive/README_2026-11-19_pre-showcase.md:378`
+- *Statement:* **Lazar's <!-- claim:s-uap-s4-single-witness -->S-4 and gravity-propulsion statements remain single-witness claims with no physical material in public hands.<!-- /claim:s-uap-s4-single-witness -->**<br>*Source:* `analysis/uap-taxonomy.md:46`
+- *Statement:* **The fuel-supply-chain loop (Lazar, element 115, JINR/LLNL, Amentum) <!-- claim:f-gershtein-osint-people-corporate-corp-fuel-loop-no-pipeline,f-lazar-chernobrov-core-lazar-fuel-chain-is-hypothesis-mapping -->is a hypothesis-space mapping, not an institutional pipeline.<!-- /claim:f-gershtein-osint-people-corporate-corp-fuel-loop-no-pipeline,f-lazar-chernobrov-core-lazar-fuel-chain-is-hypothesis-mapping -->**<br>*Source:* `archive/README_2026-11-19_pre-showcase.md:329`
+- *Statement:* **<!-- claim:f-dubna-element115-refs-kz-tests -->The Kazakhstan geology and UAP link is a conjecture that must become falsifiable before it is a claim.<!-- /claim:f-dubna-element115-refs-kz-tests -->**<br>*Source:* `dubna-element-115-analysis/analysis/kazakhstan-uap-geological.md:3`
+- *Statement:* **Chernobrov's <!-- claim:s-uap-time-shift-3pct-claim -->time shift of about -3 percent over 30 minutes is an archive-recorded claim, not a verified measurement.<!-- /claim:s-uap-time-shift-3pct-claim -->**<br>*Source:* `chernobrov-archive/README.md:207`
+- *Statement:* **<!-- claim:s-uap-pursue-qa-self-assessment -->The PURSUE 'Stage-9 QA' certifying 100 percent record coverage is the repository's own self-assessment.<!-- /claim:s-uap-pursue-qa-self-assessment -->**<br>*Source:* `archive/README_2026-11-19_pre-showcase.md:378`
 - *Statement:* **Four outreach nodes appear only in graph/uap_kumu.json: a DoE / Los Alamos 'first-reader event', Stanford, NCI SBIR and Cortical Labs; no letter, reply or date exists in the corpus.**<br>*Source:* `graph/uap_kumu.json:361`
 - *Statement:* **The graph says the FBHFS patent anchors a 'UAP-adjacent oncology' frame, while the README says no patent underlies this study.**<br>*Source:* `graph/uap_kumu.json:202`
 - *Statement:* **The research, course, license, patron-income loop is a stated model; the repository does not claim the course is live (it states: in development, pending course-page confirmation).**<br>*Source:* `archive/README_2026-11-19_pre-showcase.md:390`
@@ -73,20 +73,20 @@ The knowledge graph (`graph/uap_kumu.json`, <!--n:graph_nodes-->499<!--/n--> nod
 
 | What the graph says | Source |
 |---|---|
-| DoE / Los Alamos: 'first-reader event' on this repository after publication | `graph/uap_kumu.json:355` |
-| Stanford / Nolan Lab: 'active outreach track', admin handoff in February 2026 | `graph/uap_kumu.json:367` |
-| NCI SBIR FY26: submission, then programme-wide cancellation on 2025-10-01 | `graph/uap_kumu.json:379` |
-| Cortical Labs: 'active negotiations (2026-Q2)' | `graph/uap_kumu.json:391` |
-| Boeing: a DARPA BAA reverse-engineering line of about $40M a year, labelled illustrative | `graph/uap_kumu.json:295` |
-| 'ASRP holds DARPA BAA proposal-portal access' | `graph/uap_kumu.json:343` |
+| <!-- claim:s-uap-graph-doe-first-reader -->DoE / Los Alamos: 'first-reader event' on this repository after publication<!-- /claim:s-uap-graph-doe-first-reader --> | `graph/uap_kumu.json:355` |
+| Stanford / Nolan Lab: <!-- claim:s-uap-graph-stanford-handoff -->'active outreach track', admin handoff in February 2026<!-- /claim:s-uap-graph-stanford-handoff --> | `graph/uap_kumu.json:367` |
+| <!-- claim:s-uap-graph-nci-sbir -->NCI SBIR FY26: submission, then programme-wide cancellation on 2025-10-01<!-- /claim:s-uap-graph-nci-sbir --> | `graph/uap_kumu.json:379` |
+| <!-- claim:s-uap-graph-cortical-labs -->Cortical Labs: 'active negotiations (2026-Q2)'<!-- /claim:s-uap-graph-cortical-labs --> | `graph/uap_kumu.json:391` |
+| <!-- claim:s-uap-graph-boeing-line -->Boeing: a DARPA BAA reverse-engineering line of about $40M a year, labelled illustrative<!-- /claim:s-uap-graph-boeing-line --> | `graph/uap_kumu.json:295` |
+| <!-- claim:s-uap-graph-darpa-portal -->'ASRP holds DARPA BAA proposal-portal access'<!-- /claim:s-uap-graph-darpa-portal --> | `graph/uap_kumu.json:343` |
 
 Shown as claimed, not as shown: the names of institutions and programmes in this table are what the graph says, not what the repository documents. Outreach, access and funding statements are not carried to the front page as facts.
 
 ## Limits of the evidence
 
 - **Blinding.** One group call, sequential questioning; the first percipient had also seen the object earlier. The responses of the last two cannot be independent observations.
-- **Scoring.** The ten reference parameters were scored after the reference was disclosed; the cross comparison has a different 14-theme table with HIGH, MEDIUM and LOW levels; no chance baseline exists.
+- **Scoring.** <!-- claim:f-track1-experiment-ecp-scoring-post-hoc-no-baseline -->The ten reference parameters were scored after the reference was disclosed<!-- /claim:f-track1-experiment-ecp-scoring-post-hoc-no-baseline -->; the cross comparison has a different 14-theme table with HIGH, MEDIUM and LOW levels; no chance baseline exists.
 - **Sample.** Three percipients, one session, one object.
-- **Reference.** "Biometal" and "variable radioactivity" are statements of the Program Director; the AI result (a dark echinoid-like object) is not reconciled with them.
+- **Reference.** "Biometal" and "variable radioactivity" are statements of the Program Director; <!-- claim:f-track1-experiment-ai-biometal-vs-ai-result -->the AI result (a dark echinoid-like object) is not reconciled with them.<!-- /claim:f-track1-experiment-ai-biometal-vs-ai-result -->
 - **Controls.** Five similar fossils from mixed sources; no identical-condition photograph; one model; RGB only.
-- **Archives.** Testimony and interviews are recorded as said; the track READMEs state that claims are not imported between archives.
+- **Archives.** Testimony and interviews are recorded as said; <!-- claim:s-uap-no-cross-archive-import -->the track READMEs state that claims are not imported between archives.<!-- /claim:s-uap-no-cross-archive-import -->
