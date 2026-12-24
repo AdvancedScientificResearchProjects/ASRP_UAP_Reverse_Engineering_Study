@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1097" width="420" height="1097" role="img" aria-labelledby="t d">
+<title id="t">Обзор исследования</title>
+<desc id="d">Схема потока. Изображение артефакта UAP-FRAG-001 даёт три ветви: ИИ-анализ визуальных и материальных характеристик ведёт к гипотезам о материале и структуре; архивный и сравнительный анализ ведёт к гипотезам о контексте и происхождении; КП-сеансы перципиентов ведут к трём отчётам, сравнению ответов и валидации по референсу. Все три ветви сходятся в межконвейерном синтезе.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='1097' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ИСХОДНАЯ СХЕМА 1</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Обзор исследования</text>
+<text x='16' y='88' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Сквозная карта конвейера трека 1</text>
+<defs><marker id='m6f9bff' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<path d='M120.0,180.0 C120.0,195.0 116.5,195.0 116.5,210.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M300.0,180.0 C300.0,200.2 303.5,200.2 303.5,220.5' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M30.0,150.5 L23.0,150.5 L23.0,512.0 L214.0,512.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,542.0 C303.5,557.0 303.5,557.0 303.5,572.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,676.0 C303.5,691.0 303.5,691.0 303.5,706.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M116.5,314.0 C116.5,329.0 116.5,329.0 116.5,344.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,303.5 C303.5,323.8 303.5,323.8 303.5,344.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,747.0 C303.5,762.0 303.5,762.0 303.5,777.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M30.0,398.0 L16.0,398.0 L16.0,891.0 L27.0,891.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M390.0,398.0 L397.0,398.0 L397.0,891.0 L393.0,891.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,839.0 C303.5,854.0 210.0,854.0 210.0,869.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<rect x='30.0' y='122.0' width='360.0' height='57.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='40.0' y='149.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>UAP-FRAG-001</text>
+<text x='40.0' y='168.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>изображение артефакта</text>
+<rect x='30.0' y='213.0' width='173.0' height='100.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='239.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>ИИ-анализ</text>
+<text x='40.0' y='260.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>визуальных и</text>
+<text x='40.0' y='281.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>материальных</text>
+<text x='40.0' y='302.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>характеристик</text>
+<rect x='217.0' y='223.5' width='173.0' height='79.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='227.0' y='249.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Архивный и</text>
+<text x='227.0' y='270.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>сравнительный</text>
+<text x='227.0' y='291.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>анализ</text>
+<rect x='217.0' y='483.0' width='173.0' height='58.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='227.0' y='509.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>КП-сеансы</text>
+<text x='227.0' y='530.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>перципиентов</text>
+<rect x='217.0' y='575.0' width='173.0' height='100.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='227.0' y='601.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Три</text>
+<text x='227.0' y='622.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>зафиксированных</text>
+<text x='227.0' y='643.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>отчёта</text>
+<text x='227.0' y='664.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>перципиентов</text>
+<rect x='217.0' y='709.0' width='173.0' height='37.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='227.0' y='735.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Сравнение ответов</text>
+<rect x='30.0' y='347.0' width='173.0' height='102.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='40.0' y='373.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Гипотезы о</text>
+<text x='40.0' y='394.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>материале и</text>
+<text x='40.0' y='415.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>структуре</text>
+<path d='M45.0 428.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='54.0' y='438.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ГИПОТЕЗА</text>
+<rect x='217.0' y='347.0' width='173.0' height='102.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='227.0' y='373.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Гипотезы о</text>
+<text x='227.0' y='394.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>контексте и</text>
+<text x='227.0' y='415.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>происхождении</text>
+<path d='M232.0 428.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='241.0' y='438.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>ГИПОТЕЗА</text>
+<rect x='217.0' y='780.0' width='173.0' height='58.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='227.0' y='806.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Валидация по</text>
+<text x='227.0' y='827.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>референсу</text>
+<rect x='30.0' y='872.0' width='360.0' height='38.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40.0' y='899.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Межконвейерный синтез</text>
+<circle cx='22' cy='935.5' r='5' fill='#4ecdc4'/>
+<text x='36' y='940.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>исходный объект</text>
+<circle cx='22' cy='959.5' r='5' fill='#6f9bff'/>
+<text x='36' y='964.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>шаг анализа</text>
+<circle cx='22' cy='983.5' r='5' fill='#a78bfa'/>
+<text x='36' y='988.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>гипотеза, не результат</text>
+<circle cx='22' cy='1007.5' r='5' fill='#ffcf5c'/>
+<text x='36' y='1012.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>синтез</text>
+<text x='16' y='1039.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Перерисовано из Mermaid-источника</text>
+<text x='16' y='1058.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>charts/mermaid/root_1.mmd; прежний PNG остаётся в</text>
+<text x='16' y='1077.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>репозитории.</text>
+</svg>

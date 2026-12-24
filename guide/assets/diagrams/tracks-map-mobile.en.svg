@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1521" width="420" height="1521" role="img" aria-labelledby="t d">
+<title id="t">Eleven tracks in four kinds</title>
+<desc id="d">Eleven track cards in four kinds. Experiment (gold): Track 1, the artifact UAP-FRAG-001 with one percipient session of 3 percipients, 3 AI reports and a 10-stage vision pipeline. Archives of external material (teal): Track 2 Lazar (26 transcripts), Track 3 Chernobrov (22), Track 4 Dubna, Track 10 Gershtein (62), Track 11 PURSUE (225 records, 284 transcripts). Analysis layers (violet): Track 5 OSINT method, Track 6 people, Track 7 corporate, Track 8 synthesis. Catalog (blue): Track 9 literature. Every card ends with a state word.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='1521' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>TRACKS</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Eleven tracks in four kinds</text>
+<text x='16' y='88' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Only Track 1 is an experiment; the rest record or</text>
+<text x='16' y='108' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>analyse</text>
+<text x='16' y='142' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>KINDS</text>
+<rect x='16' y='156.0' width='14' height='14' rx='3' fill='#ffcf5c'/>
+<text x='40' y='168.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>experiment</text>
+<rect x='16' y='180.0' width='14' height='14' rx='3' fill='#4ecdc4'/>
+<text x='40' y='192.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>archive of external material</text>
+<rect x='16' y='204.0' width='14' height='14' rx='3' fill='#a78bfa'/>
+<text x='40' y='216.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>analysis layer</text>
+<rect x='16' y='228.0' width='14' height='14' rx='3' fill='#6f9bff'/>
+<text x='40' y='240.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>catalog</text>
+<rect x='16.0' y='258.0' width='388.0' height='103.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='28.0' y='287.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>1 · Artifact + ECP session</text>
+<text x='28.0' y='306.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>One object, one session of 3 percipients, 3 AI reports,</text>
+<text x='28.0' y='325.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>10 CV stages</text>
+<rect x='28.5' y='338.5' width='9' height='9' rx='1.5' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='28.5' y='338.5' width='4.5' height='9' fill='#ffcf5c'/>
+<text x='42.0' y='348.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>PRELIMINARY</text>
+<rect x='16.0' y='371.0' width='388.0' height='103.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='28.0' y='400.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2 · Bob Lazar archive</text>
+<text x='28.0' y='419.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>26 transcripts 1989-2026: S-4, element 115.</text>
+<text x='28.0' y='438.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Single-witness claims</text>
+<path d='M33.0 451.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='42.0' y='461.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>CLAIMS RECORDED</text>
+<rect x='16.0' y='484.0' width='388.0' height='103.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='28.0' y='513.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>3 · Chernobrov archive</text>
+<text x='28.0' y='532.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>22 transcripts 1988-2017: time machine, anomalous</text>
+<text x='28.0' y='551.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>zones. Recorded claims</text>
+<path d='M33.0 564.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='42.0' y='574.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>CLAIMS RECORDED</text>
+<rect x='16.0' y='597.0' width='388.0' height='103.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='28.0' y='626.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>4 · Dubna / Element 115</text>
+<text x='28.0' y='645.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>JINR interview, 9 diagrams; the 2004 synthesis is a</text>
+<text x='28.0' y='664.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>published result</text>
+<path d='M28.5 682.5 l3.5 3.5 l6 -7' fill='none' stroke='#4ecdc4' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='42.0' y='687.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>COMMITTED</text>
+<rect x='16.0' y='710.0' width='388.0' height='84.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='739.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>5 · OSINT method</text>
+<text x='28.0' y='758.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>5 pages: how to filter ordinary physics from novelty</text>
+<path d='M28.5 776.5 l3.5 3.5 l6 -7' fill='none' stroke='#a78bfa' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='42.0' y='781.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>COMMITTED</text>
+<rect x='16.0' y='804.0' width='388.0' height='103.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='833.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>6 · People analysis</text>
+<text x='28.0' y='852.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>11 public-source profiles; no cause of death, no</text>
+<text x='28.0' y='871.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>attribution</text>
+<path d='M28.5 889.5 l3.5 3.5 l6 -7' fill='none' stroke='#a78bfa' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='42.0' y='894.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>COMMITTED</text>
+<rect x='16.0' y='917.0' width='388.0' height='103.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='946.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>7 · Corporate analysis</text>
+<text x='28.0' y='965.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EG&amp;G to Amentum lineage; fuel loop is a hypothesis map,</text>
+<text x='28.0' y='984.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>not a pipeline</text>
+<path d='M33.0 997.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='42.0' y='1007.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>HYPOTHESIS MAP</text>
+<rect x='16.0' y='1030.0' width='388.0' height='103.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='1059.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>8 · Cross-archive synthesis</text>
+<text x='28.0' y='1078.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>3 pages at the repository root: overlaps, taxonomy,</text>
+<text x='28.0' y='1097.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>podcasts</text>
+<path d='M28.5 1115.5 l3.5 3.5 l6 -7' fill='none' stroke='#a78bfa' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='42.0' y='1120.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>COMMITTED</text>
+<rect x='16.0' y='1143.0' width='388.0' height='103.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='28.0' y='1172.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>9 · Literature catalog</text>
+<text x='28.0' y='1191.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>49 pages of public-source provenance; claims not</text>
+<text x='28.0' y='1210.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>validated</text>
+<path d='M28.5 1228.5 l3.5 3.5 l6 -7' fill='none' stroke='#6f9bff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='42.0' y='1233.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>COMMITTED</text>
+<rect x='16.0' y='1256.0' width='388.0' height='84.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='28.0' y='1285.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>10 · Gershtein archive</text>
+<text x='28.0' y='1304.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>62 interviews: Soviet programs, plasma, NDE</text>
+<path d='M33.0 1317.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='42.0' y='1327.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>CLAIMS RECORDED</text>
+<rect x='16.0' y='1350.0' width='388.0' height='103.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='28.0' y='1379.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>11 · PURSUE releases</text>
+<text x='28.0' y='1398.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>225 declassified records, 222 cards; claims not</text>
+<text x='28.0' y='1417.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>imported</text>
+<path d='M28.5 1435.5 l3.5 3.5 l6 -7' fill='none' stroke='#4ecdc4' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='42.0' y='1440.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>COMMITTED</text>
+<text x='16' y='1482.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Eight tracks are archives of external material; the one</text>
+<text x='16' y='1501.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>experiment is Track 1.</text>
+</svg>

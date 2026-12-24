@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1794" width="420" height="1794" role="img" aria-labelledby="t d">
+<title id="t">What is claimed and what the repository shows</title>
+<desc id="d">Eight rows, left to right: topic, what is claimed, what the repository shows, a state word. ECP session: 7 of 10 reference parameters match, descriptive only; blinding compromised for 2 of 3; no chance baseline; Reference object: Reference statements of the Program Director; no SEM, XRF or gamma report is committed; AI visual result: 0.98 is a crop score; the full photo scores 0.89, inside the fossil range; neither confirms nor excludes anomalous origin; Lab analysis: Recommended in the control-test report; no laboratory result in the repository; Archives 2, 3, 10: Testimony and interviews recorded as claims; no physical material in public hands; Outreach nodes: Only in the graph JSON; no letter, reply or date in the corpus; Patent: README: no patent filing; the oncology text is a book speculation; Course: Described as in development, pending course-page confirmation; no date, no credential</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='1794' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>CLAIMED VS SHOWN</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>What is claimed and what the</text>
+<text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>repository shows</text>
+<text x='16' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Claimed: README, reference or graph. Shown: what</text>
+<text x='16' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>the files show</text>
+<rect x='16.0' y='166.0' width='388.0' height='191.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='28.0' y='195.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>ECP session</text>
+<text x='28.0' y='218.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>CLAIMED</text>
+<text x='28.0' y='237.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Percipients identified function, system membership,</text>
+<text x='28.0' y='256.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>material</text>
+<text x='28.0' y='281.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>SHOWN IN THE REPOSITORY</text>
+<text x='28.0' y='300.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>7 of 10 reference parameters match, descriptive only;</text>
+<text x='28.0' y='319.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>blinding compromised for 2 of 3; no chance baseline</text>
+<rect x='28.5' y='334.5' width='9' height='9' rx='1.5' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='28.5' y='334.5' width='4.5' height='9' fill='#ffcf5c'/>
+<text x='42.0' y='344.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>PARTLY</text>
+<rect x='16.0' y='367.0' width='388.0' height='172.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='396.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Reference object</text>
+<text x='28.0' y='419.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>CLAIMED</text>
+<text x='28.0' y='438.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Navigation beacon, biometal, variable radioactivity</text>
+<text x='28.0' y='463.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>SHOWN IN THE REPOSITORY</text>
+<text x='28.0' y='482.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Reference statements of the Program Director; no</text>
+<text x='28.0' y='501.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>SEM, XRF or gamma report is committed</text>
+<path d='M33.0 516.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='42.0' y='526.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>CLAIMED ONLY</text>
+<rect x='16.0' y='549.0' width='388.0' height='191.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='28.0' y='578.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>AI visual result</text>
+<text x='28.0' y='601.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>CLAIMED</text>
+<text x='28.0' y='620.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Biological family, score 0.98</text>
+<text x='28.0' y='645.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>SHOWN IN THE REPOSITORY</text>
+<text x='28.0' y='664.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>0.98 is a crop score; the full photo scores 0.89, inside</text>
+<text x='28.0' y='683.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>the fossil range; neither confirms nor excludes</text>
+<text x='28.0' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>anomalous origin</text>
+<rect x='28.5' y='717.5' width='9' height='9' rx='1.5' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='28.5' y='717.5' width='4.5' height='9' fill='#ffcf5c'/>
+<text x='42.0' y='727.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>PARTLY</text>
+<rect x='16.0' y='750.0' width='388.0' height='172.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='28.0' y='779.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Lab analysis</text>
+<text x='28.0' y='802.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>CLAIMED</text>
+<text x='28.0' y='821.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Needed to settle material and radioactivity</text>
+<text x='28.0' y='846.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>SHOWN IN THE REPOSITORY</text>
+<text x='28.0' y='865.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Recommended in the control-test report; no laboratory</text>
+<text x='28.0' y='884.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>result in the repository</text>
+<path d='M28.5 899.5 l9 9 M37.5 899.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='42.0' y='909.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>ABSENT</text>
+<rect x='16.0' y='932.0' width='388.0' height='172.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='961.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Archives 2, 3, 10</text>
+<text x='28.0' y='984.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>CLAIMED</text>
+<text x='28.0' y='1003.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>S-4, gravity propulsion, time machine, Soviet programs</text>
+<text x='28.0' y='1028.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>SHOWN IN THE REPOSITORY</text>
+<text x='28.0' y='1047.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Testimony and interviews recorded as claims; no</text>
+<text x='28.0' y='1066.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>physical material in public hands</text>
+<path d='M33.0 1081.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='42.0' y='1091.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>CLAIMED ONLY</text>
+<rect x='16.0' y='1114.0' width='388.0' height='191.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='28.0' y='1143.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Outreach nodes</text>
+<text x='28.0' y='1166.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>CLAIMED</text>
+<text x='28.0' y='1185.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>DoE/LANL first reader, Stanford, NCI, Boeing,</text>
+<text x='28.0' y='1204.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Cortical Labs</text>
+<text x='28.0' y='1229.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>SHOWN IN THE REPOSITORY</text>
+<text x='28.0' y='1248.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Only in the graph JSON; no letter, reply or date in the</text>
+<text x='28.0' y='1267.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>corpus</text>
+<path d='M33.0 1282.0 l5 5 l-5 5 l-5 -5 z' fill='none' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='42.0' y='1292.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='700'>CLAIMED ONLY</text>
+<rect x='16.0' y='1315.0' width='388.0' height='191.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='28.0' y='1344.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Patent</text>
+<text x='28.0' y='1367.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>CLAIMED</text>
+<text x='28.0' y='1386.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Graph: FBHFS patent anchors a UAP-adjacent oncology</text>
+<text x='28.0' y='1405.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>frame</text>
+<text x='28.0' y='1430.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>SHOWN IN THE REPOSITORY</text>
+<text x='28.0' y='1449.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>README: no patent filing; the oncology text is a book</text>
+<text x='28.0' y='1468.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>speculation</text>
+<path d='M28.5 1483.5 l9 9 M37.5 1483.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='42.0' y='1493.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>ABSENT</text>
+<rect x='16.0' y='1516.0' width='388.0' height='172.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='28.0' y='1545.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Course</text>
+<text x='28.0' y='1568.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>CLAIMED</text>
+<text x='28.0' y='1587.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>UAP course on Arcanum-12</text>
+<text x='28.0' y='1612.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>SHOWN IN THE REPOSITORY</text>
+<text x='28.0' y='1631.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Described as in development, pending course-page</text>
+<text x='28.0' y='1650.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>confirmation; no date, no credential</text>
+<circle cx='33.0' cy='1670.0' r='4.5' fill='none' stroke='#ffa657' stroke-width='1.6' stroke-dasharray='2 2'/>
+<text x='42.0' y='1675.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>IN DEVELOPMENT</text>
+<text x='16' y='1717.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Each row names a state in words; a plan, a protocol or a</text>
+<text x='16' y='1736.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>graph node is not a result.</text>
+<text x='16' y='1755.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Sources: guide/EVIDENCE.md lists the file behind every</text>
+<text x='16' y='1774.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>row.</text>
+</svg>

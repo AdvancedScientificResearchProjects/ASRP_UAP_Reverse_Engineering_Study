@@ -62,28 +62,24 @@ Notes. `mermaid/` (<!--n:mermaid_folders-->9<!--/n--> sub-folders, <!--n:mermaid
 
 **Folders as the previous README described them** (its own wording and counts; the tree above has the counts computed from the files).
 
-| Folder | Described as |
-|---|---|
-| `analysis/` | Cross-archive synthesis (Track 8); the Track 1 cross comparison and ECP validation report also live here |
-| `dubna-element-115-analysis/` | Track 4; 9 rendered diagrams |
-| `osint-intelligence-analysis/` | Track 5 (methodology); 4 analysis files; 4 diagrams |
-| `people-analysis/` | Track 6 (11 scientists cluster); 3 analysis files (Cardillo / FBI / cluster summary); 11 per-person files; 5 diagrams; raw: YouTube transcript (public) |
-| `corporate-economic-analysis/` | Track 7 (defense-prime constellation); 8 analysis files + `adversarial-osint-runs/`; 8 company profiles + index (incl. Honeywell); 2 HSP scan dossiers (depersonalized) + public scanning roster (27 entries); `theoretical-foundations/` v3 sub-archive (Morgan / Frolov / scalar-vortex literature catalog); 9 diagrams (3 v1 + 4 v3 + 2 v4) |
-| `uap-scientific-publications/` | Track 9 (v4); 6 analysis files (taxonomy / peer-reviewed physics / peer-reviewed social / grey lit / govt reports / observation programs); 13 source-provenance files (Kean, Pasulka, Eghigian, Wendt-Duvall, NASA, ODNI, AARO, Hessdalen, Nimitz, Galileo, SCU + 2 cross-refs); raw Perplexity research dumps (tool output) |
-| `experiments/` | Track 1 + Track 7 protocols: ECP protocol v2.0, AI protocol v3.1, corporate HSP scan protocol v1.2 |
-| `data/` | Track 1 research data: raw input data and pipeline output |
+- *Folder:* **`analysis/`**<br>*Described as:* Cross-archive synthesis (Track 8); the Track 1 cross comparison and ECP validation report also live here
+- *Folder:* **`dubna-element-115-analysis/`**<br>*Described as:* Track 4; 9 rendered diagrams
+- *Folder:* **`osint-intelligence-analysis/`**<br>*Described as:* Track 5 (methodology); 4 analysis files; 4 diagrams
+- *Folder:* **`people-analysis/`**<br>*Described as:* Track 6 (11 scientists cluster); 3 analysis files (Cardillo / FBI / cluster summary); 11 per-person files; 5 diagrams; raw: YouTube transcript (public)
+- *Folder:* **`corporate-economic-analysis/`**<br>*Described as:* Track 7 (defense-prime constellation); 8 analysis files + `adversarial-osint-runs/`; 8 company profiles + index (incl. Honeywell); 2 HSP scan dossiers (depersonalized) + public scanning roster (27 entries); `theoretical-foundations/` v3 sub-archive (Morgan / Frolov / scalar-vortex literature catalog); 9 diagrams (3 v1 + 4 v3 + 2 v4)
+- *Folder:* **`uap-scientific-publications/`**<br>*Described as:* Track 9 (v4); 6 analysis files (taxonomy / peer-reviewed physics / peer-reviewed social / grey lit / govt reports / observation programs); 13 source-provenance files (Kean, Pasulka, Eghigian, Wendt-Duvall, NASA, ODNI, AARO, Hessdalen, Nimitz, Galileo, SCU + 2 cross-refs); raw Perplexity research dumps (tool output)
+- *Folder:* **`experiments/`**<br>*Described as:* Track 1 + Track 7 protocols: ECP protocol v2.0, AI protocol v3.1, corporate HSP scan protocol v1.2
+- *Folder:* **`data/`**<br>*Described as:* Track 1 research data: raw input data and pipeline output
 
 ## Reading routes
 
-| If you want | Read |
-|---|---|
-| The one experiment and its numbers | [Track 1](EXPERIMENT.md), then `analysis/ecp_validation_report.md` |
-| What is shown and what is only claimed | [Evidence](EVIDENCE.md) |
-| The AI result and why 0.98 is not the headline | [Track 1, AI results](EXPERIMENT.md#ai-and-computer-vision-results) |
-| One of the archives | [Tracks](TRACKS.md), then the track's lead file |
-| What is inconsistent or unfinished | [Open questions](OPEN.md) |
-| Privacy and what is withheld | [Ethics, IP and security](ETHICS.md) |
-| The knowledge graph | `graph/preview.html` (serve the `graph/` folder locally; see `graph/README.md`); its own numbers are stale, the JSON has <!--n:graph_nodes-->499<!--/n--> nodes and <!--n:graph_edges-->896<!--/n--> links |
+- *If you want:* **The one experiment and its numbers**<br>*Read:* [Track 1](EXPERIMENT.md), then `analysis/ecp_validation_report.md`
+- *If you want:* **What is shown and what is only claimed**<br>*Read:* [Evidence](EVIDENCE.md)
+- *If you want:* **The AI result and why 0.98 is not the headline**<br>*Read:* [Track 1, AI results](EXPERIMENT.md#ai-and-computer-vision-results)
+- *If you want:* **One of the archives**<br>*Read:* [Tracks](TRACKS.md), then the track's lead file
+- *If you want:* **What is inconsistent or unfinished**<br>*Read:* [Open questions](OPEN.md)
+- *If you want:* **Privacy and what is withheld**<br>*Read:* [Ethics, IP and security](ETHICS.md)
+- *If you want:* **The knowledge graph**<br>*Read:* `graph/preview.html` (serve the `graph/` folder locally; see `graph/README.md`); its own numbers are stale, the JSON has <!--n:graph_nodes-->499<!--/n--> nodes and <!--n:graph_edges-->896<!--/n--> links
 
 ## Archive branches
 

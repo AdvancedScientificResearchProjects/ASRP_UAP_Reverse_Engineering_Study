@@ -34,14 +34,12 @@ The README of this repository used to be a single navigation hub with every trac
 
 The README names six team members; roles and responsibilities are as the previous README gave them.
 
-| Name | Role | Responsibilities |
-|---|---|---|
-| **Ovsyannikova Valeria** | Director of Biomedical Research Department | Reverse engineering, partial reproduction of individual device functions, subject control |
-| **Savelyev Ivan** | Science Director & Editor-in-Chief of ASRP.science | Scientific methodology, peer review |
-| **Kapustin Mykhailo** | CTO & Director of AI and IT Department | AI infrastructure, IT systems |
-| **Zmiienko Kyryl** | Chief AI Engineer | AI analysis, data validation, ECP protocol design |
-| **Ovsyannikov Alexandr** | IT Specialist | IT support |
-| **Banchenko Denis** | Program Director, Author of Research Methodology & Technology | Project coordination, methodology design |
+- *Name:* **Ovsyannikova Valeria**<br>*Role:* Director of Biomedical Research Department<br>*Responsibilities:* Reverse engineering, partial reproduction of individual device functions, subject control
+- *Name:* **Savelyev Ivan**<br>*Role:* Science Director & Editor-in-Chief of ASRP.science<br>*Responsibilities:* Scientific methodology, peer review
+- *Name:* **Kapustin Mykhailo**<br>*Role:* CTO & Director of AI and IT Department<br>*Responsibilities:* AI infrastructure, IT systems
+- *Name:* **Zmiienko Kyryl**<br>*Role:* Chief AI Engineer<br>*Responsibilities:* AI analysis, data validation, ECP protocol design
+- *Name:* **Ovsyannikov Alexandr**<br>*Role:* IT Specialist<br>*Responsibilities:* IT support
+- *Name:* **Banchenko Denis**<br>*Role:* Program Director, Author of Research Methodology & Technology<br>*Responsibilities:* Project coordination, methodology design
 
 ### HSP group
 

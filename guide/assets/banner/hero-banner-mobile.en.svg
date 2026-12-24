@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 679" width="420" height="679" role="img" aria-labelledby="t d">
+<title id="t">UAP Reverse Engineering</title>
+<desc id="d">Generated illustration, not a screenshot. A central hub with 11 numbered dots for the 11 tracks: gold for the one experiment (Track 1), teal for archives of external material, violet for analysis layers, blue for the literature catalog. Title, and three figures computed from the repository: 11 tracks and 1517 files, one percipient session with 3 percipients, blinding compromised for 2 of 3.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='679' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>PUBLIC · EXPLORATORY · FINDINGS PRELIMINARY</text>
+<path d='M210.0,68.0 L263.0,83.6 L299.1,125.3 L307.0,179.9 L284.1,230.2 L237.6,260.0 L182.4,260.0 L135.9,230.2 L113.0,179.9 L120.9,125.3 L157.0,83.6 Z' fill='none' stroke='#2a3b78' stroke-opacity='0.5'/>
+<line x1='210.0' y1='166.0' x2='210.0' y2='68.0' stroke='#ffcf5c' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='2.2s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='166.0' x2='263.0' y2='83.6' stroke='#4ecdc4' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='2.4s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='166.0' x2='299.1' y2='125.3' stroke='#4ecdc4' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='2.6s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='166.0' x2='307.0' y2='179.9' stroke='#4ecdc4' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='2.8s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='166.0' x2='284.1' y2='230.2' stroke='#a78bfa' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='3.0s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='166.0' x2='237.6' y2='260.0' stroke='#a78bfa' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='3.2s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='166.0' x2='182.4' y2='260.0' stroke='#a78bfa' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='3.4s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='166.0' x2='135.9' y2='230.2' stroke='#a78bfa' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='3.6s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='166.0' x2='113.0' y2='179.9' stroke='#6f9bff' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='3.8s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='166.0' x2='120.9' y2='125.3' stroke='#4ecdc4' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='4.0s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='166.0' x2='157.0' y2='83.6' stroke='#4ecdc4' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='4.2s' repeatCount='indefinite'/></line>
+<circle cx='210.0' cy='166.0' r='36' fill='#0b1430' stroke='#4ecdc4' stroke-width='2' filter='url(#glow)'/>
+<text x='210.0' y='172.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='middle' font-weight='800' letter-spacing='1'>UAP</text>
+<circle cx='210.0' cy='68.0' r='15' fill='#070b18' stroke='#ffcf5c' stroke-width='2.4'/>
+<text x='210.0' y='73.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>1</text>
+<circle cx='263.0' cy='83.6' r='15' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
+<text x='263.0' y='88.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>2</text>
+<circle cx='299.1' cy='125.3' r='15' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
+<text x='299.1' y='130.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>3</text>
+<circle cx='307.0' cy='179.9' r='15' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
+<text x='307.0' y='184.9' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>4</text>
+<circle cx='284.1' cy='230.2' r='15' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
+<text x='284.1' y='235.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>5</text>
+<circle cx='237.6' cy='260.0' r='15' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
+<text x='237.6' y='265.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>6</text>
+<circle cx='182.4' cy='260.0' r='15' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
+<text x='182.4' y='265.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>7</text>
+<circle cx='135.9' cy='230.2' r='15' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
+<text x='135.9' y='235.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>8</text>
+<circle cx='113.0' cy='179.9' r='15' fill='#070b18' stroke='#6f9bff' stroke-width='2.4'/>
+<text x='113.0' y='184.9' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>9</text>
+<circle cx='120.9' cy='125.3' r='15' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
+<text x='120.9' y='130.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>10</text>
+<circle cx='157.0' cy='83.6' r='15' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
+<text x='157.0' y='88.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>11</text>
+<text x='16' y='314' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>REVERSE ENGINEERING HUB</text>
+<text x='16' y='356' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='32' fill='#e6ecff' text-anchor='start' font-weight='800'>UAP Reverse</text>
+<text x='16' y='396' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='32' fill='#e6ecff' text-anchor='start' font-weight='800'>Engineering</text>
+<text x='16' y='430' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>One small experiment, ten archives and</text>
+<text x='16' y='454' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>layers: what is recorded, what is only</text>
+<text x='16' y='478' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>claimed</text>
+<rect x='16' y='508.0' width='192.1' height='36' rx='18' fill='#202434' stroke='#ffcf5c'/>
+<text x='28.0' y='531.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>11 tracks · 1517 files</text>
+<rect x='16' y='552.0' width='206.2' height='36' rx='18' fill='#12243c' stroke='#4ecdc4'/>
+<text x='28.0' y='575.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>1 session · 3 percipients</text>
+<rect x='16' y='596.0' width='189.4' height='36' rx='18' fill='#202133' stroke='#ffa657'/>
+<text x='28.0' y='619.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>blinding broken: 2 of 3</text>
+<text x='16' y='659.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>gold experiment · teal archive · violet analysis · blue catalog</text>
+</svg>

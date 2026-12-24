@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1616" width="420" height="1616" role="img" aria-labelledby="t d">
+<title id="t">OSINT validation pipeline</title>
+<desc id="d">Method scheme, top to bottom. Seven steps in a chain: parameter isolation, threshold search, temporal structure, multi-channel verification, scaling, modelling, hypothesis crash-test. They lead to a gate of five acceptance criteria: reproducible, has threshold, has signature, scales, does not fit the existing model. If all five hold the outcome is a new physical regime. The gate also rejects three failure modes: a single strange signal, ignored noise and artifacts, mixed processes.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='1616' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>TRACK 5 DIAGRAM</text>
+<text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>OSINT validation pipeline</text>
+<text x='16' y='88' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Seven steps, five acceptance criteria, three failure</text>
+<text x='16' y='108' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>modes</text>
+<defs><marker id='m6f9bff' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<path d='M204.0,201.5 L214.0,201.5' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,251.5 C303.5,276.5 116.5,276.5 116.5,301.5' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M204.0,354.5 L214.0,354.5' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,415.0 C303.5,430.0 116.5,430.0 116.5,445.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M204.0,497.0 L214.0,497.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M303.5,547.0 C303.5,562.0 210.0,562.0 210.0,577.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M210.0,700.0 C210.0,715.0 210.0,715.0 210.0,730.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M166.8,815.0 C166.8,830.0 116.5,830.0 116.5,845.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M253.2,815.0 C253.2,830.0 303.5,830.0 303.5,845.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M123.5,773.5 L23.0,773.5 L23.0,972.0 L27.0,972.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M296.5,773.5 L397.0,773.5 L397.0,972.0 L393.0,972.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M123.5,773.5 L23.0,773.5 L23.0,1076.5 L120.5,1076.5' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M30.0,878.0 L16.0,878.0 L16.0,1181.0 L120.5,1181.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M390.0,878.0 L404.0,878.0 L404.0,1181.0 L299.5,1181.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M30.0,972.0 L16.0,972.0 L16.0,1181.0 L120.5,1181.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M390.0,972.0 L404.0,972.0 L404.0,1181.0 L299.5,1181.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<path d='M210.0,1118.0 C210.0,1133.0 210.0,1133.0 210.0,1148.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)' stroke-opacity='0.9'></path>
+<defs><marker id='mffa657' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffa657'/></marker></defs>
+<path d='M123.5,773.5 L9.0,773.5 L9.0,1285.5 L27.0,1285.5' fill='none' stroke='#ffa657' stroke-width='2.6' stroke-dasharray='7 6' marker-end='url(#mffa657)' stroke-opacity='0.9'></path>
+<path d='M296.5,773.5 L411.0,773.5 L411.0,1285.5 L393.0,1285.5' fill='none' stroke='#ffa657' stroke-width='2.6' stroke-dasharray='7 6' marker-end='url(#mffa657)' stroke-opacity='0.9'></path>
+<path d='M123.5,773.5 L9.0,773.5 L9.0,1390.0 L120.5,1390.0' fill='none' stroke='#ffa657' stroke-width='2.6' stroke-dasharray='7 6' marker-end='url(#mffa657)' stroke-opacity='0.9'></path>
+<rect x='30.0' y='142.0' width='173.0' height='119.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='168.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>1. Parameter</text>
+<text x='40.0' y='189.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>isolation</text>
+<text x='40.0' y='208.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>change one variable at</text>
+<text x='40.0' y='227.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>a time</text>
+<rect x='41.5' y='241.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='250.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>STEP</text>
+<rect x='217.0' y='152.5' width='173.0' height='98.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='227.0' y='178.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>2. Threshold search</text>
+<text x='227.0' y='197.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>sharp transition at</text>
+<text x='227.0' y='216.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>specific value?</text>
+<rect x='228.5' y='231.0' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='241.0' y='239.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>STEP</text>
+<rect x='30.0' y='304.5' width='173.0' height='100.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='330.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>3. Temporal</text>
+<text x='40.0' y='351.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>structure</text>
+<text x='40.0' y='370.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>stable signature?</text>
+<rect x='41.5' y='385.0' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='393.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>STEP</text>
+<rect x='217.0' y='295.0' width='173.0' height='119.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='227.0' y='321.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>4. Multi-channel</text>
+<text x='227.0' y='342.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>verification</text>
+<text x='227.0' y='361.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EM, optics, current,</text>
+<text x='227.0' y='380.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>mechanics</text>
+<rect x='228.5' y='394.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='241.0' y='403.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>STEP</text>
+<rect x='30.0' y='448.0' width='173.0' height='98.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='40.0' y='474.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>5. Scaling</text>
+<text x='40.0' y='493.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>structure preserved</text>
+<text x='40.0' y='512.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>as energy/size grows?</text>
+<rect x='41.5' y='526.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='54.0' y='535.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>STEP</text>
+<rect x='217.0' y='448.0' width='173.0' height='98.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='227.0' y='474.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>6. Modelling</text>
+<text x='227.0' y='493.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>plasma / EM /</text>
+<text x='227.0' y='512.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>nonlinear dynamics</text>
+<rect x='228.5' y='526.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='241.0' y='535.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>STEP</text>
+<rect x='123.5' y='580.0' width='173.0' height='119.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='133.5' y='606.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>7. Hypothesis</text>
+<text x='133.5' y='627.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>crash-test</text>
+<text x='133.5' y='646.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>change medium /</text>
+<text x='133.5' y='665.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>material / frequency</text>
+<rect x='135.0' y='679.5' width='7' height='7' rx='1' fill='#6f9bff'/>
+<text x='147.5' y='688.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='700'>STEP</text>
+<rect x='123.5' y='733.0' width='173.0' height='81.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='133.5' y='759.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>5 acceptance</text>
+<text x='133.5' y='780.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>criteria gate</text>
+<rect x='135.0' y='794.5' width='7' height='7' rx='1' fill='#ffcf5c'/>
+<text x='147.5' y='803.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>GATE</text>
+<rect x='30.0' y='848.0' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='40.0' y='874.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Reproducible</text>
+<path d='M40.5 892.5 l3.5 3.5 l6 -7' fill='none' stroke='#34d399' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='54.0' y='897.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>PASSES</text>
+<rect x='217.0' y='848.0' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='227.0' y='874.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Has threshold</text>
+<path d='M227.5 892.5 l3.5 3.5 l6 -7' fill='none' stroke='#34d399' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='241.0' y='897.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>PASSES</text>
+<rect x='30.0' y='942.0' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='40.0' y='968.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Has signature</text>
+<path d='M40.5 986.5 l3.5 3.5 l6 -7' fill='none' stroke='#34d399' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='54.0' y='991.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>PASSES</text>
+<rect x='217.0' y='942.0' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='227.0' y='968.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Scales</text>
+<path d='M227.5 986.5 l3.5 3.5 l6 -7' fill='none' stroke='#34d399' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='241.0' y='991.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>PASSES</text>
+<rect x='123.5' y='1036.0' width='173.0' height='81.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='133.5' y='1062.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Does NOT fit</text>
+<text x='133.5' y='1083.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>existing model</text>
+<path d='M134.0 1101.5 l3.5 3.5 l6 -7' fill='none' stroke='#34d399' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='147.5' y='1106.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>PASSES</text>
+<rect x='123.5' y='1151.0' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='133.5' y='1177.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>New physical regime</text>
+<path d='M134.0 1195.5 l3.5 3.5 l6 -7' fill='none' stroke='#34d399' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='147.5' y='1200.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='700'>OUTCOME</text>
+<rect x='30.0' y='1245.0' width='173.0' height='81.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='40.0' y='1271.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Single strange</text>
+<text x='40.0' y='1292.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>signal</text>
+<path d='M40.5 1305.5 l9 9 M49.5 1305.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='54.0' y='1315.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>FAILURE MODE</text>
+<rect x='217.0' y='1245.0' width='173.0' height='81.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='227.0' y='1271.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Ignored</text>
+<text x='227.0' y='1292.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>noise/artifacts</text>
+<path d='M227.5 1305.5 l9 9 M236.5 1305.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='241.0' y='1315.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>FAILURE MODE</text>
+<rect x='123.5' y='1360.0' width='173.0' height='60.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='133.5' y='1386.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Mixed processes</text>
+<path d='M134.0 1399.5 l9 9 M143.0 1399.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='147.5' y='1409.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='700'>FAILURE MODE</text>
+<line x1='16' y1='1445.5' x2='52' y2='1445.5' stroke='#6f9bff' stroke-width='2'/><path d='M50 1440.5 l9 5 l-9 5 z' fill='#6f9bff'/>
+<text x='66' y='1450.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>sequence</text>
+<line x1='16' y1='1469.5' x2='52' y2='1469.5' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6'/><path d='M50 1464.5 l9 5 l-9 5 z' fill='#ffa657'/>
+<text x='66' y='1474.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>what the gate rejects</text>
+<text x='16' y='1501.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Redrawn from</text>
+<text x='16' y='1520.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>osint-intelligence-analysis/diagrams/validation_</text>
+<text x='16' y='1539.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>pipeline.mmd; the previous PNG render stays in the</text>
+<text x='16' y='1558.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>repository.</text>
+<text x='16' y='1577.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>A scheme of the track's method, not a result: the picture</text>
+<text x='16' y='1596.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>does not say that any case has passed the gate.</text>
+</svg>

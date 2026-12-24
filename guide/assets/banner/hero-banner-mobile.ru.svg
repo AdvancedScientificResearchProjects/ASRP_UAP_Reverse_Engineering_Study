@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 718" width="420" height="718" role="img" aria-labelledby="t d">
+<title id="t">Реверс-инжиниринг НАЯ</title>
+<desc id="d">Сгенерированная иллюстрация, не скриншот. Центральный узел и 11 пронумерованных точек по числу треков: золотая для единственного эксперимента (трек 1), бирюзовые для архивов внешнего материала, фиолетовые для слоёв анализа, синяя для каталога литературы. Заголовок и три числа, посчитанные по репозиторию: 11 треков и 1517 файлов, один сеанс с 3 перципиентами, ослепление нарушено у 2 из 3.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='420' height='718' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>ПУБЛИЧНО · ПОИСКОВОЕ · ВЫВОДЫ</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>ПРЕДВАРИТЕЛЬНЫЕ</text>
+<path d='M210.0,88.0 L263.0,103.6 L299.1,145.3 L307.0,199.9 L284.1,250.2 L237.6,280.0 L182.4,280.0 L135.9,250.2 L113.0,199.9 L120.9,145.3 L157.0,103.6 Z' fill='none' stroke='#2a3b78' stroke-opacity='0.5'/>
+<line x1='210.0' y1='186.0' x2='210.0' y2='88.0' stroke='#ffcf5c' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='2.2s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='186.0' x2='263.0' y2='103.6' stroke='#4ecdc4' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='2.4s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='186.0' x2='299.1' y2='145.3' stroke='#4ecdc4' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='2.6s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='186.0' x2='307.0' y2='199.9' stroke='#4ecdc4' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='2.8s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='186.0' x2='284.1' y2='250.2' stroke='#a78bfa' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='3.0s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='186.0' x2='237.6' y2='280.0' stroke='#a78bfa' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='3.2s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='186.0' x2='182.4' y2='280.0' stroke='#a78bfa' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='3.4s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='186.0' x2='135.9' y2='250.2' stroke='#a78bfa' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='3.6s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='186.0' x2='113.0' y2='199.9' stroke='#6f9bff' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='3.8s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='186.0' x2='120.9' y2='145.3' stroke='#4ecdc4' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='4.0s' repeatCount='indefinite'/></line>
+<line x1='210.0' y1='186.0' x2='157.0' y2='103.6' stroke='#4ecdc4' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='4.2s' repeatCount='indefinite'/></line>
+<circle cx='210.0' cy='186.0' r='36' fill='#0b1430' stroke='#4ecdc4' stroke-width='2' filter='url(#glow)'/>
+<text x='210.0' y='192.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='middle' font-weight='800' letter-spacing='1'>UAP</text>
+<circle cx='210.0' cy='88.0' r='15' fill='#070b18' stroke='#ffcf5c' stroke-width='2.4'/>
+<text x='210.0' y='93.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>1</text>
+<circle cx='263.0' cy='103.6' r='15' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
+<text x='263.0' y='108.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>2</text>
+<circle cx='299.1' cy='145.3' r='15' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
+<text x='299.1' y='150.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>3</text>
+<circle cx='307.0' cy='199.9' r='15' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
+<text x='307.0' y='204.9' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>4</text>
+<circle cx='284.1' cy='250.2' r='15' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
+<text x='284.1' y='255.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>5</text>
+<circle cx='237.6' cy='280.0' r='15' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
+<text x='237.6' y='285.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>6</text>
+<circle cx='182.4' cy='280.0' r='15' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
+<text x='182.4' y='285.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>7</text>
+<circle cx='135.9' cy='250.2' r='15' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
+<text x='135.9' y='255.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>8</text>
+<circle cx='113.0' cy='199.9' r='15' fill='#070b18' stroke='#6f9bff' stroke-width='2.4'/>
+<text x='113.0' y='204.9' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>9</text>
+<circle cx='120.9' cy='145.3' r='15' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
+<text x='120.9' y='150.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>10</text>
+<circle cx='157.0' cy='103.6' r='15' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
+<text x='157.0' y='108.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>11</text>
+<text x='16' y='334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ХАБ РЕВЕРС-ИНЖИНИРИНГА</text>
+<text x='16' y='376' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='32' fill='#e6ecff' text-anchor='start' font-weight='800'>Реверс-инжиниринг</text>
+<text x='16' y='416' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='32' fill='#e6ecff' text-anchor='start' font-weight='800'>НАЯ</text>
+<text x='16' y='450' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Один небольшой эксперимент, десять</text>
+<text x='16' y='474' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>архивов и слоёв: что записано и что только</text>
+<text x='16' y='498' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>заявлено</text>
+<rect x='16' y='528.0' width='215.4' height='36' rx='18' fill='#202434' stroke='#ffcf5c'/>
+<text x='28.0' y='551.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>11 треков · 1517 файлов</text>
+<rect x='16' y='572.0' width='210.7' height='36' rx='18' fill='#12243c' stroke='#4ecdc4'/>
+<text x='28.0' y='595.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>1 сеанс · 3 перципиента</text>
+<rect x='16' y='616.0' width='251.1' height='36' rx='18' fill='#202133' stroke='#ffa657'/>
+<text x='28.0' y='639.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>ослепление: 2 из 3 нарушено</text>
+<text x='16' y='679.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>золото эксперимент · бирюза архив · фиолет анализ ·</text>
+<text x='16' y='698.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>синий каталог</text>
+</svg>
