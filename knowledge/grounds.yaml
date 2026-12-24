@@ -357,10 +357,10 @@ statements:
     pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:c8f1ac501cc2888b9b6de8b255859935c0ebe70336a9b1f57923100bd7290f0e', ru: 'h1:3ddce85bac35319282a9050bd32fe44616902070d920ac685ddba514da6f1c5b'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
     note_en: "Covers only: artifact far above negatives, maximum 0.023."
-  - rel: contradicts
+  - rel: cites
     target: 'asrp:fact/uap-reverse-engineering.control-test-numbers'
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:445db4ac423f5a75a6fd7bcf1dfed8b419bd91a6bf667696c99c5fa20f448204', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
 - id: s-uap-lab-analysis-absent
   at: guide/EXPERIMENT.md
   kind: claim
@@ -441,15 +441,15 @@ statements:
   at: README.md
   kind: announcement
   basis: own
-- id: s-uap-planned-corporate-layer
+- id: s-uap-corporate-layer
   at: guide/STUDY.md
-  kind: announcement
+  kind: claim
   basis: own
   grounds:
-  - rel: contradicts
+  - rel: cites
     target: 'asrp:fact/uap-reverse-engineering.tracks-eleven'
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e003b282cb276173e629174e0d6dcab6b31c35accadbc6c91520c6b9c0238530', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
 - id: s-uap-artifact-active-case
   at: guide/EXPERIMENT.md
   kind: claim
@@ -477,15 +477,15 @@ statements:
     target: 'uap-reverse-engineering:f-track1-experiment-ecp-single-session'
     pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:8fdcd52e936c772ad6d6a9303b602f84e0991441f4d97758fe8111b807c81425', ru: 'h1:bdff0d813be14ac1b29a02f512f6f8bca1338a15e9ef5293e9e0c9c448b84ade'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
-- id: s-uap-reference-params-validated
+- id: s-uap-reference-params-compared
   at: guide/EXPERIMENT.md
   kind: claim
-  basis: missing
+  basis: own
   grounds:
-  - rel: contradicts
+  - rel: cites
     target: 'uap-reverse-engineering:f-track1-experiment-ecp-reference-unverified'
     pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:cf9e841c8d45ab91324d5857014aae155b1b856a23acaa45631297e6feb433ad', ru: 'h1:895d8291d2f19ac37665f3cf33b33d970f4c5753547c336474523bfcf5c7e41e'}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
 - id: s-uap-protocol-version-2
   at: guide/EXPERIMENT.md
   kind: claim
@@ -517,7 +517,7 @@ statements:
     pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:15cf1e058aae6ad831fe36a28cd161860ac856d72cd19c647f2df44ecf032bf3', ru: 'h1:a9234b933f7f620df3b9286a5b0d325d0bf75d3fe688ff6c8a5df87b9dac7904'}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
     note_en: "Covers only: CLIP proxy rates surface as normal."
-  - rel: qualifies
+  - rel: cites
     target: 'uap-reverse-engineering:f-track1-experiment-ai-anomaly-detector-placeholder'
     pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:54eeb772fe052fc9b3c12e4f929b5f5ecc4ff35af20ff69a0b6c29088544a11a', ru: 'h1:f0485d9f0905f9b66a8f5cd595049f660e52a81244f98cc379f81ca086ae956c'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}

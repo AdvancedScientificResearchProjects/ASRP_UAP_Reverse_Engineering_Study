@@ -12,7 +12,7 @@
 
 This repository is a **Reverse Engineering Hub** — a multi-track research program coordinating several parallel investigations into UAP-class phenomena. The hub organizes primary observational archives, methodology layers, and cross-archive synthesis into a single navigable structure.
 
-The artifact investigation around fragment **UAP-FRAG-001** (3-pipeline study: AI / archival / Extended Cognitive Perception) is **one** of these tracks — Track 1. It runs in parallel with historical archives (Bob Lazar, Vadim Chernobrov, Dubna / Element 115), a methodology layer (OSINT + Intelligence Analysis), a people-analysis cluster (the 11 scientists case consolidated by the FBI on 2026-04-19), <!-- claim:s-uap-planned-corporate-layer -->a planned corporate / economic analysis layer<!-- /claim:s-uap-planned-corporate-layer -->, and the root-level cross-archive synthesis.
+The artifact investigation around fragment **UAP-FRAG-001** (3-pipeline study: AI / archival / Extended Cognitive Perception) is **one** of these tracks — Track 1. It runs in parallel with historical archives (Bob Lazar, Vadim Chernobrov, Dubna / Element 115), a methodology layer (OSINT + Intelligence Analysis), a people-analysis cluster (the 11 scientists case consolidated by the FBI on 2026-04-19), <!-- claim:s-uap-corporate-layer -->a corporate / economic analysis layer<!-- /claim:s-uap-corporate-layer -->, and the root-level cross-archive synthesis.
 
 *Reading note.* <!-- claim:f-track1-experiment-fbi-date-single-recap -->The FBI consolidation date (2026-04-19) is repeated in the repository from a single-author YouTube recap; treat it as unverified<!-- /claim:f-track1-experiment-fbi-date-single-recap --> here ([Open questions](OPEN.md)).
 

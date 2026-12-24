@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 789" width="420" height="789" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 808" width="420" height="808" role="img" aria-labelledby="t d">
 <title id="t">AI pipeline summary</title>
 <desc id="d">Flow diagram, left to right. The input photo is segmented (IoU 0.977). The segment goes to three methods: SigLIP2 (coral or sea urchin fossil, 0.98 sigmoid), EfficientAD (no surface anomalies) and Depth Anything (relative depth map). SigLIP2 feeds the LLM visual step (Cidaridae match), which leads to the box cross-method convergence, AI plus ECP: coral-like.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='420' height='789' rx='18' fill='url(#bg)'/>
+<rect width='420' height='808' rx='18' fill='url(#bg)'/>
 
 <text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ORIGINAL FIGURE 4</text>
 <text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>AI pipeline summary</text>
@@ -53,5 +53,6 @@
 <text x='16' y='712.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>The 0.98 is a score on the cropped photo; the full photo</text>
 <text x='16' y='731.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>scores 0.89 in the control test (see the AI control</text>
 <text x='16' y='750.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>figure). The convergence box is the original figure's claim;</text>
-<text x='16' y='769.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>blinding was compromised for 2 of 3 percipients.</text>
+<text x='16' y='769.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>blinding was compromised for 2 of 3 percipients. The</text>
+<text x='16' y='788.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EfficientAD step is not a calibrated test.</text>
 </svg>
