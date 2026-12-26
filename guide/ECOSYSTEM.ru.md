@@ -61,9 +61,9 @@
 
 - *Репозиторий:* **Исследование плазмы крови** (Hyperbolic Field Blood Plasma Study)<br>*Направление:* Свёртываемость плазмы<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
 - *Репозиторий:* **Сельскохозяйственное исследование** (Hyperbolic Field Agricultural Study)<br>*Направление:* Рост растений и семян<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
-- *Репозиторий:* **Исследование кристаллов DAAT** (Hyperbolic Field DAAT Crystal Study)<br>*Направление:* Взаимодействие кристалл-человек<br>*Ссылка:* закрытый репозиторий, ещё не опубликован
+- *Репозиторий:* **Исследование кристаллов DAAT** (Hyperbolic Field DAAT Crystal Study)<br>*Направление:* Взаимодействие кристалл-человек<br>*Ссылка:* ещё не опубликовано, открытой страницы нет
 - *Репозиторий:* **Исследование дрожжей Saccharomyces** (Hyperbolic Field Saccharomyces Study)<br>*Направление:* Ферментация дрожжей<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study)
-- *Репозиторий:* **ASRP.art**<br>*Направление:* Искусство и сознание<br>*Ссылка:* закрытый репозиторий, ещё не опубликован
+- *Репозиторий:* **ASRP.art**<br>*Направление:* Искусство и сознание<br>*Ссылка:* ещё не опубликовано, открытой страницы нет
 
 ### Патентный портфель (родственные исследования, ссылки)
 

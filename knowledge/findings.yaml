@@ -6263,11 +6263,10 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
     signed_by: []
     spot_checked: 'no'
-    notes: Text updated on 2026-12-26 after the page or the source changed; not yet verified again by another run.
   external: 'no'
   as_of: '2026-12-26'
   checked: '2026-12-26'
@@ -6307,11 +6306,10 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0202
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
     signed_by: []
     spot_checked: 'no'
-    notes: Text updated on 2026-12-26 after the page or the source changed; not yet verified again by another run.
   external: 'no'
   as_of: '2026-12-26'
   checked: '2026-12-26'
@@ -8076,17 +8074,16 @@ findings:
   alternatives_ru:
   - Список может быть неполным; исследование не утверждает, что других пробелов нет.
   assumptions_en:
-  - The gaps are stated as of 20 November 2026.
+  - The gaps are stated as of 20 November 2026; the AARO report was read and taken off the list on 26 December 2026.
   assumptions_ru:
-  - Пробелы указаны на 20 ноября 2026 г.
+  - Пробелы указаны на 20 ноября 2026 г.; отчёт AARO прочитан и убран из списка 26 декабря 2026 г.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0901
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
     signed_by: []
     spot_checked: 'no'
-    notes: Text updated on 2026-12-26 after the page or the source changed; not yet verified again by another run.
   external: 'no'
   as_of: '2026-12-26'
   checked: '2026-12-26'
@@ -22997,8 +22994,8 @@ findings:
     которые называют три из них, не подтверждены документом, поэтому это заявлено, но не показано.
   type: observation
   polarity: negative
-  scope_en: graph/uap_kumu.json, as reported by the guide; the JSON was not read in this part.
-  scope_ru: graph/uap_kumu.json, как сообщает руководство; сам JSON в этой части не читали.
+  scope_en: graph/uap_kumu.json, as reported by the guide; the four nodes were read in the JSON on 2026-12-26.
+  scope_ru: graph/uap_kumu.json, как сообщает руководство; сами четыре узла в JSON прочитаны 2026-12-26.
   record_status: stated
   evidence_level: E0
   design: n/a
@@ -23009,11 +23006,11 @@ findings:
       in the repository, and no document supports the dates in the table below.'
     relation: supports
   - source: guide-evidence
-    locator: guide/EVIDENCE.md:53
+    locator: guide/EVIDENCE.md:55
     quote: 'Four outreach nodes appear only in graph/uap_kumu.json:'
     relation: supports
   - source: readme-en
-    locator: README.md:48
+    locator: README.md:54
     quote: Outreach to DoE/LANL, Stanford, NCI and Boeing appears only as nodes of the knowledge graph
       (claimed, not shown)
     relation: supports
@@ -23032,11 +23029,10 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-uap-reverse-engineering-0201
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
     signed_by: []
     spot_checked: 'no'
-    notes: Text updated on 2026-12-26 after the page or the source changed; not yet verified again by another run.
   external: 'no'
   as_of: '2026-12-26'
   checked: '2026-12-26'

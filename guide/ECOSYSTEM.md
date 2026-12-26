@@ -61,9 +61,9 @@ No registration ID is recorded anywhere in the repository.
 
 - *Repository:* **Hyperbolic Field Blood Plasma Study**<br>*Direction:* Blood plasma coagulation<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
 - *Repository:* **Hyperbolic Field Agricultural Study**<br>*Direction:* Plant & seed growth<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
-- *Repository:* **Hyperbolic Field DAAT Crystal Study**<br>*Direction:* Crystal-human interaction<br>*Link:* private repository, not yet published
+- *Repository:* **Hyperbolic Field DAAT Crystal Study**<br>*Direction:* Crystal-human interaction<br>*Link:* not yet published, no public page
 - *Repository:* **Hyperbolic Field Saccharomyces Study**<br>*Direction:* Yeast fermentation<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study)
-- *Repository:* **ASRP.art**<br>*Direction:* Art & consciousness<br>*Link:* private repository, not yet published
+- *Repository:* **ASRP.art**<br>*Direction:* Art & consciousness<br>*Link:* not yet published, no public page
 
 ### Patent Portfolio (sibling studies, listed as references)
 

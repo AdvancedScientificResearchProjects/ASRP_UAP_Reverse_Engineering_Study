@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 881" width="420" height="881" role="img" aria-labelledby="t d">
 <title id="t">Кто что слышал перед ответом</title>
-<desc id="d">Диаграмма последовательности одного группового звонка с модератором и тремя перципиентами P1, P2, P3, имена не приводятся. Модератор сначала запрашивает P1 и получает ответ без подсказок; запрашивает P2 после ответа P1, так что P2 слышит ответ P1; запрашивает P3 после обоих, так что P3 слышит оба ответа. P1 частично слепой (объект показан раньше, без пояснений); у P2 и P3 ослепление нарушено. Будущие сеансы нужно проводить индивидуально.</desc>
+<desc id="d">Диаграмма последовательности одного группового звонка с модератором и тремя перципиентами P1, P2, P3, имена не приводятся. Модератор сначала запрашивает P1 и получает ответ без подсказок; запрашивает P2 после ответа P1, так что P2 слышит ответ P1; запрашивает P3 после обоих, так что P3 слышит оба ответа. P1 частично слепой (объект знаком раньше, без пояснений); у P2 и P3 ослепление нарушено. Будущие сеансы нужно проводить индивидуально.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='420' height='881' rx='18' fill='url(#bg)'/>
 
@@ -39,7 +39,7 @@
 <text x='28.0' y='578.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>P1</text>
 <rect x='28.5' y='589.5' width='9' height='9' rx='1.5' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='28.5' y='589.5' width='4.5' height='9' fill='#ffcf5c'/>
 <text x='42.0' y='599.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>ЧАСТИЧНО СЛЕПОЙ</text>
-<text x='28.0' y='618.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>объект показан раньше, без пояснений</text>
+<text x='28.0' y='618.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>объект знаком раньше, без пояснений</text>
 <rect x='16.0' y='641.0' width='388.0' height='81.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
 <text x='28.0' y='669.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>P2</text>
 <path d='M28.5 680.5 l9 9 M37.5 680.5 l-9 9' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
