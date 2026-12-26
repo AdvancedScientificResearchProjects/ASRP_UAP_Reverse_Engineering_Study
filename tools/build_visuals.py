@@ -225,7 +225,7 @@ CLAIM = {
         "cols": ["TOPIC", "CLAIMED", "SHOWN IN THE REPOSITORY", "STATE"],
         "rows": [
             ("ECP session", "Percipients identified function, system membership, material",
-             "{ref_exact} of {ref_params} reference parameters match, descriptive only; blinding compromised for {blinded_compromised_n} of {percipient_reports}; no chance baseline", "partly"),
+             "{ref_exact} of {ref_params} reference parameters match in the report's summary, {tab_exact} in its table; descriptive only; blinding compromised for {blinded_compromised_n} of {percipient_reports}; no chance baseline", "partly"),
             ("Reference object", "Navigation beacon, biometal, variable radioactivity",
              "Reference statements of the Program Director; no SEM, XRF or gamma report is committed", "claimed"),
             ("AI visual result", "Biological family, score {score_crop}",
@@ -234,7 +234,7 @@ CLAIM = {
             ("Archives 2, 3, 10", "S-4, gravity propulsion, time machine, Soviet programs",
              "Testimony and interviews recorded as claims; no physical material in public hands", "claimed"),
             ("Outreach nodes", "DoE/LANL first reader, Stanford, NCI, Boeing, Cortical Labs",
-             "Only in the graph JSON; no letter, reply or date in the corpus", "claimed"),
+             "Only in the graph JSON; no letter or reply in the corpus, no document for the dates", "claimed"),
             ("Patent", "Graph: FBHFS patent anchors a UAP-adjacent oncology frame", "README: no patent filing; the oncology text is a book speculation", "absent"),
             ("Course", "UAP course on Arcanum-12", "Described as in development, pending course-page confirmation; no date, no credential", "pending"),
         ],
@@ -247,7 +247,7 @@ CLAIM = {
         "cols": ["ТЕМА", "ЗАЯВЛЕНО", "ПОКАЗАНО В РЕПОЗИТОРИИ", "СОСТОЯНИЕ"],
         "rows": [
             ("Сеанс КП", "Перципиенты назвали функцию, принадлежность к системе, материал",
-             "{ref_exact} из {ref_params} параметров референса совпали, только описательно; ослепление нарушено у {blinded_compromised_n} из {percipient_reports}; шансового базиса нет", "partly"),
+             "{ref_exact} из {ref_params} параметров референса совпали по сводке отчёта, {tab_exact} по его таблице; только описательно; ослепление нарушено у {blinded_compromised_n} из {percipient_reports}; шансового базиса нет", "partly"),
             ("Референс", "Навигационный маяк, биометалл, переменная радиоактивность",
              "Утверждения руководителя программы; отчётов SEM, XRF или гамма в репозитории нет", "claimed"),
             ("Итог ИИ", "Биологическое семейство, оценка {score_crop}",
@@ -256,7 +256,7 @@ CLAIM = {
             ("Архивы 2, 3, 10", "S-4, гравитационная тяга, машина времени, советские программы",
              "Свидетельства и интервью записаны как заявления; физического материала в открытом доступе нет", "claimed"),
             ("Узлы аутрича", "DoE/LANL первый читатель, Stanford, NCI, Boeing, Cortical Labs",
-             "Только в JSON графа; ни письма, ни ответа, ни даты в корпусе нет", "claimed"),
+             "Только в JSON графа; ни письма, ни ответа в корпусе нет, даты без документа", "claimed"),
             ("Патент", "Граф: патент FBHFS якорь для UAP-смежной онкологической рамки", "README: заявки нет; онкологический текст это спекуляция из книги", "absent"),
             ("Курс", "Курс по НАЯ на Arcanum-12", "Описан как разрабатываемый, ожидает подтверждения страницы курса; без даты и сертификата", "pending"),
         ],
@@ -393,22 +393,22 @@ def validation(lang, draw=None):
     CELL["exact"], CELL["wrong"], CELL["none"] = ("exact", GREEN, "■"), ("incorrect", AMBER, "✕"), ("no data", MUTED, "·")
     CELL_RU["exact"], CELL_RU["wrong"], CELL_RU["none"] = "точно", "ошибочно", "нет данных"
     rows = [((r[0] if lang == "en" else r[1]), r[2], (r[3] if lang == "en" else r[4]), r[5]) for r in VALID_ROWS]
-    tx = {"en": ("Responses against the disclosed reference", "{ref_exact} exact, {ref_partial} partial, {ref_miss} miss of {ref_params} parameters; descriptive only", "VALIDATION",
+    tx = {"en": ("Responses against the disclosed reference", "Of {ref_params}: {ref_exact} exact, {ref_partial} partial, {ref_miss} miss in the summary; {tab_exact}, {tab_partial}, {tab_none} in the table", "VALIDATION",
                  ["REFERENCE PARAMETER", "SUMMARY"],
                  ["The ten parameters were scored after the reference was disclosed; no chance baseline is computed.",
                   "Blinding was compromised for P2 and P3. Source: analysis/ecp_validation_report.md, section 4.1."],
                  ("Ten reference parameters in rows, three percipient columns P1 to P3 (exact, partial, incorrect, no data) and a summary. Beacon: 2 exact, "
                   "1 partial. System: 3 exact. No consciousness: 3 exact. Terrain: 1 exact. Non-terrestrial: 3 exact. Stationary: 1 incorrect. Temporal "
-                  "navigation: 1 indirect. Biometal: 3 partial. Variable radioactivity: not detected. Courier: 2 exact. Totals: {ref_exact} of {ref_params} "
-                  "with an exact match, {ref_partial} partial, {ref_miss} miss. Descriptive only because blinding was compromised.")),
-          "ru": ("Ответы против раскрытого референса", "{ref_exact} точно, {ref_partial} частично, {ref_miss} промах из {ref_params} параметров; только описательно", "ВАЛИДАЦИЯ",
+                  "navigation: 1 indirect. Biometal: 3 partial. Variable radioactivity: not detected. Courier: 2 exact. Totals: {tab_exact} of {ref_params} "
+                  "with an exact match, {tab_partial} partial or indirect, {tab_none} without a match; the report's summary counts {ref_exact}, {ref_partial} and {ref_miss}. Descriptive only because blinding was compromised.")),
+          "ru": ("Ответы против раскрытого референса", "Из {ref_params}: {ref_exact} точно, {ref_partial} частично, {ref_miss} промах в сводке; {tab_exact}, {tab_partial}, {tab_none} в таблице", "ВАЛИДАЦИЯ",
                  ["ПАРАМЕТР РЕФЕРЕНСА", "ИТОГ"],
                  ["Десять параметров оценены после раскрытия референса; шансовый базис не посчитан.",
                   "Ослепление нарушено у P2 и P3. Источник: analysis/ecp_validation_report.md, раздел 4.1."],
                  ("Десять параметров референса в строках, три колонки перципиентов P1-P3 (точно, частично, ошибочно, нет данных) и итог. Маяк: 2 точно, "
                   "1 частично. Система: 3 точно. Нет сознания: 3 точно. Местность: 1 точно. Внеземное: 3 точно. Стационарность: 1 ошибочно. Навигация "
-                  "во времени: 1 косвенно. Биометалл: 3 частично. Переменная радиоактивность: не обнаружено. Курьер: 2 точно. Итого: {ref_exact} из "
-                  "{ref_params} с точным совпадением, {ref_partial} частично, {ref_miss} промах. Только описательно, потому что ослепление нарушено."))}[lang]
+                  "во времени: 1 косвенно. Биометалл: 3 частично. Переменная радиоактивность: не обнаружено. Курьер: 2 точно. Итого: {tab_exact} из "
+                  "{ref_params} с точным совпадением, {tab_partial} частично или косвенно, {tab_none} без совпадения; сводка отчёта считает {ref_exact}, {ref_partial} и {ref_miss}. Только описательно, потому что ослепление нарушено."))}[lang]
     return (draw or matrix)(lang, tx[0], fmt(tx[1]), tx[2], fmt(tx[5]), tx[3], rows, tx[4], None)
 
 
@@ -426,14 +426,14 @@ BLIND = {
                     "blind (saw the object earlier without explanation); P2 and P3 are compromised. Future sessions must be individual.")},
     "ru": {"title": "Кто что слышал перед ответом", "sub": "Один групповой звонок, вопросы по очереди; имена не приводятся", "tag": "ОСЛЕПЛЕНИЕ",
            "lanes": ["Модератор", "P1", "P2", "P3"],
-           "steps": [(0, 1, "Запрос первым"), (1, 0, "Ответ без подсказок"), (0, 2, "Запрос после ответа P1"), (2, 0, "Ответ, ответ P1 слышала"),
-                     (0, 3, "Запрос после P1 и P2"), (3, 0, "Ответ, оба ответа слышала")],
-           "notes": {1: ("◧ ЧАСТИЧНО СЛЕПОЙ", GOLD, "видел объект раньше без пояснений"), 2: ("✕ НАРУШЕНО", AMBER, "слышала P1 до ответа"),
-                     3: ("✕ НАРУШЕНО", AMBER, "слышала P1 и P2 до ответа")},
+           "steps": [(0, 1, "Запрос первым"), (1, 0, "Ответ без подсказок"), (0, 2, "Запрос после ответа P1"), (2, 0, "Ответ, ответ P1 слышен"),
+                     (0, 3, "Запрос после P1 и P2"), (3, 0, "Ответ, слышны оба ответа")],
+           "notes": {1: ("◧ ЧАСТИЧНО СЛЕПОЙ", GOLD, "объект знаком раньше, без пояснений"), 2: ("✕ НАРУШЕНО", AMBER, "слышит P1 до ответа"),
+                     3: ("✕ НАРУШЕНО", AMBER, "слышит P1 и P2 до ответа")},
            "foot": "Будущие сеансы нужно проводить индивидуально (отчёт валидации, раздел 6).",
            "desc": ("Диаграмма последовательности одного группового звонка с модератором и тремя перципиентами P1, P2, P3, имена не приводятся. "
-                    "Модератор сначала запрашивает P1 и получает ответ без подсказок; запрашивает P2 после ответа P1, так что P2 слышала P1; запрашивает "
-                    "P3 после обоих, так что P3 слышала оба ответа. P1 частично слепой (видел объект раньше без пояснений); у P2 и P3 ослепление "
+                    "Модератор сначала запрашивает P1 и получает ответ без подсказок; запрашивает P2 после ответа P1, так что P2 слышит ответ P1; запрашивает "
+                    "P3 после обоих, так что P3 слышит оба ответа. P1 частично слепой (объект знаком раньше, без пояснений); у P2 и P3 ослепление "
                     "нарушено. Будущие сеансы нужно проводить индивидуально.")},
 }
 
@@ -618,26 +618,26 @@ ECO = {
            "sib": ("Sibling studies and patents", ["4 Hyperbolic Field studies and ASRP.art as repositories", "4 sibling patent applications listed as references", "No patent filing for this study (README)"]),
            "graph": ("Claimed in graph JSON only", ["DoE / Los Alamos first-reader event", "Stanford admin handoff", "NCI SBIR submission", "Cortical Labs negotiations",
                                                     "Boeing, about $40M a year, labelled illustrative"]),
-           "graph_note": "Each is a node with a description and no source: no letter, reply or date in the corpus.",
+           "graph_note": "Each is a node with a description and no source: no letter or reply in the corpus, no document for the dates.",
            "legend": [("solid", GREEN, "written in the README"), ("dashed", AMBER, "claimed, not shown")],
            "desc": ("Three blocks. Top: the stated commercialization loop in the README as five connected boxes: research, repository, UAP course in development, "
                     "engineering-education license, patron and investment income; the repository does not claim the course is live (it states: in development, pending course-page confirmation). Bottom left: sibling studies and patents listed as ecosystem "
                     "references, with no patent filing for this study. Bottom right, dashed: claims that exist only in the graph JSON (DoE and Los Alamos first reader, "
-                    "Stanford admin handoff, NCI SBIR submission, Cortical Labs negotiations, Boeing about 40 million dollars a year, labelled illustrative) with no letter, "
-                    "reply or date in the corpus.")},
+                    "Stanford admin handoff, NCI SBIR submission, Cortical Labs negotiations, Boeing about 40 million dollars a year, labelled illustrative) with no letter "
+                    "or reply in the corpus and no document for the dates.")},
     "ru": {"title": "Контур, родственные работы, утверждения графа", "sub": "Сплошное: в README. Пунктир: заявлено или только в графе", "tag": "ЭКОСИСТЕМА",
            "loop": ["Исследование", "Репозиторий", "Курс по НАЯ (в разработке)", "Инженерная образовательная лицензия", "Доход от меценатов и инвестиций"],
            "loop_note": "README: курс в разработке, ожидает подтверждения страницы курса.",
            "sib": ("Родственные работы и патенты", ["4 исследования Hyperbolic Field и ASRP.art как репозитории", "4 заявки родственных патентов даны как ссылки", "Заявки по этому исследованию нет (README)"]),
            "graph": ("Заявлено только в JSON графа", ["Событие первого читателя DoE / Лос-Аламос", "Admin-передача Stanford", "Подача NCI SBIR", "Переговоры Cortical Labs",
                                                       "Boeing, около $40 млн в год, помечено иллюстративным"]),
-           "graph_note": "Каждый это узел с описанием без источника: ни письма, ни ответа, ни даты в корпусе нет.",
+           "graph_note": "Каждый это узел с описанием без источника: ни письма, ни ответа в корпусе нет, даты без документа.",
            "legend": [("solid", GREEN, "написано в README"), ("dashed", AMBER, "заявлено, не показано")],
            "desc": ("Три блока. Сверху: заявленный в README контур коммерциализации из пяти связанных блоков: исследование, репозиторий, курс по НАЯ в разработке, "
                     "инженерная образовательная лицензия, доход от меценатов и инвестиций; репозиторий не утверждает, что курс запущен (указано: в разработке, ожидает подтверждения страницы курса). Внизу слева: родственные работы и патенты как ссылки "
                     "экосистемы, заявки по этому исследованию нет. Внизу справа, пунктиром: утверждения, существующие только в JSON графа (первый читатель DoE и "
                     "Лос-Аламос, admin-передача Stanford, подача NCI SBIR, переговоры Cortical Labs, Boeing около 40 млн долларов в год, помечено иллюстративным) "
-                    "без письма, ответа или даты в корпусе.")},
+                    "без письма или ответа в корпусе и без документа для дат.")},
 }
 
 

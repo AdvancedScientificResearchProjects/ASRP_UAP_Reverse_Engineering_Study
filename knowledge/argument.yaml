@@ -4,13 +4,13 @@ thesis:
   id: t-main
   claim_en: 'The study is an exploratory multi-track hub (11 tracks) asking whether the object UAP-FRAG-001
     can be studied by combining percipient reports (one ECP session, 3 percipients, 7 of 10 reference
-    parameters match, blinding compromised for 2 of 3), machine vision (the headline SigLIP2 score of
+    parameters match by the report''s summary and 6 by its own table, blinding compromised for 2 of 3), machine vision (the headline SigLIP2 score of
     0.98 is a crop score; the full photo scores 0.89, inside the range of real echinoid fossils) and archives;
     by its own account the results are descriptive, not validation: no preregistration, no patent, no
     lab analysis, and the archive tracks record claims without validating them.'
   claim_ru: 'Исследование — разведочный многотрековый хаб (11 треков), который спрашивает, можно ли изучать
     объект UAP-FRAG-001, сочетая отчёты перципиентов (один сеанс КП, 3 перципиента, совпадает 7 из 10
-    эталонных параметров, ослепление нарушено у 2 из 3), машинное зрение (заголовочная оценка SigLIP2
+    эталонных параметров по сводке отчёта и 6 по его же таблице, ослепление нарушено у 2 из 3), машинное зрение (заголовочная оценка SigLIP2
     0,98 — оценка кропа; полное фото даёт 0,89, в диапазоне настоящих ископаемых морских ежей) и архивы;
     по его собственной оценке результаты описательные, а не валидирующие: нет предрегистрации, патента,
     лабораторного анализа, а архивные треки фиксируют утверждения, но не валидируют их.'
@@ -78,16 +78,16 @@ thesis:
       relation: critiques
       note_en: Quasi-experiment with 347 and 287 participants; the first group was non-significant and the second reported significant hit rates (abstract read); mixed, so a weak counterpoint.
       note_ru: Квазиэксперимент с 347 и 287 участниками; первая группа незначима, во второй сообщено о значимой доле попаданий (читалась аннотация); смешанный результат, слабый контраргумент.
-    summary_en: 'Independent literature on the study''s narrow, self-limiting thesis is thin: the supporting works are general methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science), and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by researchers of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.'
-    summary_ru: 'Независимой литературы по узкому самоограничивающему тезису исследования мало: поддерживающие работы — общие работы по методам и повторам (предрегистрация, неудачные повторы пси, анализ сообщений о наблюдениях, приборная наука о НАЯ), и ни одна не проверяет этот объект. Противоположные работы — метаанализы дистанционного видения и пси, в основном авторов из самой области, которые придали бы совпадениям КП больший вес, чем исследование. Независимых работ об UAP-FRAG-001, об оценке КП по поздно раскрытому референсу или о SigLIP2 на этом объекте не найдено.'
+    summary_en: 'Independent literature on the study''s narrow, self-limiting thesis is thin: the supporting works are general methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science), and none tests this object. The opposing works are two meta-analyses and one umbrella review of meta-analyses on remote viewing and psi, one assessment of the evidence and one quasi-experiment with mixed results, mostly written by researchers of the field; they would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.'
+    summary_ru: 'Независимой литературы по узкому самоограничивающему тезису исследования мало: поддерживающие работы — общие работы по методам и повторам (предрегистрация, неудачные повторы пси, анализ сообщений о наблюдениях, приборная наука о НАЯ), и ни одна не проверяет этот объект. Противоположные работы — два метаанализа и один зонтичный обзор метаанализов по дистанционному видению и пси, одна оценка доказательств и один квазиэксперимент со смешанными результатами, в основном авторов из самой области; они придали бы совпадениям КП больший вес, чем исследование. Независимых работ об UAP-FRAG-001, об оценке КП по поздно раскрытому референсу или о SigLIP2 на этом объекте не найдено.'
     checked_by: agent:sonnet:run-uap-reverse-engineering-0801
     checked_at: '2026-12-07'
 premises:
 - id: p-ecp-matches-descriptive
-  claim_en: 'The single ECP session shows 7 of 10 reference parameters matching exactly, but this count
+  claim_en: 'The single ECP session shows 7 of 10 reference parameters matching exactly by the report''s summary (6 by its own table), but this count
     is descriptive only: the reference was scored after disclosure, three exact matches have no matching
     reference value, and blinding was compromised for two of three percipients.'
-  claim_ru: 'Единственный сеанс КП показывает точное совпадение 7 из 10 эталонных параметров, но этот
+  claim_ru: 'Единственный сеанс КП показывает точное совпадение 7 из 10 эталонных параметров по сводке отчёта (6 по его же таблице), но этот
     счёт только описательный: эталон оценивался после раскрытия, у трёх «точных» совпадений нет соответствующего
     значения в эталоне, а ослепление нарушено у двух из трёх перципиентов.'
   role: premise
@@ -175,12 +175,12 @@ premises:
   - Текст исследования точно описывает собственный статус.
 - id: p-archives-record-not-validate
   claim_en: 'The archive tracks (Lazar, Chernobrov, Dubna/Element 115, Gershtein, PURSUE, people, corporate)
-    record claims without validating them: central testimony is unfalsifiable with public evidence, independent
-    replication of its mechanisms is absent, and the released documents give no sensor data or hardware.'
+    record claims without validating them: central claims of the Lazar account cannot be tested against current public evidence, and independent replication of its mechanisms is absent;
+    in PURSUE Release 01 a substantial fraction of the military mission reports (MISREPs) mark sensor data or imagery as not provided, and there is no recovered propulsion hardware. The PURSUE releases do include infrared sensor videos.'
   claim_ru: 'Архивные треки (Лазар, Чернобров, Дубна/элемент 115, Герштейн, PURSUE, люди, корпорации)
-    фиксируют утверждения, но не валидируют их: ключевые свидетельства неопровержимы публичными данными,
-    независимого воспроизведения механизмов нет, а выпущенные документы не дают данных датчиков или материальных
-    образцов.'
+    фиксируют утверждения, но не валидируют их: центральные утверждения Лазара нельзя проверить по нынешним открытым данным,
+    а независимого воспроизведения описанных механизмов нет; в Релизе 01 PURSUE в существенной доле военных отчётов о вылетах (MISREP) данные датчиков или изображения
+    помечены как непредоставленные, а найденного двигательного оборудования нет. При этом в релизах PURSUE есть видео с инфракрасных датчиков.'
   role: premise
   critical: true
   rests_on:
@@ -412,10 +412,10 @@ premises:
     relation: qualifies
 - id: p-ecp-matches-descriptive-detail
   claim_en: 'Supporting detail for: The single ECP session shows 7 of 10 reference parameters matching
-    exactly, but this count is descriptive only: the reference was scored after disclosure, three exact
+    exactly by the report''s summary (6 by its own table), but this count is descriptive only: the reference was scored after disclosure, three exact
     matches have no matching reference value, and blinding was compromised for two of three percipients.'
   claim_ru: 'Детали к утверждению: Единственный сеанс КП показывает точное совпадение 7 из 10 эталонных
-    параметров, но этот счёт только описательный: эталон оценивался после раскрытия, у трёх «точных» совпадений
+    параметров по сводке отчёта (6 по его же таблице), но этот счёт только описательный: эталон оценивался после раскрытия, у трёх «точных» совпадений
     нет соответствующего значения в эталоне, а ослепление нарушено у двух из трёх перципиентов.'
   role: support
   critical: false

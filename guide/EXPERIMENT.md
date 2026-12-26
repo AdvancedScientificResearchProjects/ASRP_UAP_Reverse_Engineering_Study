@@ -16,19 +16,19 @@ One object (`UAP-FRAG-001`), one percipient session, a <!--n:pipeline_stages-->1
 - *Parameter:* **Primary ECP session**<br><!-- claim:s-uap-ecp-session-completed -->*Value:* `ECP-2026-04-04`<!-- /claim:s-uap-ecp-session-completed --><br>*Status:* Completed
 - *Parameter:* <!-- claim:s-uap-percipient-reports-3 -->**Recorded percipient reports**<!-- /claim:s-uap-percipient-reports-3 --><br>*Value:* 3<br>*Status:* Available
 - *Parameter:* **Verifiable reference parameters**<br>*Value:* 10<br>*Status:* <!-- claim:s-uap-reference-params-compared -->Compared with the percipients' answers; the reference values themselves are statements without an independent measurement in the repository<!-- /claim:s-uap-reference-params-compared --> (the previous README said "Validated")
-- *Parameter:* **Exact matches**<br>*Value:* 7/10<br>*Status:* Descriptive
+- *Parameter:* **Exact matches**<br>*Value:* 7/10<br>*Status:* Descriptive; from the report's summary, its own table 4.1 shows <!--n:tab_exact-->6<!--/n-->/10
 - *Parameter:* **Partial or indirect matches**<br>*Value:* 2/10<br>*Status:* Descriptive
-- *Parameter:* **Complete misses**<br>*Value:* 1/10<br>*Status:* Descriptive
+- *Parameter:* **Complete misses**<br>*Value:* 1/10<br>*Status:* Descriptive; from the report's summary, its own table 4.1 shows <!--n:tab_none-->2<!--/n-->/10 (radioactivity and stationary placement)
 - *Parameter:* **Repeated themes across all 3 responses**<br>*Value:* 4<br>*Status:* Descriptive
 - *Parameter:* **Known methodological limitation**<br>*Value:* Compromised blinding for 2 later percipients<br>*Status:* Critical
 - *Parameter:* <!-- claim:s-uap-protocol-version-2 -->**Protocol version**<!-- /claim:s-uap-protocol-version-2 --><br>*Value:* 2.0<br>*Status:* Synchronized
 
 <div align="center">
-<a href="assets/diagrams/ecp-validation.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ecp-validation-mobile.en.svg"><img src="assets/diagrams/ecp-validation.en.svg" width="100%" alt="Ten reference parameters in rows against three percipients P1 to P3: exact, partial, incorrect or no data, with a summary per row. Seven of ten parameters have an exact match, two partial, one miss (variable radioactivity, not detected). Descriptive only because blinding was compromised for P2 and P3."></picture></a>
+<a href="assets/diagrams/ecp-validation.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ecp-validation-mobile.en.svg"><img src="assets/diagrams/ecp-validation.en.svg" width="100%" alt="Ten reference parameters in rows against three percipients P1 to P3: exact, partial, incorrect or no data, with a summary per row. Six of ten parameters have an exact match, two a partial or indirect one, two none (variable radioactivity, stationary placement); the report's summary counts 7, 2 and 1. Descriptive only because blinding was compromised for P2 and P3."></picture></a>
 
 <details><summary>Figure description</summary>
 
-Ten reference parameters in rows, three percipient columns P1 to P3 (exact, partial, incorrect, no data) and a summary. Beacon: 2 exact, 1 partial. System: 3 exact. No consciousness: 3 exact. Terrain: 1 exact. Non-terrestrial: 3 exact. Stationary: 1 incorrect. Temporal navigation: 1 indirect. Biometal: 3 partial. Variable radioactivity: not detected. Courier: 2 exact. Totals: 7 of 10 with an exact match, 2 partial, 1 miss. Descriptive only because blinding was compromised.
+Ten reference parameters in rows, three percipient columns P1 to P3 (exact, partial, incorrect, no data) and a summary. Beacon: 2 exact, 1 partial. System: 3 exact. No consciousness: 3 exact. Terrain: 1 exact. Non-terrestrial: 3 exact. Stationary: 1 incorrect. Temporal navigation: 1 indirect. Biometal: 3 partial. Variable radioactivity: not detected. Courier: 2 exact. Totals: 6 of 10 with an exact match, 2 partial or indirect, 2 without a match; the report's summary counts 7, 2 and 1. Descriptive only because blinding was compromised.
 
 </details>
 </div>
@@ -37,7 +37,7 @@ Ten reference parameters in rows, three percipient columns P1 to P3 (exact, part
 
 - *Metric:* **Percipient count**<br>*Value:* 3<br>*Interpretation:* Small exploratory session
 - *Metric:* **All-response repeated themes**<br>*Value:* 4<br>*Interpretation:* <!-- claim:s-uap-themes-4 -->Beacon-like function, larger system, no consciousness, non-terrestrial origin<!-- /claim:s-uap-themes-4 -->
-- *Metric:* **Exact-or-partial coverage**<br>*Value:* 9/10<br>*Interpretation:* <!-- claim:s-uap-exact-or-partial-9of10 -->Broad descriptive overlap with disclosed reference<!-- /claim:s-uap-exact-or-partial-9of10 -->
+- *Metric:* **Exact-or-partial coverage**<br>*Value:* 9/10<br>*Interpretation:* <!-- claim:s-uap-exact-or-partial-9of10 -->Broad descriptive overlap with disclosed reference<!-- /claim:s-uap-exact-or-partial-9of10 -->; from the report's summary, its own table 4.1 gives <!--n:tab_exact_or_partial-->8<!--/n-->/10
 - *Metric:* **Direct contradiction count**<br>*Value:* 1<br>*Interpretation:* <!-- claim:f-track1-experiment-ecp-flight-incorrect -->Flight vs stationary placement<!-- /claim:f-track1-experiment-ecp-flight-incorrect -->
 - *Metric:* <!-- claim:f-track1-experiment-ecp-radioactivity-not-detected -->**Undetected reference property**<!-- /claim:f-track1-experiment-ecp-radioactivity-not-detected --><br>*Value:* 1<br>*Interpretation:* Variable radioactivity
 - *Metric:* **Later percipients with compromised blinding**<br>*Value:* 2/3<br>*Interpretation:* Limits independent interpretation
@@ -94,7 +94,7 @@ The report calls ECP "a structured hypothesis-generation tool within the ASRP re
 
 ## AI and computer-vision results
 
-A <!--n:pipeline_stages-->10<!--/n-->-stage pipeline (`pipeline/`) <!-- claim:f-track1-experiment-ai-pipeline-runnable-code -->runs on one photograph of the artifact: preprocessing, detection (Grounding DINO), segmentation (SAM2), features (DINOv2), material families (SigLIP2), two anomaly detectors (EfficientAD, CLIP) and depth (Depth-Anything), then a report stage.<!-- /claim:f-track1-experiment-ai-pipeline-runnable-code --> Its stage outputs (<!--n:pipeline_outputs-->11<!--/n--> JSON files) are committed in `data/processed/`. <!-- claim:f-track1-experiment-ai-source-photo-missing -->The original source photograph `data/raw/UAP-FRAG-001.jpg` is not in the repository (Issue #4)<!-- /claim:f-track1-experiment-ai-source-photo-missing -->; a copy sits in `data/raw/control-images/`.
+A <!--n:pipeline_stages-->10<!--/n-->-stage pipeline (`pipeline/`) <!-- claim:f-track1-experiment-ai-pipeline-runnable-code -->runs on one photograph of the artifact: preprocessing, detection (Grounding DINO), segmentation (SAM2), features (DINOv2), material families (SigLIP2), two anomaly detectors (EfficientAD, CLIP) and depth (Depth-Anything), then a report stage.<!-- /claim:f-track1-experiment-ai-pipeline-runnable-code --> <!--n:pipeline_outputs-->9<!--/n--> JSON files with its stage outputs are committed in `data/processed/`; the <!--n:control_outputs-->2<!--/n--> other JSON files there are results of the control test of 2026-04-09. <!-- claim:f-track1-experiment-ai-source-photo-missing -->The original source photograph `data/raw/UAP-FRAG-001.jpg` is not in the repository (Issue #4)<!-- /claim:f-track1-experiment-ai-source-photo-missing -->; a copy sits in `data/raw/control-images/`.
 
 **Key AI findings.**
 

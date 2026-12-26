@@ -1370,7 +1370,7 @@ sources:
   year: 2024
   venue: AARO report, February 2024 (released March 2024)
   ids:
-    url: https://www.aaro.mil/
+    url: https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-CLEARED-508-COMPLIANT-HRRV1-08-MAR-2024-FINAL.PDF
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
@@ -1384,13 +1384,13 @@ sources:
   - references/notes/aaro2024.md:1
   - references/sources.json:1
   as_of: 2026-12-07
-  checked: 2026-12-07
+  checked: 2026-12-26
   origin: agent:2026-12-07:run-uap-reverse-engineering-0001
-  notes_en: 'The repository prints a sentence from it in quotation marks; the wording could not be compared
-    with the report. Study verdict: not checked (no full text) (record only (not fetched)). Study evidence
+  notes_en: 'The repository prints a sentence from it in quotation marks; the sentence is not in the
+    report. Study verdict: misreported (full text searched, archived copy, 2026-12-26). Study evidence
     tier L3 (L1 in-house, L2 contested or outside mainstream venues, L3 mainstream).'
-  notes_ru: 'Репозиторий приводит фразу из него в кавычках; сверить её с отчётом не удалось. Вердикт исследования:
-    not checked (no full text). Уровень источника в исследовании: L3.'
+  notes_ru: 'Репозиторий приводит фразу из него в кавычках; в отчёте этой фразы нет. Вердикт исследования:
+    misreported (полный текст просмотрен по архивной копии, 2026-12-26). Уровень источника в исследовании: L3.'
   appraisal:
     basis: metadata
     design: literature-review
