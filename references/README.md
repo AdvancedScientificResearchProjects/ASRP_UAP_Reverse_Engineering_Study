@@ -15,13 +15,13 @@ This folder is the literature base of the UAP Reverse-Engineering Study: the out
 
 ## What is in the base
 
-63 records, 59 verified, 36 reading notes (19 of them rest on a full text).
+63 records, 59 verified, 36 reading notes (19 of them rest on a full text). With the AARO report read on 26 December 2026: 60 verified, 20 notes on a full text.
 
 | Group | Records | How found |
 |---|---:|---|
 | Element 115: discovery, later experiments, recognition and naming | 17 | The Track 4 source list and timeline; DOIs resolved in Crossref; abstracts from INSPIRE-HEP; two IUPAC statements fetched from iupac.org |
 | Measured half-lives and the island of stability | 13 | NUBASE2020 (open copy), the IAEA nuclear data service, Nuclear Data Sheets, one review and four theory papers |
-| Official UAP reports | 5 | Track 9 cards; PDFs fetched from dni.gov and science.nasa.gov; two sources could not be fetched (see Known gaps) |
+| Official UAP reports | 5 | Track 9 cards; PDFs fetched from dni.gov and science.nasa.gov; the AARO report read in an archived copy; one source could not be fetched (see Known gaps) |
 | Instrument-based and statistical UAP studies | 14 | Track 9 cards; every DOI re-resolved |
 | Material analysis of alleged fragments | 8 | Track 9 cards, the reference list of Knuth et al. 2025, USGS and CIAAW |
 | What a laboratory report rests on | 5 | Guides of JCGM, Eurachem, IAEA and UNODC; ISO/IEC 17025 by name only |
@@ -35,7 +35,7 @@ This folder is the literature base of the UAP Reverse-Engineering Study: the out
 - `not checked (no full text)`: the text could not be read and the abstract does not settle it.
 - `n/a (context source: no ASRP text cites it)`.
 
-Totals on 20 November 2026: 15 matches, 2 overstated, 8 misreported, 3 not checked, 8 context.
+Totals on 20 November 2026: 15 matches, 2 overstated, 8 misreported, 3 not checked, 8 context. On 26 December 2026 the AARO report of 2024 was read and moved from not checked to misreported.
 
 `verdict_basis` says what was read: full text, abstract only, or record only. A verdict reached from an abstract is safe only when the abstract itself contains or plainly excludes the claim; each note says so.
 
@@ -74,7 +74,7 @@ Standard library only. The script sends the generic User-Agent `literature-fetch
 
 ## Known gaps
 
-- Four records are `verified: false`: the AARO historical report of 2024 (HTTP 403 and a timeout), the PURSUE portal (HTTP 403), ISO/IEC 17025 (a browser check that was not solved), and one self-published manuscript with no public address.
+- Three records are `verified: false`: the PURSUE portal (HTTP 403), ISO/IEC 17025 (a browser check that was not solved), and one self-published manuscript with no public address.
 - The two IUPAC technical reports (2011 and 2016) were judged from their abstracts and from IUPAC's own statements; the publisher pages asked for a browser check. Why element 115 was accepted is in the body of the 2016 report and still has to be read.
 - The Physical Review papers are paywalled; their notes rest on abstracts.
 - Nolan et al. 2022, Vallée 1998 and Sturrock 2001 were not read.

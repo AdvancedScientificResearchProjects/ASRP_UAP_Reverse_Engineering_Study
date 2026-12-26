@@ -725,6 +725,16 @@
    "check": "S2_low_coverage_segments",
    "match": "CONTACT INFORMATION / КОНТАКТНАЯ ИНФОРМАЦИЯ",
    "reason": "Bilingual heading or table cell split by language into the two page sets; the legacy anchor is kept."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study",
+   "reason": "Not a loss: the repository is private and the address answers 404 to a public reader; the page names the study and says that it is not yet published."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art",
+   "reason": "Not a loss: the repository is private and the address answers 404 to a public reader; the page names the study and says that it is not yet published."
   }
  ]
 }

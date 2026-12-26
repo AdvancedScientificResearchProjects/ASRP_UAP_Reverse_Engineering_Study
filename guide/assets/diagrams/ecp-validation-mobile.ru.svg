@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1460" width="420" height="1460" role="img" aria-labelledby="t d">
 <title id="t">Ответы против раскрытого референса</title>
-<desc id="d">Десять параметров референса в строках, три колонки перципиентов P1-P3 (точно, частично, ошибочно, нет данных) и итог. Маяк: 2 точно, 1 частично. Система: 3 точно. Нет сознания: 3 точно. Местность: 1 точно. Внеземное: 3 точно. Стационарность: 1 ошибочно. Навигация во времени: 1 косвенно. Биометалл: 3 частично. Переменная радиоактивность: не обнаружено. Курьер: 2 точно. Итого: 7 из 10 с точным совпадением, 2 частично, 1 промах. Только описательно, потому что ослепление нарушено.</desc>
+<desc id="d">Десять параметров референса в строках, три колонки перципиентов P1-P3 (точно, частично, ошибочно, нет данных) и итог. Маяк: 2 точно, 1 частично. Система: 3 точно. Нет сознания: 3 точно. Местность: 1 точно. Внеземное: 3 точно. Стационарность: 1 ошибочно. Навигация во времени: 1 косвенно. Биометалл: 3 частично. Переменная радиоактивность: не обнаружено. Курьер: 2 точно. Итого: 6 из 10 с точным совпадением, 2 частично или косвенно, 2 без совпадения; сводка отчёта считает 7, 2 и 1. Только описательно, потому что ослепление нарушено.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='420' height='1460' rx='18' fill='url(#bg)'/>
 
 <text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1'>ВАЛИДАЦИЯ</text>
 <text x='16' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Ответы против раскрытого</text>
 <text x='16' y='92' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>референса</text>
-<text x='16' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>7 точно, 2 частично, 1 промах из 10 параметров;</text>
-<text x='16' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>только описательно</text>
+<text x='16' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Из 10: 7 точно, 2 частично, 1 промах в сводке; 6, 2,</text>
+<text x='16' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>2 в таблице</text>
 <text x='16' y='166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>ПАРАМЕТР РЕФЕРЕНСА · ИТОГ</text>
 <text x='78.0' y='192' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='middle' font-weight='700'>P1</text>
 <text x='210.0' y='192' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='middle' font-weight='700'>P2</text>

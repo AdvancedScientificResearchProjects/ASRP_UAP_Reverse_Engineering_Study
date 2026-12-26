@@ -17,6 +17,7 @@ The tree is generated from the repository's real file list (`tools/tree.py`); co
 ASRP_UAP_Reverse_Engineering_Study/
 ├── README.md                       # front page (English)
 ├── README.ru.md                    # front page (Russian)
+├── CITATION.cff                    # how to cite this repository
 ├── guide/                          # detail pages X.md + X.ru.md; assets/ = generated SVG
 ├── archive/                        # the previous README, kept byte for byte
 ├── tools/                          # showcase tooling: facts, visuals, excerpts, no-loss check
@@ -32,7 +33,7 @@ ASRP_UAP_Reverse_Engineering_Study/
 │   ├── percipient_reports/         # 3 session reports (percipients not named on these pages)
 │   └── ai_reports/                 # 3 AI reports: CV pipeline, LLM visual, control test
 ├── pipeline/                       # Track 1 code: 10 stages (detect, segment, features, SigLIP2, anomaly, depth)
-├── data/                           # Track 1 data: 11 stage outputs, control images, sketches inventory
+├── data/                           # Track 1 data: 9 stage outputs, control images, sketches inventory
 ├── charts/                         # Track 1 charts: two ECP matrices and Mermaid renders
 ├── mermaid/                        # Mermaid sources and renders of the archive tracks (9 folders)
 ├── bob-lazar-archive/              # Track 2: 26 transcripts, analysis, catalog
@@ -51,6 +52,7 @@ ASRP_UAP_Reverse_Engineering_Study/
 │   ├── uap_kumu.json               # generated graph
 │   ├── preview.html                # browser viewer
 │   └── REFERENCES-LAYER.md         # references and campaign layer: sources, claims, experiments (separate builder and viewer)
+├── knowledge/                      # knowledge corner: claims, findings, sources and grounds in YAML
 ├── references/                     # literature base: sources.json, bibliography.bib, reading notes
 ├── scripts/                        # fetch_literature.py: downloads open-access PDFs into references/pdf/ (not tracked)
 ├── docs/                           # placeholder (empty)

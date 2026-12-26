@@ -14,6 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SPEC = [
     ("README.md", "front page (English)", "главная страница (английская)"),
     ("README.ru.md", "front page (Russian)", "главная страница (русская)"),
+    ("CITATION.cff", "how to cite this repository", "как цитировать этот репозиторий"),
     ("guide/", "detail pages X.md + X.ru.md; assets/ = generated SVG", "страницы-детали X.md + X.ru.md; assets/ = сгенерированные SVG"),
     ("archive/", "the previous README, kept byte for byte", "прежний README, сохранён байт в байт"),
     ("tools/", "showcase tooling: facts, visuals, excerpts, no-loss check", "инструменты витрины: факты, визуалы, выдержки, проверка без потерь"),
@@ -51,6 +52,7 @@ SPEC = [
         ("graph/preview.html", "browser viewer", "браузерный просмотр"),
         ("graph/REFERENCES-LAYER.md", "references and campaign layer: sources, claims, experiments (separate builder and viewer)", "слой ссылок и кампании: источники, утверждения, эксперименты (отдельный сборщик и просмотр)"),
     ]),
+    ("knowledge/", "knowledge corner: claims, findings, sources and grounds in YAML", "уголок знаний: утверждения, находки, источники и основания в YAML"),
     ("references/", "literature base: sources.json, bibliography.bib, reading notes", "база литературы: sources.json, bibliography.bib, заметки о прочитанном"),
     ("scripts/", "fetch_literature.py: downloads open-access PDFs into references/pdf/ (not tracked)", "fetch_literature.py: скачивает PDF открытого доступа в references/pdf/ (не отслеживается)"),
     ("docs/", "placeholder (empty)", "заглушка (пусто)"),

@@ -24,7 +24,7 @@
   "n/a (context source: no ASRP text cites it)"
  ],
  "count": 63,
- "verified": 59,
+ "verified": 60,
  "sources": [
   {
    "id": "oganessian2004",
@@ -1351,18 +1351,18 @@
    "pmcid": null,
    "isbn": null,
    "arxiv": null,
-   "url": "https://www.aaro.mil/",
+   "url": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-CLEARED-508-COMPLIANT-HRRV1-08-MAR-2024-FINAL.PDF",
    "kind": "official-report",
    "track": "uap-scientific-publications",
    "theme": "uap_official",
    "evidence_level": "L3",
-   "open_access": false,
-   "oa_pdf_url": null,
-   "verified": false,
-   "verification": "Could not be confirmed by script on 2026-11-20: media.defense.gov answered HTTP 403 and www.aaro.mil did not answer within 90 s. Title and dates are as the repository card gives them. Manual step: open the PDF in a browser, record the exact URL, title-page date and the sentence quoted below.",
+   "open_access": true,
+   "oa_pdf_url": "https://web.archive.org/web/20250109134632/https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-CLEARED-508-COMPLIANT-HRRV1-08-MAR-2024-FINAL.PDF",
+   "verified": true,
+   "verification": "Title, volume and date read on the title page of the archived copy (web.archive.org, capture of 2025-01-09) on 2026-12-26. On 2026-11-20 media.defense.gov answered HTTP 403.",
    "note": "",
-   "why_en": "The repository prints a sentence from it in quotation marks; the wording could not be compared with the report.",
-   "why_ru": "Репозиторий приводит фразу из него в кавычках; сверить её с отчётом не удалось.",
+   "why_en": "The repository prints a sentence from it in quotation marks; the sentence is not in the report.",
+   "why_ru": "Репозиторий приводит фразу из него в кавычках; в отчёте её нет.",
    "cited_in": [
     "uap-scientific-publications/analysis/government-reports-uap.md:61",
     "uap-scientific-publications/sources/aaro-public-reports.md:13"
@@ -1371,8 +1371,8 @@
     "campaign-uap-archive-book"
    ],
    "reading_note": "references/notes/aaro2024.md",
-   "verdict": "not checked (no full text)",
-   "verdict_basis": "record only (not fetched)",
+   "verdict": "misreported",
+   "verdict_basis": "full text (63 PDF pages) searched for the sentence; executive summary read",
    "graph_id": "ref-aaro-2024-report-historical-record",
    "legacy_graph_id": "src-aaro-public-reports"
   },

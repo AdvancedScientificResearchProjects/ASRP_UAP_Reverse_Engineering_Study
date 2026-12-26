@@ -99,12 +99,21 @@ def facts():
     f["ref_exact"] = must(r"Exact matches[^|]*\| (\d+)/10", val, "exact matches").group(1)
     f["ref_partial"] = must(r"Partial matches[^|]*\| (\d+)/10", val, "partial matches").group(1)
     f["ref_miss"] = must(r"Complete misses[^|]*\| (\d+)/10", val, "complete misses").group(1)
+    # the report's summary (4.2) and its own table (4.1) do not agree; the pages give both counts
+    last = [r.rsplit("| **", 1)[1] for r in rows]
+    exact = [r for r in last if re.match(r"[1-9]/\d exact", r)]
+    part = [r for r in last if r not in exact and re.search(r"[1-9]/\d (partial|indirect)", r)]
+    f["tab_exact"], f["tab_partial"] = str(len(exact)), str(len(part))
+    f["tab_none"] = str(len(rows) - len(exact) - len(part))
+    f["tab_exact_or_partial"] = str(len(exact) + len(part))
     f["ref_exact_or_partial"] = str(int(f["ref_exact"]) + int(f["ref_partial"]))
     f["shared_themes"] = must(r"Shared themes across all 3 responses[^|]*\| (\d+) parameters", val, "shared themes").group(1)
     f["blinded_compromised"] = must(r"blinding was compromised for (two) percipients", val, "compromised blinding").group(1)
     f["blinded_compromised_n"] = {"two": "2"}[f["blinded_compromised"]]
     f["pipeline_stages"] = str(len(under("pipeline/stages/s", ".py")))
-    f["pipeline_outputs"] = str(len(under("data/processed/", ".json")))
+    control = [x for x in under("data/processed/", ".json") if x.rsplit("/", 1)[-1].startswith("control-")]
+    f["pipeline_outputs"] = str(len(under("data/processed/", ".json")) - len(control))   # control-*: the control test of 2026-04-09
+    f["control_outputs"] = str(len(control))
     f["control_images"] = str(len(under("data/raw/control-images/", ".jpg")) - 1)  # minus the copy of the artifact photo
     ct = read("reports/ai_reports/AI-2026-04-09-control-test.md")
     f["control_groups"] = "3"

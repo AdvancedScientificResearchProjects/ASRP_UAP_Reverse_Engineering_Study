@@ -6222,15 +6222,15 @@ findings:
   origin: agent:2026-12-07:run-uap-reverse-engineering-0102
 - id: f-dubna-element115-refs-aaro-2024-quote
   claim_en: The repository card puts in quotation marks that AARO found no verifiable evidence of recovered
-    extraterrestrial technology or active reverse-engineering programmes; the study could not fetch the
-    AARO 2024 report (HTTP 403 and a timeout) and so could not confirm the words.
+    extraterrestrial technology or active reverse-engineering programmes; these words are not in the AARO
+    2024 report, which says that AARO found no empirical evidence for claims of reverse-engineering.
   claim_ru: Карточка репозитория берёт в кавычки, что AARO не нашло проверяемых свидетельств извлечённой
-    внеземной технологии или действующих программ реверс-инжиниринга; исследование не смогло получить
-    отчёт AARO 2024 (HTTP 403 и тайм-аут) и не смогло подтвердить эти слова.
+    внеземной технологии или действующих программ реверс-инжиниринга; этих слов в отчёте AARO 2024 нет,
+    там сказано, что AARO не нашло эмпирических доказательств утверждений о реверс-инжиниринге.
   type: review-statement
   polarity: 'null'
-  scope_en: Record only; the report was not read.
-  scope_ru: Только запись; отчёт не читали.
+  scope_en: Full text searched for the sentence; executive summary read (archived copy, 2026-12-26).
+  scope_ru: Фразу искали в полном тексте; краткое изложение прочитано (архивная копия, 2026-12-26).
   record_status: stated
   evidence_level: E0
   design: n/a
@@ -6241,9 +6241,9 @@ findings:
       programmes
     relation: supports
   - source: aaro-2024
-    locator: references/notes/aaro2024.md:8
-    quote: 'Could not be confirmed by script on 2026-11-20: media.defense.gov answered HTTP 403 and www.aaro.mil
-      did not answer within 90 s.'
+    locator: references/notes/aaro2024.md:16
+    quote: AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering
+      extraterrestrial technology.
     relation: supports
   independence:
     independent_sources: 0
@@ -6253,9 +6253,9 @@ findings:
   falsifiable_by_en: The AARO Volume I PDF containing exactly these words with a page number.
   falsifiable_by_ru: PDF тома I AARO с этими словами и номером страницы.
   alternatives_en:
-  - The sentence may be a paraphrase of AARO conclusions and not a verbatim quote.
+  - The sentence is a paraphrase of AARO conclusions printed as a quotation.
   alternatives_ru:
-  - Фраза может быть пересказом выводов AARO, а не дословной цитатой.
+  - Фраза — пересказ выводов AARO, напечатанный как цитата.
   assumptions_en:
   - The note quotes the repository card exactly.
   assumptions_ru:
@@ -6267,17 +6267,18 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Text updated on 2026-12-26 after the page or the source changed; not yet verified again by another run.
   external: 'no'
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
+  as_of: '2026-12-26'
+  checked: '2026-12-26'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0102
 - id: f-dubna-element115-refs-aaro-2024-verdict
-  claim_en: 'The study marks its AARO 2024 sentence as not checked (no full text) and states that, until
-    someone opens the PDF and finds the exact words, the sentence must not be printed as a quotation:
-    either quote the report with a page number or drop the quotation marks.'
-  claim_ru: 'Исследование помечает свою фразу об AARO 2024 как не проверенную (нет полного текста) и требует,
-    пока кто-либо не откроет PDF и не найдёт точных слов, не печатать её как цитату: либо цитировать отчёт
-    с номером страницы, либо убрать кавычки.'
+  claim_en: 'The study marks its AARO 2024 sentence as misreported: the sentence printed in quotation marks
+    is not in the report and is the study''s own summary, so the report''s own sentence should be quoted
+    with its page instead.'
+  claim_ru: 'Исследование помечает свою фразу об AARO 2024 как искажение: фразы в кавычках в отчёте нет,
+    это собственное изложение исследования, поэтому вместо неё следует цитировать слова самого отчёта с
+    номером страницы.'
   type: review-statement
   polarity: 'null'
   record_status: stated
@@ -6286,7 +6287,7 @@ findings:
   evidence:
   - source: references-notes-readme
     locator: references/notes/aaro2024.md:27
-    quote: the sentence must not be printed as a quotation
+    quote: The sentence printed in quotation marks is not in the report
     relation: supports
   independence:
     independent_sources: 0
@@ -6296,9 +6297,9 @@ findings:
   falsifiable_by_en: The AARO report text containing the sentence.
   falsifiable_by_ru: Текст отчёта AARO с этой фразой.
   alternatives_en:
-  - The rule is conservative; the sentence may still be accurate in substance.
+  - The sentence may still be close to the report in substance.
   alternatives_ru:
-  - Правило консервативно; фраза по существу может быть верной.
+  - По существу фраза может быть близка к отчёту.
   assumptions_en:
   - Quotation marks imply a verbatim quote.
   assumptions_ru:
@@ -6310,9 +6311,10 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Text updated on 2026-12-26 after the page or the source changed; not yet verified again by another run.
   external: 'no'
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
+  as_of: '2026-12-26'
+  checked: '2026-12-26'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0102
 - id: f-dubna-element115-refs-knuth-2019-accel
   claim_en: Knuth, Powell and Reali 2019 estimate accelerations from almost 100 g to thousands of g for
@@ -8024,13 +8026,13 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0102
 - id: f-dubna-element115-refs-refs-known-gaps
-  claim_en: 'The study lists gaps in its literature base: four records unverified (AARO 2024, the PURSUE
+  claim_en: 'The study lists gaps in its literature base: three records unverified (the PURSUE
     portal, ISO/IEC 17025, one self-published manuscript); the 2011 and 2016 IUPAC technical reports judged
     from abstracts and IUPAC statements only; Physical Review papers paywalled so their notes rest on
     abstracts; Nolan 2022, Vallee 1998 and Sturrock 2001 not read; the 2023 and 2024 annual UAP reports
     not in the base.'
-  claim_ru: 'Исследование перечисляет пробелы своей литературной базы: четыре непроверенные записи (AARO
-    2024, портал PURSUE, ISO/IEC 17025, одна самиздатская рукопись); технические отчёты IUPAC 2011 и 2016
+  claim_ru: 'Исследование перечисляет пробелы своей литературной базы: три непроверенные записи (портал
+    PURSUE, ISO/IEC 17025, одна самиздатская рукопись); технические отчёты IUPAC 2011 и 2016
     гг. оценены лишь по аннотациям и заявлениям IUPAC; статьи Physical Review платные, поэтому заметки
     опираются на аннотации; Nolan 2022, Vallee 1998 и Sturrock 2001 не читались; годовые отчёты об UAP
     за 2023 и 2024 гг. в базе отсутствуют.'
@@ -8042,7 +8044,7 @@ findings:
   evidence:
   - source: references-notes-readme
     locator: references/README.md:77
-    quote: 'Four records are `verified: false`'
+    quote: 'Three records are `verified: false`'
     relation: supports
   - source: references-notes-readme
     locator: references/README.md:78
@@ -8084,9 +8086,10 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Text updated on 2026-12-26 after the page or the source changed; not yet verified again by another run.
   external: 'no'
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
+  as_of: '2026-12-26'
+  checked: '2026-12-26'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0102
 - id: f-dubna-element115-refs-refs-verdict-definitions
   claim_en: 'The study defines its verdict labels: matches (the ASRP sentence says what the source says),
@@ -22987,11 +22990,11 @@ findings:
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-graph-only-outreach
   claim_en: Four outreach nodes (DoE / Los Alamos, Stanford, NCI SBIR, Cortical Labs) appear only in graph/uap_kumu.json
-    with a description and no source field; no letter, reply or date exists in the corpus, so they are
-    claimed, not shown.
+    with a description and no source field; no letter or reply exists in the corpus, and no document supports the dates
+    that three of them give, so they are claimed, not shown.
   claim_ru: Четыре узла «outreach» (DoE / Los Alamos, Stanford, NCI SBIR, Cortical Labs) есть только в
-    graph/uap_kumu.json с описанием и без поля источника; письма, ответа или даты в корпусе нет, поэтому
-    это заявлено, но не показано.
+    graph/uap_kumu.json с описанием и без поля источника; ни письма, ни ответа в корпусе нет, а даты,
+    которые называют три из них, не подтверждены документом, поэтому это заявлено, но не показано.
   type: observation
   polarity: negative
   scope_en: graph/uap_kumu.json, as reported by the guide; the JSON was not read in this part.
@@ -23002,8 +23005,8 @@ findings:
   evidence:
   - source: guide-evidence
     locator: guide/EVIDENCE.md:72
-    quote: 'They are **claimed in the graph; not shown** in the corpus: no letter, reply or date exists
-      in the repository.'
+    quote: 'They are **claimed in the graph; not shown** in the corpus: no letter or reply exists
+      in the repository, and no document supports the dates in the table below.'
     relation: supports
   - source: guide-evidence
     locator: guide/EVIDENCE.md:53
@@ -23033,9 +23036,10 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Text updated on 2026-12-26 after the page or the source changed; not yet verified again by another run.
   external: 'no'
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
+  as_of: '2026-12-26'
+  checked: '2026-12-26'
   origin: agent:2026-12-07:run-uap-reverse-engineering-0101
 - id: f-track1-experiment-fbi-date-single-recap
   claim_en: The FBI consolidation date (2026-04-19) of the 11 scientists case is repeated in the repository
